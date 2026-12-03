@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.2
+
+- Adds a resource-efficiency checklist for tracing remote spend, ranking avoidable usage and verifying savings against reliability targets.
+
 ## 2.3.1
 
 - Adds a reusable environment map for verifying staging and production configuration during deployment and client handover.

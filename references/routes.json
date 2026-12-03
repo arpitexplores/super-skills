@@ -570,7 +570,7 @@
       "title": "Resource Efficiency and Cost Optimisation Prompt",
       "intent": "Use before development, during implementation or on an existing app to compare suitable database engines and providers, model idle and growth costs, assess migration total cost and optimise infrastructure usage. Covers compute, queries, storage, development environments, hosting and approved repairs without requiring a companion prompt.",
       "file": "prompts/10-operations-resource-efficiency/10.1-resource-efficiency-and-cost-optimisation.md",
-      "git_blob_sha": "f790cb0a0836040e1e63bc243b275d7b402e6539",
+      "git_blob_sha": "377b4155de9215450e6d1de7c3f9519f13eb6ba9",
       "optional_external_sources": [
         "R028",
         "R026",
