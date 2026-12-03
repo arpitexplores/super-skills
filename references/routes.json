@@ -200,7 +200,7 @@
     {
       "id": "4.8",
       "title": "LLM Evaluation, Quality & AI Operations Prompt",
-      "intent": "Own independent LLM quality and operations, held-out evaluation, authorised retrieval and claim-level citations, agent effects/delegation/recovery/memory tests, business validity, non-vacuous gates, telemetry and controlled releases.",
+      "intent": "Own independent model and LLM evaluation and AI/ML operations: held-out quality, authorised retrieval and claim-level citations, agent effects/delegation/recovery/memory tests, business validity, monitoring and drift diagnosis, controlled promotion, rollback and non-vacuous gates.",
       "file": "prompts/04-engineering-ai-agents/4.8-llm-evaluation-quality-and-ai-operations.md",
       "git_blob_sha": "0eea96a79aea9697ab377a645da4ee20fa036db8",
       "optional_external_sources": [
@@ -247,7 +247,7 @@
     {
       "id": "7.1",
       "title": "SEO and AEO Audit Prompt",
-      "intent": "Read-only multi-platform SEO/AEO audit, incident diagnosis and per-URL evidence. Required llms.txt, useful FAQ/FAQPage and numerical keyword evidence; sourced page-specific targets, search/AI evidence, local/ecommerce and bounded advanced analysis.",
+      "intent": "Read-only multi-platform SEO/AEO audit, organic traffic diagnosis and search performance reporting. Required llms.txt, useful FAQ/FAQPage and numerical keyword evidence for audits; sourced page-specific targets, search/AI evidence, local/ecommerce and bounded advanced analysis.",
       "file": "prompts/07-seo-search-visibility/7.1-seo-and-aeo-audit.md",
       "git_blob_sha": "df59c9f464d369da935305ca4971485d9b6cb6fe",
       "optional_external_sources": [

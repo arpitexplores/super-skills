@@ -36,13 +36,13 @@ Use the descriptions in `references/routes.json` to select a plausible owner, th
 | Multi-page finished website copy | 8.17 | 8.13 standalone conversion landing page |
 | One finished conversion landing page | 8.13 | 8.17 whole-site content |
 | One website article | 8.14 | 8.15 Medium-specific editorial work |
-| Technical SEO/AEO diagnosis, no edits | 7.1 | 7.2 approved implementation |
+| Technical SEO/AEO diagnosis or read-only search performance reporting | 7.1 | 7.2 approved implementation; 4.7 building a data pipeline |
 | Authorised implementation of SEO/AEO fixes | 7.2 | 7.1 audit |
 | SPF, DKIM, DMARC, MX, DNS or sender-domain configuration | 9.3 | 6.2 email content, compliance and lifecycle |
 | Transactional or marketing email content, consent, unsubscribes | 6.2 | 9.3 domain authentication |
 | Autonomous agent that can call tools | 4.1 | 4.6 non-agent AI/RAG |
 | Model-backed search, retrieval, grounded Q&A without autonomous tools | 4.6 | 4.1 agent execution |
-| Independent model evals, judge bias, regression and LLM operations | 4.8 | 4.6 building the AI application; 5.1 general QA |
+| Independent model evaluation, production model monitoring, or model/prompt rollout and rollback decisions | 4.8 | 4.6 building the AI application; 4.7 data pipelines; 9.4 deployment infrastructure |
 | General ETL/ELT, data warehouse, business intelligence | 4.7 | 2.3 product activation analytics |
 | Product cohorts, adoption, first value and retention | 2.3 | 4.7 data pipelines |
 | Backend-only API, database, internal background job or webhook | 4.3 | 4.5 cross-layer feature; 12.1 standalone cross-app workflow |
@@ -62,7 +62,9 @@ For actual rendered UI, accessibility, responsive design or interaction QA, the 
 
 For material capacity and mixed-workload architecture, 9.4 owns infrastructure allocation and 4.3 owns backend enforcement, durable effects and storage lifecycle; 5.1 owns independent load and correctness evidence. 2.1 owns product targets, 4.2 security policy, 4.4 payment invariants, 10.1 resource costs, 10.2 operational recovery and 9.1 production go/no-go. Read the complete selected primary workflow; load further masters only for distinct deliverables. For material mixed-load, durable job/upload recovery or release/CI/CD/SLO/rollback acceptance, also read `references/release-slo-gate-acceptance.md` and apply relevant budget, isolation, non-vacuous measurement, build, telemetry and compatibility gates. No live execution, external specialist or release authorisation follows from this reference.
 
-For 7.1 SEO/AEO audits (including organic traffic incidents) and 7.2 authorised SEO implementation (including migration and programmatic release), read the complete selected workflow, then the complete `references/seo-url-acceptance.md`. Apply the applicable evidence ledger, mandatory numerical keyword assessment, FAQ/llms.txt and URL-level checks. For 8.17 website content, consult the reference for substantive SEO research, benchmarks, question mapping or programmatic planning where relevant. This reference supplements the full workflows; it does not permit unapproved crawling, writes or account access.
+For 7.1 SEO/AEO audits and 7.2 authorised SEO implementation, read the complete selected workflow, then the complete `references/seo-url-acceptance.md`. Apply the applicable evidence ledger, mandatory numerical keyword assessment, FAQ/llms.txt and URL-level checks for audits and implementation. A 7.1 request limited to a performance report from supplied exports uses the same complete workflow and reference, with the reporting criteria and supplied evidence. Keep crawl, page and index checks for a requested audit. For 8.17 website content, consult the reference for substantive SEO research, benchmarks, question mapping or programmatic planning where relevant. The reference does not permit unapproved crawling, writes or account access.
+
+For 4.8 production model monitoring, rollout, promotion or rollback decisions, read the complete 4.8 workflow, then the complete `references/ai-operations-acceptance.md`. Apply the relevant quality, comparison and recovery checks to the model-backed behaviour. Use 4.7 for building data pipelines, 4.6 for AI application implementation and 9.4 for infrastructure when requested as distinct deliverables.
 For an approved recurring **incremental polling** workflow, select and read complete 12.1 first, then consult the narrowly scoped `references/automation-polling-reliability.md` for equal timestamps, late arrivals, stable cursors, daylight-saving schedules and ambiguous downstream acknowledgements. It adds an illustrative acceptance fixture, not a required external platform or another master prompt.
 
 For business-wide marketing strategy, read **complete 8.18** first. When customer records are repeated, evidence conflicts, marketing outcomes are double-attributed or pilot traffic is too low for causal claims, consult `references/marketing-evidence-experiment-acceptance.md`. It gives an optional small synthetic acceptance example, not a mandatory framework or account access.

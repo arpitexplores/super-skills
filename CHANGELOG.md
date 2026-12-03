@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.3.0
+
+- Adds read-only SEO reporting guidance for comparable periods, reliable totals and clear decisions when search or conversion data is incomplete.
+- Expands AI operations guidance for monitoring model quality when outcomes arrive late, deciding whether to promote a candidate and verifying a compatible rollback.
+- Preserves all workflow bodies, pins and update safeguards.
+
 ## 2.2.0
 
 - Adds a Git update preview that verifies the proposed release and lists workflow pin changes without touching the installed checkout or its Git refs.
