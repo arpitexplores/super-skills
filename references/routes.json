@@ -68,7 +68,7 @@
     {
       "id": "2.2",
       "title": "Product Discovery, Market Validation & Monetisation Strategy Prompt",
-      "intent": "Assess new or existing SaaS and digital product opportunities through real customer evidence, market alternatives, small validation tests, willingness to pay, pricing, packaging and unit economics. Recommend whether to proceed, refine, test or stop.",
+      "intent": "Assess new or existing SaaS and digital product opportunities through customer evidence, competitive product reviews, small validation tests, willingness to pay, comparable pricing, packaging and unit economics. Recommend whether to proceed, refine, test or stop.",
       "file": "prompts/02-product-planning-architecture/2.2-product-discovery-market-validation-and-monetisation-strategy.md",
       "git_blob_sha": "ea8431a7ecb9defd2733ff10f05ad428a342df65",
       "optional_external_sources": [

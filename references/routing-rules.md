@@ -33,6 +33,7 @@ Use the descriptions in `references/routes.json` to select a plausible owner, th
 | Actual queued, scheduled or published organic posts | 8.21 | 8.20 content creation |
 | Multi-platform paid media budget, audience, measurement | 8.19 | 8.21 organic publishing |
 | Business-wide marketing plan and roadmap | 8.18 | 8.10 one funnel or 8.20 finished social copy |
+| Competitive product review to inform product or pricing decisions | 2.2 | 8.6 positioning copy; 8.18 go-to-market strategy |
 | Multi-page finished website copy | 8.17 | 8.13 standalone conversion landing page |
 | One finished conversion landing page | 8.13 | 8.17 whole-site content |
 | One website article | 8.14 | 8.15 Medium-specific editorial work |
@@ -66,6 +67,8 @@ For 7.1 SEO/AEO audits and 7.2 authorised SEO implementation, read the complete 
 
 For 4.8 production model monitoring, rollout, promotion or rollback decisions, read the complete 4.8 workflow, then the complete `references/ai-operations-acceptance.md`. Apply the relevant quality, comparison and recovery checks to the model-backed behaviour. Use 4.7 for building data pipelines, 4.6 for AI application implementation and 9.4 for infrastructure when requested as distinct deliverables.
 For an approved recurring **incremental polling** workflow, select and read complete 12.1 first, then consult the narrowly scoped `references/automation-polling-reliability.md` for equal timestamps, late arrivals, stable cursors, daylight-saving schedules and ambiguous downstream acknowledgements. It adds an illustrative acceptance fixture, not a required external platform or another master prompt.
+
+For a substantive competitive product review, read complete 2.2 and then complete `references/competitive-review-acceptance.md`. Reuse the evidence in later roadmap and go-to-market work without repeating the comparison.
 
 For business-wide marketing strategy, read **complete 8.18** first. When customer records are repeated, evidence conflicts, marketing outcomes are double-attributed or pilot traffic is too low for causal claims, consult `references/marketing-evidence-experiment-acceptance.md`. It gives an optional small synthetic acceptance example, not a mandatory framework or account access.
 

@@ -23,6 +23,7 @@ REFERENCE_FILES = (
     'references/release-slo-gate-acceptance.md',
     'references/seo-url-acceptance.md',
     'references/ai-operations-acceptance.md',
+    'references/competitive-review-acceptance.md',
 )
 WORD = re.compile(r'[\w]+', re.UNICODE)
 STOPWORDS = frozenset('a an and are as at be by for from how in into is it of on or our the to using with'.split())

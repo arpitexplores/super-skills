@@ -5,6 +5,7 @@
 - Adds read-only SEO reporting guidance for comparable periods, reliable totals and clear decisions when search or conversion data is incomplete.
 - Expands AI operations guidance for monitoring model quality when outcomes arrive late, deciding whether to promote a candidate and verifying a compatible rollback.
 - Adds load-balancing checks for uneven traffic, slow or removed targets, and capacity during failover.
+- Adds competitive product review guidance for comparable user journeys, pricing, conflicting claims and buyer evidence.
 - Preserves all workflow bodies, pins and update safeguards.
 
 ## 2.2.0
