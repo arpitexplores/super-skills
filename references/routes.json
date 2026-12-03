@@ -553,7 +553,7 @@
     {
       "id": "9.4",
       "title": "Cloud Infrastructure & DevOps Engineering Prompt",
-      "intent": "Cloud infrastructure, CI/CD and infrastructure-as-code delivery. Standalone infrastructure provisioning, environment architecture, repeatable IaC, access review and cloud migration are split across narrower owners",
+      "intent": "Cloud infrastructure, load balancing, CI/CD and infrastructure-as-code delivery. Standalone infrastructure provisioning, environment architecture, repeatable IaC, access review and cloud migration are split across narrower owners",
       "file": "prompts/09-deployment-client-handover/9.4-cloud-infrastructure-and-devops-engineering.md",
       "git_blob_sha": "afed0b4ac7700f9d1e1b3987404017f47920b27d",
       "optional_external_sources": [

@@ -49,7 +49,7 @@ Use the descriptions in `references/routes.json` to select a plausible owner, th
 | Full-stack feature spanning UI, APIs, persistence and tests | 4.5 | 4.3 backend-only work |
 | Payments, subscription entitlements, financial provider webhooks | 4.4 | 4.3 generic backend integration |
 | Persistent cross-application scheduling and retries | 12.1 | 4.3 internal job; 4.7 data pipeline |
-| Cloud infrastructure design, IAM, IaC and CI/CD engineering | 9.4 | 9.1 release readiness; 10.1 cost optimisation |
+| Cloud infrastructure design, load balancing, IAM, IaC and CI/CD engineering | 9.4 | 9.1 release readiness; 10.1 cost optimisation |
 | Approve and verify production launch | 9.1 | 9.4 infrastructure building |
 | Compare infrastructure bills, save costs | 10.1 | 9.4 provisioning |
 | Diagnose live incidents and ongoing support | 10.2 | 9.1 launch verification |
@@ -60,7 +60,7 @@ For actual rendered UI, accessibility, responsive design or interaction QA, the 
 
 
 
-For material capacity and mixed-workload architecture, 9.4 owns infrastructure allocation and 4.3 owns backend enforcement, durable effects and storage lifecycle; 5.1 owns independent load and correctness evidence. 2.1 owns product targets, 4.2 security policy, 4.4 payment invariants, 10.1 resource costs, 10.2 operational recovery and 9.1 production go/no-go. Read the complete selected primary workflow; load further masters only for distinct deliverables. For material mixed-load, durable job/upload recovery or release/CI/CD/SLO/rollback acceptance, also read `references/release-slo-gate-acceptance.md` and apply relevant budget, isolation, non-vacuous measurement, build, telemetry and compatibility gates. No live execution, external specialist or release authorisation follows from this reference.
+For material capacity and mixed-workload architecture, 9.4 owns infrastructure allocation and 4.3 owns backend enforcement, durable effects and storage lifecycle; 5.1 owns independent load and correctness evidence. 2.1 owns product targets, 4.2 security policy, 4.4 payment invariants, 10.1 resource costs, 10.2 operational recovery and 9.1 production go/no-go. Read the complete selected primary workflow; load further masters only for distinct deliverables. For material load balancing, mixed-load, durable job/upload recovery or release/CI/CD/SLO/rollback acceptance, also read `references/release-slo-gate-acceptance.md` and apply relevant budget, isolation, non-vacuous measurement, build, telemetry and compatibility gates. No live execution, external specialist or release authorisation follows from this reference.
 
 For 7.1 SEO/AEO audits and 7.2 authorised SEO implementation, read the complete selected workflow, then the complete `references/seo-url-acceptance.md`. Apply the applicable evidence ledger, mandatory numerical keyword assessment, FAQ/llms.txt and URL-level checks for audits and implementation. A 7.1 request limited to a performance report from supplied exports uses the same complete workflow and reference, with the reporting criteria and supplied evidence. Keep crawl, page and index checks for a requested audit. For 8.17 website content, consult the reference for substantive SEO research, benchmarks, question mapping or programmatic planning where relevant. The reference does not permit unapproved crawling, writes or account access.
 
