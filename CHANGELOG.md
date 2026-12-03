@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.3.1
+
+- Adds a reusable environment map for verifying staging and production configuration during deployment and client handover.
+- Expands shared SEO and AEO checks for merchant feed consistency, local listings, page metadata, accessible controls and page performance.
+
 ## 2.3.0
 
 - Adds read-only SEO reporting guidance for comparable periods, reliable totals and clear decisions when search or conversion data is incomplete.

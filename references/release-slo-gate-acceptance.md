@@ -7,6 +7,19 @@ Use after reading the complete selected workflow for material infrastructure, ba
 - Identify the approved commit, lockfile and package-manager version, build command, expected generated artefact, actual runtime start command, runtime configuration and environment. Verify the artefact that the production command will run exists and is compatible with that command. Compilation, a source-level check or successful package installation alone does not prove production startup.
 - Keep preview and production secrets, data destinations and public URLs distinct. Report unrun smoke checks, missing dependencies and unknown production settings as unverified, not passed.
 
+## Environment map for deployment and handover
+
+When staging or preview and production are in scope, record the mapping in the project's existing release or handover record. Reuse existing service and billing inventory entries. The columns below are an example. Use the actual environments and omit fields that do not apply.
+
+| What to map | Staging or preview | Production |
+| --- | --- | --- |
+| Deployment | Repository, deployment branch or trigger, host and preview URL | Repository, approved branch or release tag, host and live URL |
+| Data and jobs | Test database, storage, queues and job or webhook destinations | Live database, storage, queues and job or webhook destinations |
+| Analytics and messaging | Analytics disabled, test property or stream, or verified test exclusion. Email and SMS sandbox, disabled sending or approved test recipients. | Intended analytics property or stream, and authorised email and SMS senders |
+| Access and operations | Credential references, access restrictions and test alert destination | Credential references, responsible alert recipient and link to the billing owner |
+
+Verify the map against accessible provider configuration and observed deployments. Confirm staging indexing protection and check that staging activity stays out of production reporting, customer messaging and live data. Use safe test fixtures for side-effect checks. Record missing access or evidence as unverified. Link the same map from the handover record and keep deployment and client acceptance decisions separate. Include credential names or secure references only.
+
 ## Monitoring evidence required for a release gate
 
 - Bind each decision to the expected release ID, service, environment, traffic scope, metric definitions, UTC time window and freshness limit. Reject a sample from an earlier version or a stale window even if its numeric value appears healthy.
