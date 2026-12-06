@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.3
+
+- Adds versioned creative handoffs, practical Instagram Reel and Story review examples, and an optional account-relative performance baseline.
+
 ## 2.3.2
 
 - Adds a resource-efficiency checklist for tracing remote spend, ranking avoidable usage and verifying savings against reliability targets.

@@ -373,7 +373,7 @@
       "title": "Content Performance Analysis & Optimisation Prompt",
       "intent": "Analyse personal and business content results across platforms with verified measurement, fair comparisons, audience response quality, indirect commercial signals and clear decisions on what to repeat, adapt or stop.",
       "file": "prompts/08-marketing-growth/8.9-content-performance-analysis-and-optimisation.md",
-      "git_blob_sha": "4d3a4d95f99fb69d2d5efc45611911f6e2ddb22f",
+      "git_blob_sha": "c0deb5f79dd90a91df88686a558ec63a2f930a03",
       "optional_external_sources": [
         "R020",
         "R008",
@@ -496,7 +496,7 @@
       "title": "Cross-Platform Social Content & Repurposing Prompt",
       "intent": "Own cross-platform organic social content, including Instagram, TikTok, Facebook, X and YouTube Shorts copy, channel-specific repurposing and editorial calendars, outside dedicated LinkedIn and Reddit prompts.",
       "file": "prompts/08-marketing-growth/8.20-cross-platform-social-content-and-repurposing.md",
-      "git_blob_sha": "80fe1f94dd7f5dedb9605001cc454cdaed943495",
+      "git_blob_sha": "6e851284b46d8f252e6ec40d8162d0449bd9c87a",
       "optional_external_sources": [
         "R020",
         "R008"
