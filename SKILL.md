@@ -3,7 +3,7 @@ name: super-skills
 description: "Default coordinator for meaningful client, product, website, app, backend, UX, AI, data, security, testing, documentation, SEO, marketing, creative, cloud, operations and automation outcomes covered by this skill. Use for one or more meaningful deliverables, even when the request is brief. Request length alone is not a reason to skip this skill. Select and read the full matching workflow before optional specialists. Also use for requests to update, check or roll back the installed Super Skills skill. Respect explicitly selected other skills and skip small unrelated requests."
 license: MIT
 metadata:
-  version: "2.3.5"
+  version: "2.3.6"
 ---
 
 # Super Skills
@@ -31,7 +31,7 @@ Resolve these paths relative to the directory containing this `SKILL.md`, **not*
 
 A request to update, check or roll back Super Skills is skill maintenance, not a business workflow. Read `references/update-policy.md` and the installation and update sections of `README.md`. Locate the existing registration rather than changing the current project. Never install a duplicate.
 
-Use only the official public repository and verify its latest stable release tag and exact commit for a general update request. Respect a specifically requested release. Check the current installation first. For Git, use `--preview` to review the target, then request approval for the exact release and explicit approval for any changed workflow pins in one message. Run `--apply` only after approval. For a ZIP or copied installation use a staged verified replacement with recoverable previous contents. Stop on any refusal; never stash, discard work, rewrite the origin or approve changed prompt pins automatically. If tools or permissions are missing, disclose that limitation. There is no automatic updater or schedule.
+An explicit update request authorises applying the verified release, including its workflow changes. Check the current installation and verify the exact tag and commit from the official public repository. Use the latest stable release for a general update request and respect a specifically requested release. For Git, use `--apply` with the verified tag and commit. A request to check or preview is read-only. For a ZIP or copied installation use a staged verified replacement with recoverable previous contents. Report workflow changes in the receipt. Stop on a verification failure, local changes, ambiguous ownership or any other updater refusal. Ask only if a concrete issue requires the user's decision or permission. Installing additional tools and rolling back require separate authorisation. There is no automatic updater or schedule.
 
 ## Independent execution
 

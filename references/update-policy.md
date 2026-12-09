@@ -8,25 +8,31 @@ Only the direct official public repository `arpitexplores/super-skills` on GitHu
 
 Checks the installed identity, full package manifest, prompt hashes and clean checkout without network access. A successful check is not proof that a newer release exists.
 
-## Preview a release before asking for approval
+## Choose and verify the release
 
-For a general update request, check the official public latest stable release. If the user requested a specific release, check that release. Verify the `vX.Y.Z` tag and its exact peeled commit, then run:
+An explicit request to update Super Skills authorises replacing the in-scope installation with the verified official release, including its bundled workflow changes. For a general update request, use the official latest stable release. If the user requested a specific release, use that release. Verify the release status, the `vX.Y.Z` tag and its exact peeled commit. A request to check for updates or preview changes is read-only.
+
+## Preview without applying
+
+For a read-only release comparison, run:
 
 `python3 -B scripts/update_super_skills.py --preview --tag <stable-tag> --commit <40-character-commit>`
 
-Preview validates the installed checkout and fetches into a temporary bare repository. It leaves the installed worktree and its Git refs intact. Review the release diff and listed workflow changes, then present a short summary. Ask once for approval of the exact tag and commit and explicit approval of any listed pin changes. Keep routine command output in the technical receipt.
+Preview validates the installed checkout and fetches into a temporary bare repository. It leaves the installed worktree and its Git refs intact. It reports the changed file count and lists changed workflow pins. Use it when the user asks what would change or when a closer look would help resolve an issue.
 
-Older updater versions lack `--preview`. For those versions, compare the verified target to the installed commit in an isolated public checkout. Keep `--apply` for the authorised update.
+Older updater versions lack `--preview`. For those versions, compare the verified target to the installed commit in an isolated public checkout.
 
-## Apply an explicitly approved release
+## Apply a requested update
 
-After approval, run:
+After the user asks to update and the target is verified, run:
 
-`python3 -B scripts/update_super_skills.py --apply --tag <approved-tag> --commit <approved-40-character-commit>`
+`python3 -B scripts/update_super_skills.py --apply --tag <verified-tag> --commit <verified-40-character-commit>`
 
-The updater fetches the named tag and main from the approved origin, rejects a tag/commit mismatch, requires a fast-forward to a commit on public main, checks the complete package with the installed validation code, and refuses a downgrade or unexpected prompt changes. It records the prior good commit and checks the resulting tree. It does not execute newly fetched scripts. No private authentication, arbitrary remote/branch or background schedule is required.
+The updater fetches the named tag and main from the approved origin, rejects a tag/commit mismatch, requires a fast-forward to a commit on public main, checks the complete package and workflow pins with the installed validation code, and refuses a downgrade. It records the prior good commit, checks the resulting tree and reports changed pins for the receipt. It does not execute newly fetched scripts. No private authentication, arbitrary remote/branch or background schedule is required.
 
-Add `--allow-prompt-changes` only when the user explicitly approved the reviewed pin changes. A refusal still requires investigation before any further apply. If the local tree is dirty, contains unexpected files, has an incompatible identity or fails validation, report and stop. Never stash, reset, bypass the checks, repoint the origin or install a duplicate to force success.
+If an older installed updater requires `--allow-prompt-changes`, that flag may be used with the same verified tag and commit when the user has requested the update. Current versions accept it for compatibility and apply the same checks with or without it.
+
+If the target cannot be verified, the local tree is dirty, ownership is ambiguous or another check fails, stop and report the issue. Ask only when resolving it requires a user decision or additional permission. Never stash, reset, bypass the checks, repoint the origin or install a duplicate to force success. Installing a specialist, granting new access and rolling back remain separate decisions.
 
 ## Checkout failure and rollback
 

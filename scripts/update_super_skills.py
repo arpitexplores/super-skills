@@ -150,6 +150,13 @@ def fetch_candidate(root, remote, old, old_version, tag, commit):
         require(report["version"]!=old_version,"Same version points to a different commit")
     return target,report
 
+def report_pin_changes(old_pins, new_pins):
+    changed = sorted(path for path in old_pins.keys() | new_pins.keys()
+                     if old_pins.get(path) != new_pins.get(path))
+    print("Changed workflow pins:", len(changed))
+    for path in changed:
+        print(" ", path)
+
 def preview(root, tag, commit):
     old,old_report=preflight(root)
     remote=output(root,"remote","get-url","origin")
@@ -165,29 +172,23 @@ def preview(root, tag, commit):
     if old==target:
         print("ALREADY CURRENT")
         return 0
-    old_pins,new_pins=old_report["pins"],report["pins"]
-    changed_pins=sorted(path for path in old_pins.keys()|new_pins.keys() if old_pins.get(path)!=new_pins.get(path))
     print("Changed package files:",len(files))
-    print("Changed workflow pins:",len(changed_pins))
-    for path in changed_pins:
-        print(" ",path)
+    report_pin_changes(old_report["pins"], report["pins"])
     print("PREVIEW ONLY: the installation and its Git refs were not changed")
-    print("APPROVAL REQUIRED: approve the exact release and any listed workflow pin changes before applying")
     return 0
 
-def perform(root, apply=False, tag=None, commit=None, allow_prompt_changes=False):
+def perform(root, apply=False, tag=None, commit=None):
     root=root.resolve()
     old,old_report=preflight(root)
     print("Installed version:",old_report["version"],old)
     if not apply:
-        require(not tag and not commit and not allow_prompt_changes,"Update arguments require --preview or --apply")
+        require(not tag and not commit,"Update arguments require --preview or --apply")
         print("CHECK ONLY: local integrity passed; no remote lookup or change")
         return 0
     target,report=fetch_candidate(root,"origin",old,old_report["version"],tag,commit)
     if old==target:
         print("ALREADY CURRENT")
         return 0
-    require(old_report["pins"]==report["pins"] or allow_prompt_changes,"Workflow pins changed; separate approval required")
     again,_=preflight(root)
     require(again==old,"Checkout changed during preflight")
     try:
@@ -200,6 +201,7 @@ def perform(root, apply=False, tag=None, commit=None, allow_prompt_changes=False
         raise checkout_failure(root, "Update", old, target, error) from error
     print("UPDATED:",old,"->",target)
     print("VALIDATED:",actual["route_count"],"workflows; no newly fetched scripts executed")
+    report_pin_changes(old_report["pins"], actual["pins"])
     return 0
 
 def rollback(root):
@@ -228,17 +230,18 @@ def main():
     mode.add_argument("--rollback",action="store_true")
     parser.add_argument("--tag")
     parser.add_argument("--commit")
-    parser.add_argument("--allow-prompt-changes",action="store_true")
+    parser.add_argument("--allow-prompt-changes",action="store_true",
+                        help="Legacy compatibility flag for --apply. No longer required.")
     args=parser.parse_args()
     root=Path(__file__).resolve().parent.parent
     try:
+        require(not args.allow_prompt_changes or args.apply, "--allow-prompt-changes requires --apply")
         if args.preview:
-            require(not args.allow_prompt_changes,"--allow-prompt-changes requires --apply")
             return preview(root,args.tag,args.commit)
         if args.rollback:
-            require(not args.tag and not args.commit and not args.allow_prompt_changes,"Rollback does not accept update arguments")
+            require(not args.tag and not args.commit,"Rollback does not accept update arguments")
             return rollback(root)
-        return perform(root,args.apply,args.tag,args.commit,args.allow_prompt_changes)
+        return perform(root,args.apply,args.tag,args.commit)
     except CheckoutFailure as e:
         print("FAILED:",str(e),file=sys.stderr)
         return 2

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.3.6
+
+- A requested update now covers the verified release and its bundled workflow changes without a second confirmation.
+- Git updates report changed workflow pins in the receipt. Preview stays read-only and existing integrity and rollback checks still apply.
+
 ## 2.3.5
 
 - Adds shared design acceptance checks for clear actions, informed choices, task recovery and confirmation.

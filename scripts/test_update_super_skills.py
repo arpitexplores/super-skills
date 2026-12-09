@@ -125,7 +125,8 @@ class UpdateTest(unittest.TestCase):
         def replace_validator():
             (self.src / "scripts" / "validate_super_skills.py").write_text("raise SystemExit(41)\n")
         target=self.publish(replace_validator)
-        self.assertEqual(updater.perform(self.checkout,True,"v2.0.1",target),0)
+        code, _, stderr = self.run_cli("--apply", "--tag", "v2.0.1", "--commit", target, "--allow-prompt-changes")
+        self.assertEqual((code, stderr), (0, ""))
         self.assertEqual(cmd(self.checkout,"rev-parse","HEAD"),target)
         self.assertEqual(updater.rollback(self.checkout),0)
         self.assert_unchanged()
@@ -288,12 +289,26 @@ class UpdateTest(unittest.TestCase):
         item["git_blob_sha"] = integrity.blob_sha(target.read_bytes())
         routes_path.write_text(json.dumps(routes, indent=2))
 
-    def test_pin_change_requires_approval(self):
-        target=self.publish(self.change_workflow_pin)
-        with self.assertRaisesRegex(updater.UpdateRefused,"pins changed"):
-            updater.perform(self.checkout,True,"v2.0.1",target)
+    def test_apply_updates_verified_workflow_and_reports_changed_pin(self):
+        target = self.publish(self.change_workflow_pin)
+        code, stdout, stderr = self.run_cli("--apply", "--tag", "v2.0.1", "--commit", target)
+        self.assertEqual((code, stderr), (0, ""))
+        self.assertIn("Changed workflow pins: 1", stdout)
+        self.assertIn("prompts/01-client-engagement-commercial/1.1-", stdout)
+        self.assertEqual(cmd(self.checkout, "rev-parse", "HEAD"), target)
+        self.assertEqual(cmd(self.checkout, "rev-parse", updater.PREVIOUS), self.first)
+
+    def test_apply_refuses_invalid_workflow_pin_with_valid_manifest(self):
+        def change_workflow_without_pin():
+            routes = json.loads((self.src / "references/routes.json").read_text())
+            workflow = self.src / routes["prompts"][0]["file"]
+            workflow.write_bytes(workflow.read_bytes() + b"\nUnpinned fixture change.\n")
+
+        target = self.publish(change_workflow_without_pin)
+        code, _, stderr = self.run_cli("--apply", "--tag", "v2.0.1", "--commit", target)
+        self.assertEqual(code, 2)
+        self.assertIn("Workflow hash mismatch", stderr)
         self.assert_unchanged()
-        self.assertEqual(updater.perform(self.checkout,True,"v2.0.1",target,True),0)
 
     def test_rollback_refuses_unrecorded_head(self):
         with self.assertRaises(updater.UpdateRefused):
