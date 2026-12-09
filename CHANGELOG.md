@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.4
+
+- Adds shared caching and database strategy guidance for planning, implementation, current platform research and owner decisions.
+
 ## 2.3.3
 
 - Adds versioned creative handoffs, practical Instagram Reel and Story review examples, and an optional account-relative performance baseline.

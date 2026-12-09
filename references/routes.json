@@ -58,7 +58,7 @@
       "title": "AI Product Development Prompt",
       "intent": "Define product foundations, architecture, technical acceptance, security and safe releases. Audit six documentation functions across existing authoritative sources, check them against code and tests, and verify continuity for a fresh AI assistant session without requiring six separate files.",
       "file": "prompts/02-product-planning-architecture/2.1-ai-product-development.md",
-      "git_blob_sha": "cafce8d37ca40b055cc957b816e1978cb78bee61",
+      "git_blob_sha": "b76c8efda813ec98c773c0c642674aa8f2493338",
       "optional_external_sources": [
         "R003",
         "R021",
@@ -143,7 +143,7 @@
       "title": "Backend, Database & API Integration Engineering Prompt",
       "intent": "Implement and verify backend data, APIs, migrations, jobs and integrations, including server-side form validation, parameterised queries and safe file uploads. Scope traceable errors and attributable admin or business history as needed. Verify authoritative job status, cancellation and recovery without duplicate effects.",
       "file": "prompts/04-engineering-ai-agents/4.3-backend-database-and-api-integration-engineering.md",
-      "git_blob_sha": "6167315fa3e88b45e9d44f3f9daa803b1afc6f58",
+      "git_blob_sha": "811b92434d61aa9f3ba9ce33d001b54de2a8e389",
       "optional_external_sources": [
         "R003",
         "R028",
@@ -570,7 +570,7 @@
       "title": "Resource Efficiency and Cost Optimisation Prompt",
       "intent": "Use before development, during implementation or on an existing app to compare suitable database engines and providers, model idle and growth costs, assess migration total cost and optimise infrastructure usage. Covers compute, queries, storage, development environments, hosting and approved repairs without requiring a companion prompt.",
       "file": "prompts/10-operations-resource-efficiency/10.1-resource-efficiency-and-cost-optimisation.md",
-      "git_blob_sha": "377b4155de9215450e6d1de7c3f9519f13eb6ba9",
+      "git_blob_sha": "4f4685789a9455c398534b9998bffc0bce82d1c4",
       "optional_external_sources": [
         "R028",
         "R026",
