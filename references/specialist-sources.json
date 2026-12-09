@@ -55,13 +55,13 @@
       "id": "R005",
       "name": "Cloudflare Security Audit Skill",
       "url": "https://github.com/cloudflare/security-audit-skill",
-      "role": "Cloudflare security specialist",
+      "role": "Defensive code audit methodology reference",
       "mapped_workflows": "4.2, 9.1, 9.3, 9.4, 10.2",
-      "additional_capability": "Platform security configuration assessment",
-      "must_not_replace": "Not generic identity or tenant security",
+      "additional_capability": "Use for defensive application code review when scope, source evidence and independent finding review need more structure",
+      "must_not_replace": "Use the primary security workflow and approved defensive tools. Use official Cloudflare documentation or R036 for platform configuration.",
       "licence_status": "MIT root confirmed at reviewed commit; preserve notices if reusing source",
       "reviewed_commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
-      "runtime": "Verify availability, permissions and current licence when needed."
+      "runtime": "Documentation only. The full audit workflow includes delegated active vulnerability discovery and validation."
     },
     {
       "id": "R006",
@@ -398,6 +398,30 @@
       "licence_status": "Apache-2.0 root confirmed; preserve notices if reusing source; no source copied",
       "reviewed_commit": "ff191de7d903788eceaf516a514ae7d3b56b924a",
       "runtime": "Selected Workers and Durable Objects entry/references reviewed; not exhaustive or runtime verified"
+    },
+    {
+      "id": "R037",
+      "name": "Open Capture",
+      "url": "https://github.com/shubhamsaboo/awesome-llm-apps/tree/152095ab55af8fcbba36ca560961aedec744ab54/plugins/open-capture",
+      "role": "Conditional specialist plugin for screen-based demos and QA evidence",
+      "mapped_workflows": "5.1, 11.2",
+      "additional_capability": "Repeatable local editing, annotated before-and-after recordings, captions and redaction when existing tools cannot meet the requested deliverable efficiently",
+      "must_not_replace": "Existing browser and acceptance checks. Recommend only for a concrete recording and editing need. Obtain explicit installation approval and keep sharing approval separate.",
+      "licence_status": "MIT in the plugin directory; verify the exact version and bundled notices before reuse",
+      "reviewed_commit": "152095ab55af8fcbba36ca560961aedec744ab54",
+      "runtime": "Selected skill instructions and plugin documentation reviewed; plugin and tools not run. Documented Node.js 22+ and system FFmpeg tools; review the platform-specific setup, executable code and capture permissions before installation."
+    },
+    {
+      "id": "R038",
+      "name": "Dependency Doctor",
+      "url": "https://github.com/shubhamsaboo/awesome-llm-apps/tree/152095ab55af8fcbba36ca560961aedec744ab54/agent_skills/dependency-doctor",
+      "role": "Conditional local skill for dependency manifest hygiene",
+      "mapped_workflows": "10.2",
+      "additional_capability": "Consistent checks for common direct dependency manifest problems in requirements.txt, pyproject.toml and package.json",
+      "must_not_replace": "The project's resolver, compatibility checks or vulnerability scanning. Obtain explicit installation approval. Keep checks offline unless the user explicitly approves a PyPI yank check.",
+      "licence_status": "Apache-2.0 declared in skill metadata and the repository root licence",
+      "reviewed_commit": "152095ab55af8fcbba36ca560961aedec744ab54",
+      "runtime": "Skill instructions reviewed; bundled script not run. Documented Python 3.11+; review the script and confirm local access before installation."
     }
   ]
 }

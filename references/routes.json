@@ -213,13 +213,14 @@
       "title": "Project Testing and Quality Assurance Prompt",
       "intent": "Test app and website functionality, security, scalability and independent design or editorial acceptance. Verify routes/templates, navigation/footer links, buttons, forms, placeholder copy, mobile menus, overflow, imagery and asynchronous status/retry/cancellation effects. Report untested and failed mandatory criteria.",
       "file": "prompts/05-testing-quality-assurance/5.1-project-testing-and-quality-assurance.md",
-      "git_blob_sha": "a77b693299436558b75d2937c5e69428a1be5f3c",
+      "git_blob_sha": "0579bd9f9a69544c67c0d3d173036b1e834caa8a",
       "optional_external_sources": [
         "R002",
         "R021",
         "R025",
         "R030",
-        "R035"
+        "R035",
+        "R037"
       ]
     },
     {
@@ -585,13 +586,14 @@
       "title": "Ongoing Maintenance & Support Prompt",
       "intent": "Maintain applications through health checks, incidents, diagnostic history, security, dependency vulnerability and unused-package reviews, recovery, updates and costs. Check post-launch search, analytics and monitoring; verify authorised repairs.",
       "file": "prompts/10-operations-resource-efficiency/10.2-ongoing-maintenance-and-support.md",
-      "git_blob_sha": "299571d5d5c73e65eeb73e57ae09425a5e1499fc",
+      "git_blob_sha": "bf51f0ddf93af74d2847fd4790706ea57f2455b9",
       "optional_external_sources": [
         "R021",
         "R002",
         "R031",
         "R005",
-        "R029"
+        "R029",
+        "R038"
       ]
     },
     {
@@ -612,13 +614,14 @@
       "title": "Video, Motion & Product Film Production Prompt",
       "intent": "Own non-UGC video, product demos, launch films and motion asset production, including treatment, storyboard, motion graphics, compositing, editing, sound, captions, exports and deliverable QA.",
       "file": "prompts/11-creative-production/11.2-video-motion-and-product-film-production.md",
-      "git_blob_sha": "d520f319ad37b3a9ab8f3c1bcf4e1c921d36babc",
+      "git_blob_sha": "41f87befdbff61aa001802e370c0f5e5c64871b5",
       "optional_external_sources": [
         "R013",
         "R014",
         "R023",
         "R026",
-        "R022"
+        "R022",
+        "R037"
       ]
     },
     {

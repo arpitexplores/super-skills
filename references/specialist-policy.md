@@ -1,6 +1,6 @@
 # Optional specialist selection and legacy migration policy
 
-The complete selected `prompts/` workflow is the **primary owner** of the task. Super Skills is a self-contained coordinator with no legacy package dependency. External skills and tools are optional additions, not its replacements. `references/specialist-sources.json` is a source-reviewed **snapshot of 33 external research entries**, not an installed skill inventory, a commitment to run their code or a live list of supported provider features.
+The complete selected `prompts/` workflow is the **primary owner** of the task. Super Skills is a self-contained coordinator with no legacy package dependency. External skills and tools are optional additions, not its replacements. `references/specialist-sources.json` is a source-reviewed **snapshot of external research entries**, not an installed skill inventory, a commitment to run their code or a live list of supported provider features.
 
 ## Retained marketing, design and SEO guidance
 
@@ -34,6 +34,10 @@ For a possible specialist:
 4. Evaluate privacy, code execution, dependencies, external connections, telemetry, costs, licence restrictions and whether the user has already approved the action. Do not run install hooks or shell-piped scripts because a specialist recommends them.
 5. Use the smallest sufficient, authorised option. For a declined or unavailable specialist, continue with the original complete primary workflow and state which checks or outputs could not be completed. Never silently install alternatives or rewrite project rules.
 
+### Recommend a specialist and ask before installation
+
+When the active workflow identifies a concrete gap that a specialist can fill, recommend it to the user. Explain in plain language what it does, which part of the current task needs it, how it improves the requested result and what can be done with tools already available. For a new install, include the verified source and version, where it would be installed, dependencies, and any material access, data transfer, cost or side effects. Ask whether the user wants that specific installation and wait for explicit approval before installing any part of it. If multiple selected workflows identify the same specialist, make the recommendation once. If installation is declined or pending, continue with the work the existing tools support.
+
 ## Approved specialist installation destination
 
 **Default to shared, user-level installation** for a trusted reusable skill after the owner explicitly approves installing that particular specialist. For supported local Codex installations, target `~/.agents/skills/<skill-name>/`. Reuse an existing healthy installation if present, and never create duplicate user-level registrations merely because older skills are under `~/.codex/skills/`.
@@ -51,7 +55,7 @@ Approval to inspect, recommend or use an already installed specialist is **not**
 | Website and app design | R001 UI UX Pro Max, R025 Taste Skill, R030 Hallmark |
 | Actual browser/interaction checks | R002 Chrome DevTools MCP, when connected |
 | Current web implementation patterns | R003 Modern Web Guidance, official docs |
-| Cloudflare platform security | R005 Cloudflare Security Audit |
+| Defensive application code review | R005 Cloudflare Security Audit for evidence and reporting methods only |
 | Deep technical SEO | R029 Claude SEO or R032 Agentic SEO Skill for scoped evidence work |
 | PostgreSQL engineering | R034 Supabase Agent Skills for relevant workload and database diagnostics |
 | Mixed-workload performance testing | R035 Grafana Skills when authorised local tools and evidence are available |
@@ -60,13 +64,15 @@ Approval to inspect, recommend or use an already installed specialist is **not**
 | Social account publication | R019 Upload Post API, only with approved connection and current platform support |
 | Graphic art direction | R018 World Class Graphic Director, **licence not cleared for copying** |
 | Video analysis and production | R013 Rea Video, R014 Brag, R023 Cinetic |
+| Edited QA recordings or screen-based product demos | R037 Open Capture when existing recording tools cannot meet the deliverable efficiently |
 | Optional sound for video | R022 Earshot, with separate audio rights checks |
 | Paid multi-model generation | R026 inference.sh, only after specific permission and cost assessment |
 | Project acceptance gates | R021 Unlazy, with scripts/hooks reviewed before execution |
+| Repeated Python or Node dependency manifest checks | R038 Dependency Doctor when current checks leave a material gap |
 | Skill discovery | R028 Agentic Awesome Skills catalogue, **not** mass installation |
 | Persistent cross-app automation | R031 Activepieces, a separate application and not a master skill |
 
-The remaining entries are recorded in the JSON snapshot and should be consulted only when their distinctive value applies. No older standalone package is a required specialist candidate. Do not remove or reinstall other skills as a side effect.
+The remaining entries are recorded in the JSON snapshot and should be consulted only when their distinctive value applies. The [external skill reviews](external-skill-reviews.md) record specific examples, overlaps and limits for reviewed upstream repositories. No older standalone package is a required specialist candidate. Do not remove or reinstall other skills as a side effect.
 
 ## Authority, safety and honest results
 

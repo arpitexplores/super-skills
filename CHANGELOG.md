@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.3.5
+
+- Adds shared design acceptance checks for clear actions, informed choices, task recovery and confirmation.
+- Adds shared browser performance checks for public and signed-in pages, including asset delivery and representative low-powered mobile testing.
+- Adds recovery checks for first-use empty states, offline access, zero search results, denied permissions and expired sessions.
+- Records where five external skill repositories can help and corrects the scope of the Cloudflare Security Audit reference.
+- Adds conditional Open Capture and Dependency Doctor recommendations with a clear explanation and explicit installation approval.
+
 ## 2.3.4
 
 - Adds shared caching and database strategy guidance for planning, implementation, current platform research and owner decisions.
