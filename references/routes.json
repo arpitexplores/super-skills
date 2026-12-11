@@ -58,7 +58,7 @@
       "title": "AI Product Development Prompt",
       "intent": "Define product foundations, architecture, technical acceptance, security and safe releases. Audit six documentation functions across existing authoritative sources, check them against code and tests, and verify continuity for a fresh AI assistant session without requiring six separate files.",
       "file": "prompts/02-product-planning-architecture/2.1-ai-product-development.md",
-      "git_blob_sha": "b76c8efda813ec98c773c0c642674aa8f2493338",
+      "git_blob_sha": "d4b59c2b50656307bd7695fbcf5838b1b55a27ab",
       "optional_external_sources": [
         "R003",
         "R021",

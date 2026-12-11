@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.3.8
+
+- Adds budget planning to workflow 2.1. Use an agreed budget or estimate a realistic range from current prices and expected usage.
+- Compare one-off and recurring costs, explain what could change the bill, and discuss the trade-offs before committing.
+
 ## 2.3.7
 
 - Adds a request-latency guide to workflow 4.3. Trace where users wait across the browser, server, database and workers, then verify improvements on matched runs.
