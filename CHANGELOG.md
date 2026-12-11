@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.3.7
+
+- Adds a request-latency guide to workflow 4.3. Trace where users wait across the browser, server, database and workers, then verify improvements on matched runs.
+- Adds checks for durable confirmation, separate screens, safe database batching and independent background-job recovery.
+
 ## 2.3.6
 
 - A requested update now covers the verified release and its bundled workflow changes without a second confirmation.

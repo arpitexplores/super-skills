@@ -47,6 +47,7 @@ Use the descriptions in `references/routes.json` to select a plausible owner, th
 | General ETL/ELT, data warehouse, business intelligence | 4.7 | 2.3 product activation analytics |
 | Product cohorts, adoption, first value and retention | 2.3 | 4.7 data pipelines |
 | Backend-only API, database, internal background job or webhook | 4.3 | 4.5 cross-layer feature; 12.1 standalone cross-app workflow |
+| Slow user action, request or database-backed operation with a reported latency problem | 4.3 | Request latency diagnosis reference; 5.1 for independent verification; 10.1 when cost or overall resource use is a separate concern |
 | Database strategy or platform comparison, including the effects of caching | 10.1 | 2.1 product foundations; 4.3 backend implementation; 9.4 provisioning |
 | Full-stack feature spanning UI, APIs, persistence and tests | 4.5 | 4.3 backend-only work |
 | Payments, subscription entitlements, financial provider webhooks | 4.4 | 4.3 generic backend integration |

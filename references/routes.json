@@ -141,9 +141,9 @@
     {
       "id": "4.3",
       "title": "Backend, Database & API Integration Engineering Prompt",
-      "intent": "Implement and verify backend data, APIs, migrations, jobs and integrations, including server-side form validation, parameterised queries and safe file uploads. Scope traceable errors and attributable admin or business history as needed. Verify authoritative job status, cancellation and recovery without duplicate effects.",
+      "intent": "Implement and verify backend data, APIs, migrations, jobs and integrations, including server-side form validation, parameterised queries and safe file uploads. Diagnose slow requests using elapsed time by phase and database call counts. Scope traceable errors and attributable admin or business history as needed. Verify authoritative job status, cancellation and recovery without duplicate effects.",
       "file": "prompts/04-engineering-ai-agents/4.3-backend-database-and-api-integration-engineering.md",
-      "git_blob_sha": "811b92434d61aa9f3ba9ce33d001b54de2a8e389",
+      "git_blob_sha": "0670b120648a5f2ca13b5a2316f53dd81e553daf",
       "optional_external_sources": [
         "R003",
         "R028",
