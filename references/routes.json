@@ -68,9 +68,9 @@
     {
       "id": "2.2",
       "title": "Product Discovery, Market Validation & Monetisation Strategy Prompt",
-      "intent": "Assess new or existing SaaS and digital product opportunities through customer evidence, competitive product reviews, small validation tests, willingness to pay, comparable pricing, packaging and unit economics. Recommend whether to proceed, refine, test or stop.",
+      "intent": "Assess new or existing SaaS and digital product opportunities through customer evidence, competitive product reviews, small validation tests, willingness to pay, comparable pricing, packaging and unit economics. Recommend whether to proceed, refine, test or stop. Use the Value Proposition Canvas for product fit and the Opportunity Solution Tree for feature discovery.",
       "file": "prompts/02-product-planning-architecture/2.2-product-discovery-market-validation-and-monetisation-strategy.md",
-      "git_blob_sha": "ea8431a7ecb9defd2733ff10f05ad428a342df65",
+      "git_blob_sha": "1a59ef381671bd85d7080fc4914cad93ca5e1c61",
       "optional_external_sources": [
         "R008"
       ]
@@ -298,7 +298,7 @@
       "title": "UGC Ad Strategy, Concepts & Scripts Prompt",
       "intent": "Develop UGC advertising strategy, distinct visual and spoken hooks, format choices, audience-relevant proof, memorable brand differentiation, scripts and creative tests linked to business outcomes. Works with human creators, synthetic presenters or hybrid production.",
       "file": "prompts/08-marketing-growth/8.3-ugc-ad-strategy-concepts-and-scripts.md",
-      "git_blob_sha": "62c12fb45d508600b76f3e92515eee7be7890268",
+      "git_blob_sha": "6ada8ae771de6f7f1fe9919e05771812e424e75a",
       "optional_external_sources": [
         "R008",
         "R018",
@@ -337,9 +337,9 @@
     {
       "id": "8.6",
       "title": "Personal & Business Positioning and Messaging Strategy Prompt",
-      "intent": "Develop evidence-based personal, business or combined positioning, brand voice, audiences and content themes. Includes a LinkedIn company tagline workflow with varied structures, evidence-backed claims, audience language and the 120-character limit. Independent and cross-platform. Also covers canonical links in social biographies and accurate eligible local business listings.",
+      "intent": "Develop evidence-based personal, business or combined positioning, brand voice, audiences and content themes. Includes a LinkedIn company tagline workflow with varied structures, evidence-backed claims, audience language and the 120-character limit. Independent and cross-platform. Also covers canonical links in social biographies and accurate eligible local business listings. Use the Value Proposition Canvas to choose a credible brand promise.",
       "file": "prompts/08-marketing-growth/8.6-personal-and-business-positioning-and-messaging-strategy.md",
-      "git_blob_sha": "c7a1bc2094eb0924053672392bdfeffba8e9c4a0",
+      "git_blob_sha": "a80cbf44734244167ef3dbf321b9d9cdb5d3302a",
       "optional_external_sources": [
         "R008",
         "R020"
@@ -350,7 +350,7 @@
       "title": "LinkedIn Personal Profile Post Writing Prompt",
       "intent": "Draft, rewrite and repurpose personal LinkedIn posts with a distinctive voice, real or clearly framed creative stories, audience-relevant hooks, approximate mobile and desktop feed-preview checks, and goal-led engagement or follower growth.",
       "file": "prompts/08-marketing-growth/8.7-linkedin-personal-profile-post-writing.md",
-      "git_blob_sha": "d09c37bb23a7b84ac68729bb6eb489789a5dec24",
+      "git_blob_sha": "02c9789663d5061c7b44d9ea8ea45ef81a68ddb1",
       "optional_external_sources": [
         "R020",
         "R008",
@@ -362,7 +362,7 @@
       "title": "LinkedIn Company Page Post Writing Prompt",
       "intent": "Create company LinkedIn posts with practical customer insight, verified proof, relevant formats, decision-useful content, genuine sharing value and goal-matched calls to action. Check visible feed hooks and use approved page positioning without repeating it mechanically.",
       "file": "prompts/08-marketing-growth/8.8-linkedin-company-page-post-writing.md",
-      "git_blob_sha": "5ef3b09ec13dc9861baf6f9d245fabe2311e4f87",
+      "git_blob_sha": "56d1fb4287af89de3d78656ab5583284332ed6c0",
       "optional_external_sources": [
         "R020",
         "R008",
@@ -416,7 +416,7 @@
       "title": "Landing Page Strategy, Copywriting, Design & Conversion Optimisation Prompt",
       "intent": "Create, implement, audit and optimise brand-specific landing pages with clear promises, credible proof, persuasive copy, genuine guarantees and deadlines, mobile accessibility, functioning conversion paths and measured results.",
       "file": "prompts/08-marketing-growth/8.13-landing-page-strategy-copywriting-design-and-conversion-optimisation.md",
-      "git_blob_sha": "b22dfb365d1149b2e3eae4af116140cf70886b43",
+      "git_blob_sha": "e64952a25d7de28b687a16c286f296ea7540e615",
       "optional_external_sources": [
         "R008",
         "R025",
@@ -429,7 +429,7 @@
       "title": "Website Blog & Article Research, Writing & Optimisation Prompt",
       "intent": "Research, write, fact-check and improve complete website articles using reader questions, original expertise, natural search optimisation, clear structure, useful links and appropriate next steps.",
       "file": "prompts/08-marketing-growth/8.14-website-blog-and-article-research-writing-and-optimisation.md",
-      "git_blob_sha": "5b02fa7f59ac254faa3863a81569e9f13ad5b797",
+      "git_blob_sha": "c341baa64aa0bd6a2521de829e14cf55aac92722",
       "optional_external_sources": [
         "R008",
         "R029"
@@ -449,9 +449,9 @@
     {
       "id": "8.16",
       "title": "Cross-Channel Content Opportunity Research Prompt",
-      "intent": "Discover evidence-backed audience questions, real problems, underserved topics and distinct content opportunities reusable across platforms, without duplicating positioning, performance analysis or finished post writing.",
+      "intent": "Discover evidence-backed audience questions, real problems, underserved topics and distinct content opportunities reusable across platforms, without duplicating positioning, performance analysis or finished post writing. Develop a Content Value Proposition and distinct editorial angles.",
       "file": "prompts/08-marketing-growth/8.16-cross-channel-content-opportunity-research.md",
-      "git_blob_sha": "9645d10f69f5195efa8fc256637efd15084008e1",
+      "git_blob_sha": "d5e1dda555b767c5a50aeaf53ab4c8a9b0dcf026",
       "optional_external_sources": [
         "R008",
         "R020"
@@ -462,7 +462,7 @@
       "title": "Complete Website Content Strategy, Research & Copywriting Prompt",
       "intent": "Plan, research, write or audit complete website content. Map intent, questions, proof and keywords; apply sourced page-specific targets, credible claims, FAQs and llms.txt planning, useful comparisons and programmatic page eligibility. Independently usable.",
       "file": "prompts/08-marketing-growth/8.17-complete-website-content-strategy-research-and-copywriting.md",
-      "git_blob_sha": "6c463b5ef68d476efcf9900edce24ceca2d12746",
+      "git_blob_sha": "ee90674ed61ba54882052a5ae96195933014e0ab",
       "optional_external_sources": [
         "R008",
         "R029",
@@ -475,7 +475,7 @@
       "title": "Complete Marketing Strategy, Go-to-Market Planning & Execution Roadmap Prompt",
       "intent": "Independently plan complete marketing and go-to-market activity across customer research, channel choices, offers, budgets, customer lifecycle, measurement and a feasible execution roadmap. Reuses approved context without fixed documentation or forced channels.",
       "file": "prompts/08-marketing-growth/8.18-complete-marketing-strategy-go-to-market-planning-and-execution-roadmap.md",
-      "git_blob_sha": "66173fc0ce3d8d72bcee908fdbad76b2190c30ef",
+      "git_blob_sha": "6fab9d614729bbe8f2206ec6ef410e2ac2f409e9",
       "optional_external_sources": [
         "R008",
         "R020",
@@ -497,7 +497,7 @@
       "title": "Cross-Platform Social Content & Repurposing Prompt",
       "intent": "Own cross-platform organic social content, including Instagram, TikTok, Facebook, X and YouTube Shorts copy, channel-specific repurposing and editorial calendars, outside dedicated LinkedIn and Reddit prompts.",
       "file": "prompts/08-marketing-growth/8.20-cross-platform-social-content-and-repurposing.md",
-      "git_blob_sha": "6e851284b46d8f252e6ec40d8162d0449bd9c87a",
+      "git_blob_sha": "201487c699a9b8e3ec097836cd26893e9b903841",
       "optional_external_sources": [
         "R020",
         "R008"
@@ -520,7 +520,7 @@
       "title": "Production Launch Readiness & Deployment Prompt",
       "intent": "Review release readiness across security, recovery, SEO, performance, integrations and monitoring. Before authorised website launches, verify metadata, favicon, copyright, placeholders, contact/footer links, buttons, responsive navigation, image optimisation, forms and recovery states. Deploy only with approval and verify actual live outcomes.",
       "file": "prompts/09-deployment-client-handover/9.1-production-launch-readiness-and-deployment.md",
-      "git_blob_sha": "8d8b530354dc8c9c20cf53a32b1f41f3d9846674",
+      "git_blob_sha": "ef388e464156c2ebefeb335754a1bd43f342e953",
       "optional_external_sources": [
         "R021",
         "R002",
@@ -534,7 +534,7 @@
       "title": "Client Handover & Operational Readiness Prompt",
       "intent": "Audit and complete client ownership and handover of service accounts, access, recovery, billing, assets, data, operations, support, documentation and training. Requires distinct client acceptance with evidence; no automatic transfers or account changes. Adds public policy ownership, customer data rights and production font, image and asset licence evidence.",
       "file": "prompts/09-deployment-client-handover/9.2-client-handover-and-operational-readiness.md",
-      "git_blob_sha": "7f8f014c1b363ccd95253803a10a919847597ce6",
+      "git_blob_sha": "70b6f7ebdac927991eebfce9ed0b6e183f25d87a",
       "optional_external_sources": [
         "R021",
         "R031"
@@ -554,7 +554,7 @@
     {
       "id": "9.4",
       "title": "Cloud Infrastructure & DevOps Engineering Prompt",
-      "intent": "Cloud infrastructure, load balancing, CI/CD and infrastructure-as-code delivery. Standalone infrastructure provisioning, environment architecture, repeatable IaC, access review and cloud migration are split across narrower owners",
+      "intent": "Design, provision, migrate and verify cloud infrastructure, environment architecture, load balancing, provider access, repeatable infrastructure as code and CI/CD. Distinguish infrastructure work from launch approval and cost-only reviews.",
       "file": "prompts/09-deployment-client-handover/9.4-cloud-infrastructure-and-devops-engineering.md",
       "git_blob_sha": "afed0b4ac7700f9d1e1b3987404017f47920b27d",
       "optional_external_sources": [
@@ -571,7 +571,7 @@
       "title": "Resource Efficiency and Cost Optimisation Prompt",
       "intent": "Use before development, during implementation or on an existing app to compare suitable database engines and providers, model idle and growth costs, assess migration total cost and optimise infrastructure usage. Covers compute, queries, storage, development environments, hosting and approved repairs without requiring a companion prompt.",
       "file": "prompts/10-operations-resource-efficiency/10.1-resource-efficiency-and-cost-optimisation.md",
-      "git_blob_sha": "4f4685789a9455c398534b9998bffc0bce82d1c4",
+      "git_blob_sha": "f0175fb487fff00e0734e3e38924e42f67d4d8e9",
       "optional_external_sources": [
         "R028",
         "R026",

@@ -1,9 +1,9 @@
 ---
 name: super-skills
-description: "Default coordinator for meaningful client, product, website, app, backend, UX, AI, data, security, testing, documentation, SEO, marketing, creative, cloud, operations and automation outcomes covered by this skill. Use for one or more meaningful deliverables, even when the request is brief. Request length alone is not a reason to skip this skill. Select and read the full matching workflow before optional specialists. Also use for requests to update, check or roll back the installed Super Skills skill. Respect explicitly selected other skills and skip small unrelated requests."
+description: "Use for even brief client scopes, product plans, UI/UX, API performance, AI, QA test plans, documentation, SEO/AEO, social post drafts, marketing, launch readiness, cloud costs, graphics, video and cross-app automation. Covers longer projects and technical reviews, proposals, architecture, backend and agent engineering, databases, security, design systems, email, content, deployment, client handover, maintenance and resource optimisation. Read the matching workflow in full before optional specialists. Also use to check, update or roll back Super Skills. Respect explicitly selected alternatives and skip unrelated tasks such as simple spelling corrections."
 license: MIT
 metadata:
-  version: "2.3.8"
+  version: "2.4.0"
 ---
 
 # Super Skills
@@ -13,7 +13,7 @@ This **single skill** routes to complete, independently usable workflows already
 ## Source locations
 
 - `references/routes.json` is the local, pinned routing index. Each entry has an ID, complete prompt path under `prompts/`, scope, Git blob hash and candidate external-source IDs.
-- `references/routing-rules.md` resolves overlapping responsibilities, negated tasks and multi-deliverable requests.
+- `references/routing-rules.md` resolves overlapping responsibilities, missing inputs, negated tasks and multi-deliverable requests.
 - `references/specialist-policy.md` governs optional specialist discovery, available tools and approval.
 - `references/design-quality-acceptance.md` is internal rendered UI and accessibility acceptance guidance, used when applicable after a complete selected master prompt.
 - `references/seo-url-acceptance.md` supports technical SEO/AEO and substantive SEO content acceptance.
@@ -43,13 +43,36 @@ For substantive research and optimisation, compare relevant current primary docu
 
 ## Selecting the owner
 
+For a vague request to resume or take over, inspect enough authorised project context to identify the unfinished task before choosing a workflow. Continue with that task's owner. Use 2.1 for project foundations or continuity planning, never solely because work is resuming.
+
 1. Understand the **actual requested finished outcome**, the task mode (advice, audit, drafting, implementation, verification or external action), explicit exclusions and available project context. If the user named an ID, use it unless it plainly conflicts with their own current instruction, in which case clarify briefly.
 2. Look up the best primary owner by reading `references/routes.json`, and read `references/routing-rules.md` whenever two routes seem plausible. Choose by deliverable rather than incidental technology, platform or keyword. Do not choose by a simplistic regex-only match.
 3. Open and read the **entire** selected `prompts/<category>/<full-file>.md` before doing substantive work. Do not skim just the description or use a truncated read as proof of loading. If the full file is not accessible, disclose the limitation and do not claim the complete workflow was applied.
-4. Apply the project's own authoritative instructions and accepted decisions, then the complete workflow and any relevant supporting sources. The master prompt owns task expectations. For a substantive 2.2 competitive product comparison, read `references/competitive-review-acceptance.md` after the workflow. For rendered interface quality, responsive/visual acceptance or accessibility QA, **also read the complete internal `references/design-quality-acceptance.md`** after the master prompt and apply its state, keyboard, focus, hover, contrast and evidence checks. For 7.1 SEO/AEO audits and export-based performance reporting, and for 7.2 authorised implementation, read the complete `references/seo-url-acceptance.md` after the selected workflow. Apply the relevant SEO audit, implementation or reporting scope. Consult its relevant sections for substantive 8.17 research. For 4.8 production model monitoring, promotion or rollback, read the complete `references/ai-operations-acceptance.md` after the workflow. For material capacity, load balancing, mixed-load isolation, durable job or storage recovery, or release and SLO acceptance, read `references/release-slo-gate-acceptance.md` after the selected workflow. Use the same reference for 9.1 deployment and 9.2 handover when verifying multiple environments. Do not substitute the checklist for the full master prompt. For multiple distinct requested outcomes, assign one primary workflow per deliverable, with a clear handoff; avoid loading several entire prompts merely because they share vocabulary.
+4. Apply the project's own authoritative instructions and accepted decisions, then the complete workflow and any relevant supporting sources. The master prompt owns task expectations. Do not substitute a checklist for the full master prompt. For multiple distinct requested outcomes, assign one primary workflow per deliverable with a clear handoff.
+   - For material project budget decisions, including estimates (1.2) and operating costs (10.1), use `references/project-budget.md`.
+   - For a substantive 2.2 competitive product comparison, read `references/competitive-review-acceptance.md` after the workflow.
+   - When designing recovery from interrupted interactions, consult the task clarity and recovery section of `references/design-quality-acceptance.md`. For rendered interface quality, responsive/visual acceptance or accessibility QA, **also read the complete internal `references/design-quality-acceptance.md`** after the master prompt and apply its state, keyboard, focus, hover, contrast and evidence checks.
+   - For 7.1 SEO/AEO audits and export-based performance reporting, and for 7.2 authorised implementation, read the complete `references/seo-url-acceptance.md` after the selected workflow. For a report limited to supplied exports, apply the reporting section without starting a site audit. Keep all mandatory baseline checks for audits and approved implementation. Consult its relevant sections for substantive 8.17 research.
+   - For 4.8 production model monitoring, promotion or rollback, read the complete `references/ai-operations-acceptance.md` after the workflow.
+   - For material capacity, load balancing, mixed-load isolation, durable job or storage recovery, or release and SLO acceptance, read `references/release-slo-gate-acceptance.md` after the selected workflow. Use the same reference for 9.1 deployment and 9.2 handover when verifying multiple environments.
+   - For incremental polling (12.1), marketing evidence conflicts or weak experiments (8.18), and campaign handoffs, see the conditional references in `references/routing-rules.md`.
 5. When a task calls for a specific existing rule or framework pattern, use the **optional** local `python3 -B <skill-root>/scripts/search_super_skills_guidance.py '<terms>'` lookup if Python is already available. Treat results as pointers to supporting text, not authoritative current standards or proof of full prompt loading; read the complete relevant source and check official documentation when needed. Do not invoke it for every request or install dependencies.
 6. Consider optional specialist expertise only if a concrete additional capability is needed. Read `references/specialist-policy.md`. Check the actual environment before claiming a skill, MCP server, CLI, browser, credentials or service is available. **Never install, connect or invoke an external specialist automatically**.
 7. Complete the permitted work, then check each relevant mandatory criterion against actual evidence, failure, blocked status or justified inapplicability. Differentiate a proposed plan from an executed and verified result. Static compilation, mocked checks and source inspection do not establish browser-rendered behaviour, production reachability or end-to-end execution.
+
+### Project continuity and critical review
+
+After selecting the workflow, read `references/project-continuity-and-review.md` when resuming substantial work, reconciling conflicting records, handing work over, reviewing a decision or making a consequential recommendation or change. Check the starting evidence before acting and challenge the result before accepting it. Reuse this review across related workflows. Skip extra process for routine edits.
+
+### Missing inputs in any workflow
+
+Before acting or asking the user, check whether a missing input could change the result, its safety or the evidence needed to accept it. Reuse applicable project evidence, approved decisions, the primary workflow and its references. A missing document or a skipped workflow alone is no reason to start another task.
+
+If a material question still needs analysis owned by another **internal** workflow, consult it directly using `references/routing-rules.md`. Do this within the current task without asking the user to run prompts in sequence. Keep the requested deliverable and permissions unchanged.
+
+### Customer value
+
+After the primary workflow, read `references/value-proposition-canvas.md` for customer value, feature ideation, positioning or choosing the substance of audience-facing content. This also applies to discovery, proposals, UX, lifecycle messages, search intent, marketing, creative briefs and measurement when the customer outcome matters to the decision. Skip it for mechanical edits, purely technical work and execution of a settled brief.
 
 ## Safety and boundaries
 

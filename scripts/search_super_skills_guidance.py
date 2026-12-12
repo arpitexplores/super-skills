@@ -15,6 +15,7 @@ from pathlib import Path
 REFERENCE_FILES = (
     'references/design-quality-acceptance.md',
     'references/routing-rules.md',
+    'references/project-continuity-and-review.md',
     'references/specialist-policy.md',
     'references/update-policy.md',
     'references/automation-polling-reliability.md',
@@ -23,6 +24,10 @@ REFERENCE_FILES = (
     'references/release-slo-gate-acceptance.md',
     'references/seo-url-acceptance.md',
     'references/ai-operations-acceptance.md',
+    'references/value-proposition-canvas.md',
+    'references/project-budget.md',
+    'references/caching-and-database-strategy.md',
+    'references/request-latency-diagnosis.md',
     'references/competitive-review-acceptance.md',
 )
 WORD = re.compile(r'[\w]+', re.UNICODE)

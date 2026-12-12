@@ -20,6 +20,12 @@ When staging or preview and production are in scope, record the mapping in the p
 
 Verify the map against accessible provider configuration and observed deployments. Confirm staging indexing protection and check that staging activity stays out of production reporting, customer messaging and live data. Use safe test fixtures for side-effect checks. Record missing access or evidence as unverified. Link the same map from the handover record and keep deployment and client acceptance decisions separate. Include credential names or secure references only.
 
+## Launch controls and recovery
+
+- Where deployment and activation can differ, assess readiness and approval for each separately. Distinguish the proposed revision, the running build and configuration for each service, and later commits that only record evidence. Resolve conflicts with older plans using the latest authorised decisions. Trace critical controls from the agreed setting to the code or infrastructure that enforces it. A configuration check, hidden button or healthy probe alone cannot prove the action is blocked.
+- For a restricted launch or pause, check what happens if the setting is missing, reset on restart or replaced by an older value on restore. Verify that each relevant entry point refuses prohibited new work while accepted work can finish or be reconciled safely. If that boundary is unverified, hold the step that relies on it. Never toggle controls or trigger real effects during a read-only assessment.
+- For required recurring safeguards such as backups, distinguish a one-off rehearsal from active coverage. Verify the schedule, a recent successful run, independent detection of missed runs and alert delivery to the responder. Keep deferred requirements open unless the approver explicitly accepts the risk.
+
 ## Monitoring evidence required for a release gate
 
 - Bind each decision to the expected release ID, service, environment, traffic scope, metric definitions, UTC time window and freshness limit. Reject a sample from an earlier version or a stale window even if its numeric value appears healthy.

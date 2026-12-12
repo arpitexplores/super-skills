@@ -1,6 +1,6 @@
 # Incremental polling and ambiguous-effect recovery
 
-Use this narrow example with the complete Super Skills workflow 12.1 when an approved workflow polls a changeable external source. It is guidance, not an installed scheduler, connector or claim of live execution.
+Use this narrow example with the complete Super Skills workflow 12.1 when designing, reviewing or implementing incremental polling of a changing source. A design can use the example before execution is approved. This guide provides no scheduler, connector, execution authority or evidence of a live run.
 
 ## Polling contract
 

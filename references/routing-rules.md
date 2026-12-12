@@ -7,36 +7,64 @@ Use the descriptions in `references/routes.json` to select a plausible owner, th
 - Identify the end product. Distinguish advice, a finished draft, an editable asset, implemented code, independent verification and a completed external action.
 - Observe negative requirements. “Give me hooks, **not footage**” routes to concepts, even though “footage” occurs in the text.
 - Separate the requested result from inputs. “Create UGC clips **from these scripts**” requests video production, not merely script writing.
-- If the user requests one task, choose one primary ID and read its complete file. An approved prompt may support modest adjacent work without making another workflow compulsory.
-- When the request has several independently complete deliverables, use multiple owners sequentially or with a deliberate handoff, preserving an approval gate for each action.
+- If the user requests one task, choose one primary ID and read its complete file. Use the supporting rule below only for a specific unresolved question.
+- When the request has several independently complete deliverables, use multiple owners sequentially or with a deliberate handoff, respecting existing approvals and checking authority for each action.
 - A brief or unpublished request with meaningful deliverables that fit this catalogue remains eligible for its matching master workflow. Judge by the requested outcome, not length or whether the result will be published. Trivial or unrelated requests need no forced skill invocation.
 - If even the final deliverable cannot be identified, ask one targeted question. Do not load many complete prompts just to compensate for ambiguity.
 - If the request is outside the catalogue, use available ordinary capabilities without pretending a matching master exists.
+
+## Supporting the primary workflow
+
+1. **Identify the gap.** State internally which decision depends on it. Check that prior evidence applies to the relevant version, environment, audience or scope. Preserve settled decisions unless the user reopens them or material new evidence conflicts. Distinguish missing analysis from missing facts, live proof, access or approval.
+2. **Consult the right source.** For analysis, match the specific question to `references/routes.json` and the boundaries below. Read the complete supporting workflow and its applicable references before using it. Apply only its relevant analysis and safeguards. Workflows are independently usable. There is no compulsory sequence, external specialist or extra deliverable.
+3. **Return to the primary task.** Carry back the conclusion, supporting evidence, limits and any unresolved risk. Reuse it across deliverables. Stop once sufficient. Only the primary workflow may select further support for a separate material gap. Never chain helpers, loop back or repeat an analysis. A second reading of the same evidence cannot provide independent verification.
+4. **Respect limits.** Keep the original task mode, exclusions and permissions. Consultation alone never authorises changes, installations, new connections, spending, sending or publishing. If evidence conflicts, a source is unavailable or no workflow fits, disclose what remains unresolved. Omit unsupported claims or use clearly labelled assumptions where safe. Keep dependent actions or verdicts open and continue independent work. Ask only for essential facts or decisions that cannot be resolved within scope.
+
+### When to consult and when to stop
+
+- For a landing page, 8.13 can consult 8.6 for an unsettled promise, 8.16 for a material gap in audience research or 2.2 for unresolved product fit. Reuse an approved promise. No workflow can invent a price or customer quote.
+- For a feature spanning checkout and account access, 4.5 can use 4.4 to resolve how duplicate refunds affect entitlements. An agreed, tested contract may already answer this. Keep any provider changes within the approved scope.
+- For release readiness, 9.1 can use 5.1 to assess whether supplied test evidence covers the candidate. Missing test results still need evidence. A review does not authorise a deployment.
+- For a specific approved SEO fix, 7.2 can use 7.1 for a genuinely unresolved diagnosis. Skip a fresh site audit when the evidence is sufficient. Never infer approval for additional fixes.
 
 ## High-risk overlaps
 
 | Requested outcome | Primary | Do not confuse with |
 | --- | --- | --- |
-| UI screen, working website, accessible interactive carousel | 3.1 | 11.1 static graphic design |
+| Qualify the client problem and scope | 1.1 | 2.2 market validation and product demand |
+| Estimate, proposal or commercial statement of work | 1.2 | 1.3 contractual terms or a statement of work under an existing agreement |
+| Contract, amendment or negotiated legal terms | 1.3 | 1.5 assessing a change against agreed scope |
+| Client onboarding, access requests and kickoff | 1.4 | 9.2 transferring control at handover |
+| Delivery progress, milestone acceptance or scope change | 1.5 | 1.2 revised quote or 1.3 proposed contract terms |
+| Product architecture, project foundations and technical continuity | 2.1 | 2.2 deciding what to build or 6.1 editorial standards |
+| UI screen, working website, accessible interactive carousel | 3.1 | 11.1 static graphic design or 8.13 a conversion landing page |
 | Visual preferences, reusable interface design tokens | 3.2 | 3.1 implementation |
 | Single generated brand image or edit | 8.5 | 11.1 composed graphic |
 | Finished editable social carousel, posters, static advertising graphics | 11.1 | 8.20 captions and slide copy; 8.5 standalone image |
 | UGC hooks, concepts, scripts or storyboard, **no finished footage** | 8.3 | 8.4 UGC footage |
 | Actual talking-head or creator-style UGC clips, even if a script is provided | 8.4 | 8.3 concept creation |
 | Non-UGC product launch film, demo or motion graphic | 11.2 | 8.4 creator-style UGC |
-| Brand promise, company tagline, positioning | 8.6 | 8.8 company LinkedIn post |
+| Value Proposition Canvas for a product, unmet needs, feature options or an Opportunity Solution Tree | 2.2 | 2.1 implementation planning |
+| Reusable writing, documentation and editorial review standards | 6.1 | 8.6 brand positioning or 2.1 project continuity |
+| Content Value Proposition and editorial angles for a topic | 8.16 | Use the channel owner for finished copy |
+| Brand promise, company tagline, positioning or messaging canvas | 8.6 | 8.8 company LinkedIn post or 8.16 audience questions |
 | Personal LinkedIn post or carousel text outline | 8.7 | 8.20 general social writing; 11.1 rendered cards |
 | Finished LinkedIn company-page post | 8.8 | 8.6 positioning |
 | Organic Reddit community research or replies | 8.1 | 8.20 other social channels |
 | Reddit-specific paid advert | 8.2 | 8.19 general paid media |
 | General Instagram, TikTok, Threads or multi-channel organic copy | 8.20 | 8.21 live publishing |
-| Actual queued, scheduled or published organic posts | 8.21 | 8.20 content creation |
+| Organic publishing plan, account queues, scheduling, publication or status checks | 8.21 | 8.20 editorial calendar and drafting |
+| Content performance and what to repeat | 8.9 | 8.16 audience research or 2.3 product retention |
 | Multi-platform paid media budget, audience, measurement | 8.19 | 8.21 organic publishing |
 | Business-wide marketing plan and roadmap | 8.18 | 8.10 one funnel or 8.20 finished social copy |
+| Conversion journey, funnel stages and follow-up strategy | 8.10 | 8.18 whole programme or 8.13 one page |
+| Webinar outline, teaching sequence and presenter script | 8.11 | 11.2 producing the film |
+| Lead magnet, gating and delivery strategy | 8.12 | 8.13 sign-up page or 6.2 email consent |
 | Competitive product review to inform product or pricing decisions | 2.2 | 8.6 positioning copy; 8.18 go-to-market strategy |
 | Multi-page finished website copy | 8.17 | 8.13 standalone conversion landing page |
-| One finished conversion landing page | 8.13 | 8.17 whole-site content |
+| One conversion landing page, including copy and implementation | 8.13 | 8.17 whole-site content or 3.1 UI-only work |
 | One website article | 8.14 | 8.15 Medium-specific editorial work |
+| Medium story, adaptation or publication submission | 8.15 | 8.14 website article |
 | Technical SEO/AEO diagnosis or read-only search performance reporting | 7.1 | 7.2 approved implementation; 4.7 building a data pipeline |
 | Authorised implementation of SEO/AEO fixes | 7.2 | 7.1 audit |
 | SPF, DKIM, DMARC, MX, DNS or sender-domain configuration | 9.3 | 6.2 email content, compliance and lifecycle |
@@ -53,24 +81,26 @@ Use the descriptions in `references/routes.json` to select a plausible owner, th
 | Payments, subscription entitlements, financial provider webhooks | 4.4 | 4.3 generic backend integration |
 | Persistent cross-application scheduling and retries | 12.1 | 4.3 internal job; 4.7 data pipeline |
 | Cloud infrastructure design, load balancing, IAM, IaC and CI/CD engineering | 9.4 | 9.1 release readiness; 10.1 cost optimisation |
-| Approve and verify production launch | 9.1 | 9.4 infrastructure building |
+| Launch readiness, authorised deployment and live verification | 9.1 | 9.4 infrastructure building or 9.2 client acceptance |
+| Client handover, billing, ownership and operational independence | 9.2 | 9.1 production readiness or 10.2 ongoing support |
 | Compare infrastructure bills, save costs | 10.1 | 9.4 provisioning |
 | Diagnose live incidents and ongoing support | 10.2 | 9.1 launch verification |
 | Application authentication, threat modelling, tenant isolation | 4.2 | 9.4 cloud provider configuration |
 | Independent website/application acceptance tests | 5.1 | 3.1 design and repair |
 
+## Conditional references
+
 For actual rendered UI, accessibility, responsive design or interaction QA, the selected complete master prompt remains primary and the internal `references/design-quality-acceptance.md` adds the required state/keyboard/focus/contrast evidence checklist. This is not a separate skill or a replacement for 5.1 or 3.1.
 
-
-
-For material capacity and mixed-workload architecture, 9.4 owns infrastructure allocation and 4.3 owns backend enforcement, durable effects and storage lifecycle; 5.1 owns independent load and correctness evidence. 2.1 owns product targets, 4.2 security policy, 4.4 payment invariants, 10.1 resource costs, 10.2 operational recovery and 9.1 production go/no-go. Read the complete selected primary workflow; load further masters only for distinct deliverables. For material load balancing, mixed-load, durable job/upload recovery or release/CI/CD/SLO/rollback acceptance, also read `references/release-slo-gate-acceptance.md` and apply relevant budget, isolation, non-vacuous measurement, build, telemetry and compatibility gates. No live execution, external specialist or release authorisation follows from this reference.
+For material capacity and mixed-workload architecture, 9.4 owns infrastructure allocation and 4.3 owns backend enforcement, durable effects and storage lifecycle; 5.1 owns independent load and correctness evidence. 2.1 owns product targets, 4.2 security policy, 4.4 payment invariants, 10.1 resource costs, 10.2 operational recovery and 9.1 production go/no-go. For material load balancing, mixed-load, durable job/upload recovery or release/CI/CD/SLO/rollback acceptance, also read `references/release-slo-gate-acceptance.md` and apply relevant budget, isolation, non-vacuous measurement, build, telemetry and compatibility gates. No live execution, external specialist or release authorisation follows from this reference.
 
 For 9.1 deployment or 9.2 handover where multiple environments must be verified, read the complete selected workflow and `references/release-slo-gate-acceptance.md`. Reuse the environment map in the project's existing records and make each readiness decision in its own scope.
 
 For 7.1 SEO/AEO audits and 7.2 authorised SEO implementation, read the complete selected workflow, then the complete `references/seo-url-acceptance.md`. Apply the applicable evidence ledger, mandatory numerical keyword assessment, FAQ/llms.txt and URL-level checks for audits and implementation. A 7.1 request limited to a performance report from supplied exports uses the same complete workflow and reference, with the reporting criteria and supplied evidence. Keep crawl, page and index checks for a requested audit. For 8.17 website content, consult the reference for substantive SEO research, benchmarks, question mapping or programmatic planning where relevant. The reference does not permit unapproved crawling, writes or account access.
 
 For 4.8 production model monitoring, rollout, promotion or rollback decisions, read the complete 4.8 workflow, then the complete `references/ai-operations-acceptance.md`. Apply the relevant quality, comparison and recovery checks to the model-backed behaviour. Use 4.7 for building data pipelines, 4.6 for AI application implementation and 9.4 for infrastructure when requested as distinct deliverables.
-For an approved recurring **incremental polling** workflow, select and read complete 12.1 first, then consult the narrowly scoped `references/automation-polling-reliability.md` for equal timestamps, late arrivals, stable cursors, daylight-saving schedules and ambiguous downstream acknowledgements. It adds an illustrative acceptance fixture, not a required external platform or another master prompt.
+
+For **incremental polling** design, review or approved execution, select and read complete 12.1 first, then consult the narrowly scoped `references/automation-polling-reliability.md` for equal timestamps, late arrivals, stable cursors, daylight-saving schedules and ambiguous downstream acknowledgements. It adds an illustrative acceptance fixture, not a required external platform or another master prompt.
 
 For a substantive competitive product review, read complete 2.2 and then complete `references/competitive-review-acceptance.md`. Reuse the evidence in later roadmap and go-to-market work without repeating the comparison.
 

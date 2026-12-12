@@ -4,7 +4,7 @@ Internal supporting guidance for Super Skills. This is part of the one coordinat
 
 ## When to load
 
-Read this entire file after the complete primary master prompt whenever the requested task includes rendered web/app interface QA, visual regression review, responsive or interaction acceptance, accessibility testing or sign-off for a UI change. Relevant primary prompts often include 5.1 for independent tests and 3.1 for implementation; use 9.1 only when the release decision actually includes interface acceptance. For unrelated backend, marketing, documents or simple conceptual replies, do not load it. Apply the relevant checks proportionately and record untested criteria.
+Read this entire file after the complete primary master prompt whenever the requested task includes rendered web/app interface QA, visual regression review, responsive or interaction acceptance, accessibility testing or sign-off for a UI change. Relevant primary prompts often include 5.1 for independent tests and 3.1 for implementation; use 9.1 only when the release decision actually includes interface acceptance. For an interaction plan involving interrupted work, use the recovery guidance below to specify behaviour. Leave rendered checks unverified until observed. Skip this guide for unrelated backend, marketing, documents or simple conceptual replies. Apply the relevant checks proportionately and record untested criteria.
 
 ## Evidence first
 

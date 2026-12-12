@@ -48,8 +48,11 @@ Download the [latest stable release](https://github.com/arpitexplores/super-skil
 | --- | --- | --- |
 | Codex | `~/.agents/skills/super-skills/` | `.agents/skills/super-skills/` |
 | Antigravity | `~/.gemini/config/skills/super-skills/` | `.agents/skills/super-skills/` |
+| Claude Code (local) | `~/.claude/skills/super-skills/` | `.claude/skills/super-skills/` |
 
-See the official [Codex](https://developers.openai.com/api/reference/cli) and [Antigravity](https://antigravity.google/docs/skills) instructions. Verify the actual client, configured directories, OS home path and reload requirements. User-level installation is suitable for shared use. For project-level use, open the containing project as the active workspace.
+See the official [Codex](https://developers.openai.com/codex/skills/), [Antigravity](https://antigravity.google/docs/skills/) and [Claude Code](https://code.claude.com/docs/en/skills) instructions. Verify the actual client, configured directories, OS home path and reload requirements. User-level installation is suitable for shared use. For project-level use, open the containing project as the active workspace.
+
+The Google entry above is for Antigravity. [Gemini CLI](https://geminicli.com/docs/cli/skills/) can also discover the Codex `.agents/skills/` locations. Check for an existing copy before registering another.
 
 ### Install from ZIP
 
@@ -63,11 +66,39 @@ See the official [Codex](https://developers.openai.com/api/reference/cli) and [A
 
 For the optional updater, use a new checkout of the official public repository. Fetch public main and the approved stable tag. Verify the exact peeled tag commit is on public main and set the new local main to that commit. Validate before registering one folder or approved directory link.
 
+### Claude Code in a local terminal
+
+1. Follow the ZIP or Git steps above. Choose **one** Claude Code location from the table. Place `SKILL.md`, `prompts/`, `references/`, `scripts/` and all other release files directly inside `super-skills/`. Keep hidden files and avoid an extra versioned subfolder. No plugin or changes to `CLAUDE.md` are needed.
+2. Start Claude Code in your project and check that `super-skills` appears in `/skills`. If the wrong version loads, check for a same-named personal or managed skill before changing anything.
+3. In a fresh session, try “Review the risks of launching a booking website. Give me a checklist only. Do not change anything.” Check which workflow file Claude read. In a separate session, try `/super-skills Review the launch risks for a booking website without making changes.` This checks direct invocation separately from automatic selection.
+
+These steps cover local Claude Code. A personal folder on your machine does not carry over to cloud sessions. See [Anthropic’s guidance on skill locations](https://code.claude.com/docs/en/skills#choose-where-skills-load).
+
 ## Compatibility and troubleshooting
 
-Super Skills uses the portable Agent Skills format. Installation guidance is available for Codex and Antigravity. Discovery and sampled workflow selection were tested in Codex for v2.1.0; earlier releases included sampled Antigravity discovery and routing checks. Client support, available tools and selection behaviour can vary. See the [release notes](https://github.com/arpitexplores/super-skills/releases) for version-specific compatibility details.
+Super Skills uses the portable Agent Skills format. Discovery and sampled workflow selection were tested in Codex for v2.1.0. Earlier releases included sampled Antigravity discovery and routing checks. The Claude Code instructions follow Anthropic’s documentation. Runtime behaviour in Claude Code and Gemini CLI remains unverified. Client support, available tools and selection behaviour can vary. See the [release notes](https://github.com/arpitexplores/super-skills/releases) for version-specific compatibility details.
 
-Start a new session and describe your task naturally. You can also use `$super-skills` in Codex or `/super-skills` in Antigravity where supported. If selection differs from what you expect, check the active skills directory and any competing project instructions. Change conflicting preferences only with approval, then retest natural selection and an unrelated question.
+After installation, start a fresh chat and describe your task in your own words. Leave your agent’s settings as they are. Your agent decides whether to open Super Skills. Once opened, Super Skills chooses the relevant workflow. You don't need to know a workflow number.
+
+If your agent skips the skill, check the active skills directory and any competing project instructions. You can also select the skill directly and describe the same task. For example, in Codex try `$super-skills Review the risks of launching my booking website.` In Antigravity, use `/super-skills` where supported.
+
+<details>
+<summary>Optional checks for automatic selection in Codex</summary>
+
+A listing confirms discovery. To verify automatic selection, try a fresh request without naming the skill. Inspect the session’s file reads for the intended installation and the complete workflow. For the booking website example, look for `9.1-production-launch-readiness-and-deployment.md` under `prompts/09-deployment-client-handover/`. A correct answer alone cannot confirm that Super Skills ran.
+
+If a relevant request skips the skill, run `codex features list` from the project directory. On CLI 0.177.1, `omit_skill_descriptions` was enabled by default. If the flag exists and is enabled, try `codex --disable omit_skill_descriptions` for one CLI session. This leaves saved settings unchanged.
+
+To compare Desktop and CLI in a [trusted project](https://developers.openai.com/codex/config-basic/), you can test the same setting in that project's `.codex/config.toml` with the owner's agreement. Use the existing `[features]` table or create it once.
+
+```toml
+[features]
+omit_skill_descriptions = false
+```
+
+Start a fresh chat in that folder. Repeat a typical request without naming the skill, verify the workflow read, then try an unrelated request. This setting exposes descriptions for **all** available skills and can use more context. Clients may shorten descriptions or still skip a match. It does not force activation. Restore the previous value or remove the added setting to undo the change. If the flag is absent, check your client's [skill documentation](https://developers.openai.com/codex/skills/) before changing anything.
+
+</details>
 
 ### Upgrading from standalone skills
 
@@ -77,7 +108,7 @@ The complete workflows are included in one package; earlier standalone skills ar
 
 An explicit request to update covers the verified release and its bundled workflow changes. A request to check for updates is read-only. For Git installations, the optional updater needs Git and Python 3.9+. It defaults to a local check and never updates automatically. Use `--preview` to review changes without replacing anything. Use `--apply` with the verified tag and commit when the user asks to update. See the [update policy](references/update-policy.md) for the verification steps, refusal cases and rollback.
 
-For ZIP or copied installations, verify a staged replacement first and preserve the prior complete folder outside discovery. Restore it if the update fails. Never merge versions or discard user modifications.
+For ZIP or copied installations, verify a staged replacement first and preserve the prior complete folder outside discovery. If an update fails, stop and preserve both versions. With separate rollback approval, restore the complete prior folder and verify integrity and discovery again. Never merge versions or discard user modifications.
 
 Keep the package directory clean. Git-ignored files are not part of a release; unexpected local files still cause integrity checks to refuse operation.
 

@@ -21,7 +21,7 @@ Identify intended page families and sampled URLs, discovery sources, crawl limit
 | Discovery | Required llms.txt, actual crawler access and distinct search/training/user-triggered settings, snippets and effective AI inclusion control; accessible citation/report evidence |
 | Conditional | Ecommerce facets/products/offers/shipping and returns, local listings/credentials, international reciprocals, programmatic cohorts, migration, incident or advanced crawl checks |
 
-Before reporting, explicitly account for numerical keyword evidence, required llms.txt and useful FAQ coverage/markup; missing access or data is a limitation, not a defect by itself. Do not use aggregate scores instead of evidence or treat provider-specific non-support as a reason to remove the baseline.
+Before reporting audit or implementation results, explicitly account for numerical keyword evidence, required llms.txt and useful FAQ coverage/markup; missing access or data is a limitation, not a defect by itself. Do not use aggregate scores instead of evidence or treat provider-specific non-support as a reason to remove the baseline.
 
 ## Page content, structure and performance
 

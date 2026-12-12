@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.4.0
+
+- Connect product ideas and marketing copy to customer needs and supporting evidence with a shared Value Proposition Canvas guide.
+- Let workflows consult relevant supporting guidance when information is missing. Preserve project decisions and check important recommendations against evidence.
+- Strengthen launch checks, handover acceptance and cost reviews. Check what recipients can operate and which scheduled tasks keep paid services awake.
+- Improve skill discovery, expand offline reference search and add Claude Code installation instructions. Automatic selection varies by client. Claude Code runtime behaviour remains unverified.
+
 ## 2.3.8
 
 - Adds budget planning to workflow 2.1. Use an agreed budget or estimate a realistic range from current prices and expected usage.

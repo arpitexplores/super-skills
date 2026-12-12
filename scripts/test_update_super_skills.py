@@ -2,6 +2,7 @@
 from contextlib import redirect_stderr, redirect_stdout
 from io import StringIO
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -9,6 +10,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+import search_super_skills_guidance as guidance
 import validate_super_skills as integrity
 import update_super_skills as updater
 
@@ -31,6 +33,15 @@ def set_version(root,new):
 class PackageTest(unittest.TestCase):
     def test_real_package(self):
         self.assertEqual(integrity.validate(integrity.read_local(ROOT))["route_count"],53)
+
+    def test_offline_guidance_coverage(self):
+        files=integrity.read_local(ROOT)
+        prompts=set(integrity.validate(files)["pins"])
+        indexed={p.relative_to(ROOT).as_posix() for p in guidance.load_sources(ROOT,"all")}
+        self.assertTrue(prompts <= indexed)
+        for source in sorted(prompts | {"SKILL.md", "references/routing-rules.md"}):
+            for ref in re.findall(r"references/[a-z0-9_-]+[.]md",files[source].decode()):
+                self.assertIn(ref,indexed,f"{source} refers to unindexed guidance {ref}")
 
     def test_missing_and_changed_file(self):
         files=integrity.read_local(ROOT)
