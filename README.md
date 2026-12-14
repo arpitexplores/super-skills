@@ -43,13 +43,15 @@ Describe the outcome naturally, or explicitly select the skill when your agent s
 
 ## Installation
 
+These instructions cover local installations of Super Skills for Codex, Antigravity and Claude Code.
+
 Download the [latest stable release](https://github.com/arpitexplores/super-skills/releases/latest) for the recommended installation. Keep the complete folder together, named `super-skills`. The steps below explain how to verify and register it with your agent.
 
 | Agent | User level | Project level |
 | --- | --- | --- |
 | Codex | `~/.agents/skills/super-skills/` | `.agents/skills/super-skills/` |
 | Antigravity | `~/.gemini/config/skills/super-skills/` | `.agents/skills/super-skills/` |
-| Claude Code (local) | `~/.claude/skills/super-skills/` | `.claude/skills/super-skills/` |
+| Claude Code | `~/.claude/skills/super-skills/` | `.claude/skills/super-skills/` |
 
 See the official [Codex](https://developers.openai.com/codex/skills/), [Antigravity](https://antigravity.google/docs/skills/) and [Claude Code](https://code.claude.com/docs/en/skills) instructions. Verify the actual client, configured directories, OS home path and reload requirements. User-level installation is suitable for shared use. For project-level use, open the containing project as the active workspace.
 
