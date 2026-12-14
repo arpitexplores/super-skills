@@ -28,7 +28,9 @@ For owner review of existing copy, give the page and section, exact current word
 
 Before shortening, translating, moving or restyling, compare what a reader could reasonably infer before and after. Check who acts, what happens, whether it is optional, required, available or planned, and what triggers it. Compare units, currencies, limits, inclusivity of boundaries, time zones, locations, exclusions, frequency, timing and certainty. Distinguish a request from approval, payment from a reservation and an estimate from a guarantee.
 
-Test the nearest exception or boundary. If a cancellation at least 48 hours before a session permits a request for the session fee only, exactly 48 hours qualifies and 47 does not. “Cancel within 48 hours for a full refund” reverses the boundary, implies a guaranteed result and may include an excluded charge. Preserve the request, exact threshold, affected amount and exclusions. If the original itself conflicts with current terms, flag the conflict instead of silently choosing one.
+Test the nearest exception or boundary. Suppose orders placed before noon qualify for same-day dispatch, except on bank holidays. Check 11:59, noon itself and a bank holiday. “Order by noon for delivery today” changes both the cut-off and the service. If the original conflicts with current terms, flag the conflict instead of silently choosing one.
+
+Check the explanation as closely as the proposed wording. When an outcome is uncertain, ask whether both outcomes remain possible under each sentence. Say what someone can do and what remains undecided in separate sentences. “We cannot guarantee delivery today” leaves delivery possible. “We guarantee no delivery today” rules it out. Avoid compressing the distinction into a list of clauses.
 
 ## Reader checks
 
