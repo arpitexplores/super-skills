@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.7.0
+
+- Route privacy reviews and data rights requests to 4.2. Trace supplier use, retained copies, customer responses and follow-up through recovery.
+- Recheck authority for delayed agent and backend work. Reconcile uncertain effects and preserve independently authorised obligations.
+- Verify that domain, cloud and handover recovery still work when a shared dependency fails. Assess privacy duties alongside incident response and separate restored availability from safe resumption.
+
 ## 2.6.0
 
 - Add 2.4 for business financial modelling, cash flow, decision thresholds and forecast reviews. Keep routine quotes, product validation and infrastructure decisions with their existing workflows.

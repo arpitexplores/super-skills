@@ -87,11 +87,16 @@ Use the descriptions in `references/routes.json` to select a plausible owner, th
 | Compare infrastructure bills, save costs | 10.1 | 9.4 provisioning |
 | Diagnose live incidents and ongoing support | 10.2 | 9.1 launch verification |
 | Application authentication, threat modelling, tenant isolation | 4.2 | 9.4 cloud provider configuration |
+| Privacy or data governance review, tracking permissions, supplier data use or individual rights requests | 4.2 | 1.3 contract terms, 6.2 email consent, 10.2 active incident |
 | Independent website/application acceptance tests | 5.1 | 3.1 design and repair |
 
 ## Conditional references
 
 For actual rendered UI, accessibility, responsive design or interaction QA, the selected complete master prompt remains primary and the internal `references/design-quality-acceptance.md` adds the required state/keyboard/focus/contrast evidence checklist. This is not a separate skill or a replacement for 5.1 or 3.1.
+
+For a privacy decision, use 4.2 even without a security or coding task. A live incident stays with 10.2 and needs prompt parallel assessment if personal data may be affected. A request to draft terms stays with 1.3. For material privacy questions use the relevant sections of `references/privacy-and-data-governance.md` after the selected workflow. Keep unrelated work narrow.
+
+For critical recovery or handover exercises, consult the recovery section of `references/release-slo-gate-acceptance.md`. Keep infrastructure recovery with 9.4, domain and email recovery with 9.3, operational incidents with 10.2 and recipient acceptance with 9.2.
 
 For material capacity and mixed-workload architecture, 9.4 owns infrastructure allocation and 4.3 owns backend enforcement, durable effects and storage lifecycle; 5.1 owns independent load and correctness evidence. 2.1 owns product targets, 4.2 security policy, 4.4 payment invariants, 10.1 resource costs, 10.2 operational recovery and 9.1 production go/no-go. For material load balancing, mixed-load, durable job/upload recovery or release/CI/CD/SLO/rollback acceptance, also read `references/release-slo-gate-acceptance.md` and apply relevant budget, isolation, non-vacuous measurement, build, telemetry and compatibility gates. No live execution, external specialist or release authorisation follows from this reference.
 

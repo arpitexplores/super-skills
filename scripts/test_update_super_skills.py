@@ -67,6 +67,15 @@ class PackageTest(unittest.TestCase):
                 matches = guidance.search(ROOT, query, scope="references")
                 self.assertIn("references/" + expected, [hit["path"] for hit in matches])
 
+    def test_privacy_and_recovery_lookup(self):
+        for query, expected in [
+            ("rights request", "privacy-and-data-governance.md"),
+            ("restore point", "release-slo-gate-acceptance.md"),
+        ]:
+            with self.subTest(query=query):
+                matches = guidance.search(ROOT, query, scope="references")
+                self.assertIn("references/" + expected, [hit["path"] for hit in matches])
+
     def test_missing_and_changed_file(self):
         files=integrity.read_local(ROOT)
         files.pop("LICENSE")

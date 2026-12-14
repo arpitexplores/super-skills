@@ -40,6 +40,13 @@ Verify the map against accessible provider configuration and observed deployment
 - Where rollback is unsafe, block it and use an approved forward-fix, compatible restore, tested backup or other recovery plan. Name the decision owner, data-loss/risk conditions, dependencies, RTO/RPO where relevant and what approval is required.
 - After an authorised recovery, verify the actual restored release/version, health, safe data state and at least one critical user journey. Report what was inspected versus what was only proposed; do not assert recovery from a plan.
 
+### Verify the affected scope
+
+- A partial launch needs evidence that shared scripts, jobs, destinations and restored defaults cannot activate the held capability. Reuse unaffected checks. Revisit a wording change if it promises an outcome such as completed erasure while the operation can still be pending or fail. Check the promise against the underlying result.
+- For a critical outage, trace dependencies shared by the service, alerts, operator access and recovery. Check who notices an absent success and who takes over if a warning goes unanswered. With the affected channel assumed unavailable, verify an independent route and the ability to act. Distinguish a proposed fallback, a walkthrough and demonstrated recovery by the responsible operator.
+- Compare elapsed recovery time and the last trustworthy restore point with agreed time and data-loss limits. Identify missing or uncertain intervals. Reconcile later cancellations, permissions, data restrictions and external effects before allowing affected reads, retries or deliveries. Check backlog age, drain capacity and outcomes. Report availability, safe resumption, remaining duties and recipient acceptance separately.
+- For example, an older copy contains a scheduled delivery cancelled after the snapshot. A healthy service and a draining queue cannot prove safe dispatch. Check the cancellation against authoritative evidence, prevent stale delivery and reconcile any uncertain earlier attempt. Allow demonstrably independent work to resume within existing authority.
+
 ## Small synthetic Super Skills-only fixture
 
 Use mock responses and in-memory data, without contacting a real provider or writing files. Choose a simulated release `release-B`, a known expected build artefact and runtime start command, an error ratio threshold of 1% and a minimum of 100 representative requests over a recent approved interval.

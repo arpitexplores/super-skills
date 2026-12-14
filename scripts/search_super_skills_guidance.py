@@ -16,6 +16,7 @@ REFERENCE_FILES = (
     'references/design-quality-acceptance.md',
     'references/routing-rules.md',
     'references/project-continuity-and-review.md',
+    'references/privacy-and-data-governance.md',
     'references/specialist-policy.md',
     'references/update-policy.md',
     'references/automation-polling-reliability.md',

@@ -39,6 +39,8 @@ The core skill needs no extra dependencies or connected accounts. Python and Git
 - Create a reusable design system for my SaaS dashboard.
 - Plan a full-stack feature across the UI, API and database.
 - Review my application's authentication and security.
+- Review how we handle a deletion request across our app, suppliers and backups.
+- Check whether our support team can recover access during an email outage.
 - Prepare a marketing launch plan with measurable goals.
 - Design a reliable automation with retries and approval gates.
 
