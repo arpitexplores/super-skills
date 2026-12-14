@@ -15,6 +15,7 @@ Browse complete workflows by the outcome you want to achieve. Each workflow can 
 * **2.1 AI Product Development Prompt** [Workflow](prompts/02-product-planning-architecture/2.1-ai-product-development.md)
 * **2.2 Product Discovery, Market Validation & Monetisation Strategy Prompt** [Workflow](prompts/02-product-planning-architecture/2.2-product-discovery-market-validation-and-monetisation-strategy.md)
 * **2.3 Product Analytics, User Activation & Retention Optimisation Prompt** [Workflow](prompts/02-product-planning-architecture/2.3-product-analytics-user-activation-and-retention-optimisation.md)
+* **2.4 Business Financial Modelling & Decision Support Prompt** [Workflow](prompts/02-product-planning-architecture/2.4-business-financial-modelling-and-decision-support.md)
 
 ## 03 UI, UX and design
 

@@ -12,6 +12,12 @@ Checks the installed identity, full package manifest, prompt hashes and clean ch
 
 An explicit request to update Super Skills authorises replacing the in-scope installation with the verified official release, including its bundled workflow changes. For a general update request, use the official latest stable release. If the user requested a specific release, use that release. Verify the release status, the `vX.Y.Z` tag and its exact peeled commit. A request to check for updates or preview changes is read-only.
 
+## Crossing the 53-workflow limit
+
+For a Git installation with the old 53-workflow validator, a direct preview or update to v2.6.0 will fail. Do not disable validation. For a requested upgrade verify the official stable v2.5.1 tag and commit as well as the intended target. Check that both releases are available, ordered on public main and compatible with the installation. If either is missing, stop. For a preview only, compare in an isolated checkout without moving the installation.
+
+Apply v2.5.1 first with the installed updater. Verify its local check and version, then invoke its updater in a new process for the target. Verify and report both steps. Stop on any failure. Each step records its immediate predecessor. A rollback after the second step returns to v2.5.1 with the previous 53 workflows, not directly to v2.5.0. Do not assume this path covers old standalone skills or other incompatible packages.
+
 ## Preview without applying
 
 For a read-only release comparison, run:

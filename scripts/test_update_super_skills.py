@@ -32,7 +32,10 @@ def set_version(root,new):
 
 class PackageTest(unittest.TestCase):
     def test_real_package(self):
-        self.assertEqual(integrity.validate(integrity.read_local(ROOT))["route_count"],53)
+        files = integrity.read_local(ROOT)
+        report = integrity.validate(files)
+        self.assertEqual(report["route_count"], json.loads(files["references/routes.json"])["workflow_count"])
+        self.assertIn("prompts/02-product-planning-architecture/2.4-business-financial-modelling-and-decision-support.md", report["pins"])
 
     def test_workflow_count_must_match_release(self):
         files = integrity.read_local(ROOT)
@@ -105,14 +108,14 @@ class UpdateTest(unittest.TestCase):
             p=self.src/path
             p.parent.mkdir(parents=True,exist_ok=True)
             p.write_bytes(data)
-        set_version(self.src,"2.0.0")
+        set_version(self.src,"2.6.0")
         manifest(self.src)
         cmd(self.src,"init","-b","main")
         cmd(self.src,"config","user.name","Fixture")
         cmd(self.src,"config","user.email","fixture@example.test")
         cmd(self.src,"add","-A")
         cmd(self.src,"commit","-m","Initial")
-        cmd(self.src,"tag","v2.0.0")
+        cmd(self.src,"tag","v2.6.0")
         cmd(self.src,"remote","add","origin",str(self.remote))
         cmd(self.src,"push","origin","main","--tags")
         cmd(base,"clone","--branch","main",str(self.remote),str(self.checkout))
@@ -121,14 +124,14 @@ class UpdateTest(unittest.TestCase):
         p.start(); self.addCleanup(p.stop)
 
     def publish(self, change=None, refresh=True):
-        set_version(self.src,"2.0.1")
+        set_version(self.src,"2.6.1")
         if change:
             change()
         if refresh:
             manifest(self.src)
         cmd(self.src,"add","-A")
         cmd(self.src,"commit","-m","New version")
-        cmd(self.src,"tag","v2.0.1")
+        cmd(self.src,"tag","v2.6.1")
         cmd(self.src,"push","origin","main","--tags")
         return cmd(self.src,"rev-parse","HEAD")
 
@@ -157,7 +160,7 @@ class UpdateTest(unittest.TestCase):
         def replace_validator():
             (self.src / "scripts" / "validate_super_skills.py").write_text("raise SystemExit(41)\n")
         target=self.publish(replace_validator)
-        code, _, stderr = self.run_cli("--apply", "--tag", "v2.0.1", "--commit", target, "--allow-prompt-changes")
+        code, _, stderr = self.run_cli("--apply", "--tag", "v2.6.1", "--commit", target, "--allow-prompt-changes")
         self.assertEqual((code, stderr), (0, ""))
         self.assertEqual(cmd(self.checkout,"rev-parse","HEAD"),target)
         self.assertEqual(updater.rollback(self.checkout),0)
@@ -169,12 +172,12 @@ class UpdateTest(unittest.TestCase):
 
         def invalid_read(root):
             files = read_local(root)
-            if files["VERSION"].strip() == b"2.0.1":
+            if files["VERSION"].strip() == b"2.6.1":
                 files["README.md"] += b"invalid package read"
             return files
 
         with patch.object(integrity, "read_local", invalid_read):
-            result = self.run_cli("--apply", "--tag", "v2.0.1", "--commit", target)
+            result = self.run_cli("--apply", "--tag", "v2.6.1", "--commit", target)
             self.assert_failed_checkout(
                 result, "Update: Local package validation failed: Package hash mismatch: README.md",
                 self.first, target, target, "clean", previous=self.first, last=target,
@@ -196,7 +199,7 @@ class UpdateTest(unittest.TestCase):
             return git(root, *args, **kwargs)
 
         with patch.object(updater, "git", fail_last_ref):
-            result = self.run_cli("--apply", "--tag", "v2.0.1", "--commit", target)
+            result = self.run_cli("--apply", "--tag", "v2.6.1", "--commit", target)
         self.assert_failed_checkout(
             result, "Update: fixture last-update write failed",
             self.first, target, target, "clean", previous=self.first, last="missing",
@@ -205,7 +208,7 @@ class UpdateTest(unittest.TestCase):
 
     def test_failure_after_rollback_reset(self):
         target = self.publish()
-        self.assertEqual(updater.perform(self.checkout, True, "v2.0.1", target), 0)
+        self.assertEqual(updater.perform(self.checkout, True, "v2.6.1", target), 0)
         git = updater.git
 
         def edit_after_reset(root, *args, **kwargs):
@@ -242,7 +245,7 @@ class UpdateTest(unittest.TestCase):
             return git(root, *args, **kwargs)
 
         with patch.object(updater, "git", fail_inspection):
-            result = self.run_cli("--apply", "--tag", "v2.0.1", "--commit", target)
+            result = self.run_cli("--apply", "--tag", "v2.6.1", "--commit", target)
         self.assert_failed_checkout(
             result, "Update: fixture failure after merge",
             self.first, target, "unknown", "unknown", previous="unknown", last="missing",
@@ -265,9 +268,9 @@ class UpdateTest(unittest.TestCase):
 
         target = self.publish(replace_validator)
         before = self.checkout_state()
-        code, stdout, stderr = self.run_cli("--preview", "--tag", "v2.0.1", "--commit", target)
+        code, stdout, stderr = self.run_cli("--preview", "--tag", "v2.6.1", "--commit", target)
         self.assertEqual((code, stderr), (0, ""))
-        self.assertIn("Target release: v2.0.1 " + target, stdout)
+        self.assertIn("Target release: v2.6.1 " + target, stdout)
         self.assertIn("Changed workflow pins: 0", stdout)
         self.assertIn("PREVIEW ONLY", stdout)
         self.assertEqual(self.checkout_state(), before)
@@ -275,11 +278,11 @@ class UpdateTest(unittest.TestCase):
     def test_preview_reports_pin_changes_and_refuses_wrong_commit(self):
         target = self.publish(self.change_workflow_pin)
         before = self.checkout_state()
-        code, stdout, stderr = self.run_cli("--preview", "--tag", "v2.0.1", "--commit", target)
+        code, stdout, stderr = self.run_cli("--preview", "--tag", "v2.6.1", "--commit", target)
         self.assertEqual((code, stderr), (0, ""))
         self.assertIn("Changed workflow pins: 1", stdout)
         self.assertIn("prompts/01-client-engagement-commercial/1.1-", stdout)
-        code, _, stderr = self.run_cli("--preview", "--tag", "v2.0.1", "--commit", self.first)
+        code, _, stderr = self.run_cli("--preview", "--tag", "v2.6.1", "--commit", self.first)
         self.assertEqual(code, 2)
         self.assertIn("Release tag does not match", stderr)
         self.assertEqual(self.checkout_state(), before)
@@ -287,20 +290,20 @@ class UpdateTest(unittest.TestCase):
     def test_wrong_commit(self):
         self.publish()
         with self.assertRaisesRegex(updater.UpdateRefused,"does not match"):
-            updater.perform(self.checkout,True,"v2.0.1",self.first)
+            updater.perform(self.checkout,True,"v2.6.1",self.first)
         self.assert_unchanged()
 
     def test_dirty_checkout(self):
         target=self.publish()
         (self.checkout/"README.md").write_text("local change")
         with self.assertRaisesRegex(updater.UpdateRefused,"Local changes"):
-            updater.perform(self.checkout,True,"v2.0.1",target)
+            updater.perform(self.checkout,True,"v2.6.1",target)
         self.assert_unchanged()
 
     def test_invalid_manifest(self):
         target=self.publish(refresh=False)
         with self.assertRaisesRegex(updater.UpdateRefused,"hash mismatch"):
-            updater.perform(self.checkout,True,"v2.0.1",target)
+            updater.perform(self.checkout,True,"v2.6.1",target)
         self.assert_unchanged()
 
     def test_previous_identity_refused(self):
@@ -309,7 +312,7 @@ class UpdateTest(unittest.TestCase):
             p.write_text(p.read_text().replace("name: super-skills","name: another-skill"))
         target=self.publish(change)
         with self.assertRaisesRegex(updater.UpdateRefused,"identity"):
-            updater.perform(self.checkout,True,"v2.0.1",target)
+            updater.perform(self.checkout,True,"v2.6.1",target)
         self.assert_unchanged()
 
     def change_workflow_pin(self):
@@ -323,7 +326,7 @@ class UpdateTest(unittest.TestCase):
 
     def test_apply_updates_verified_workflow_and_reports_changed_pin(self):
         target = self.publish(self.change_workflow_pin)
-        code, stdout, stderr = self.run_cli("--apply", "--tag", "v2.0.1", "--commit", target)
+        code, stdout, stderr = self.run_cli("--apply", "--tag", "v2.6.1", "--commit", target)
         self.assertEqual((code, stderr), (0, ""))
         self.assertIn("Changed workflow pins: 1", stdout)
         self.assertIn("prompts/01-client-engagement-commercial/1.1-", stdout)
@@ -337,7 +340,7 @@ class UpdateTest(unittest.TestCase):
             workflow.write_bytes(workflow.read_bytes() + b"\nUnpinned fixture change.\n")
 
         target = self.publish(change_workflow_without_pin)
-        code, _, stderr = self.run_cli("--apply", "--tag", "v2.0.1", "--commit", target)
+        code, _, stderr = self.run_cli("--apply", "--tag", "v2.6.1", "--commit", target)
         self.assertEqual(code, 2)
         self.assertIn("Workflow hash mismatch", stderr)
         self.assert_unchanged()
@@ -353,7 +356,7 @@ class UpdateTest(unittest.TestCase):
         exclude.write_text("extra.txt\n")
         (self.checkout/"extra.txt").write_text("local file")
         with self.assertRaisesRegex(updater.UpdateRefused,"Unexpected file"):
-            updater.perform(self.checkout,True,"v2.0.1",target)
+            updater.perform(self.checkout,True,"v2.6.1",target)
         self.assert_unchanged()
         self.assertEqual((self.checkout/"extra.txt").read_text(),"local file")
 

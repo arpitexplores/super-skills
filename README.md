@@ -10,6 +10,9 @@ Describe what you want to accomplish. Super Skills is designed to select the rel
 
 ## What you can do
 
+- Estimate client work, check retainer capacity and forecast cost to complete.
+- Compare business options, model cash flow and find the point where a decision changes.
+- Plan a social calendar, prepare creative assets and check scheduling coverage.
 - Build websites, SaaS products, full stack applications and reliable APIs.
 - Plan products, validate ideas and design user experiences.
 - Develop AI applications, agents, RAG systems and data pipelines.
@@ -110,6 +113,8 @@ The complete workflows are included in one package; earlier standalone skills ar
 ## Updates and rollback
 
 An explicit request to update covers the verified release and its bundled workflow changes. A request to check for updates is read-only. For Git installations, the optional updater needs Git and Python 3.9+. It defaults to a local check and never updates automatically. Use `--preview` to review changes without replacing anything. Use `--apply` with the verified tag and commit when the user asks to update. See the [update policy](references/update-policy.md) for the verification steps, refusal cases and rollback.
+
+Git installations on v2.5.0 use a validator that accepts exactly 53 workflows. For an authorised upgrade to v2.6.0, verify and apply v2.5.1 first, then verify and apply v2.6.0. Check each tag and commit separately. This intermediate update keeps the same workflows. See the [Git upgrade steps](references/update-policy.md#crossing-the-53-workflow-limit). Copied installations can go directly to the verified target.
 
 For ZIP or copied installations, verify a staged replacement first and preserve the prior complete folder outside discovery. If an update fails, stop and preserve both versions. With separate rollback approval, restore the complete prior folder and verify integrity and discovery again. Never merge versions or discard user modifications.
 

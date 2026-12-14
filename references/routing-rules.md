@@ -37,6 +37,7 @@ Use the descriptions in `references/routes.json` to select a plausible owner, th
 | Client onboarding, access requests and kickoff | 1.4 | 9.2 transferring control at handover |
 | Delivery progress, milestone acceptance or scope change | 1.5 | 1.2 revised quote or 1.3 proposed contract terms |
 | Product architecture, project foundations and technical continuity | 2.1 | 2.2 deciding what to build or 6.1 editorial standards |
+| Standalone financial model, cash flow forecast, break-even or sensitivity analysis, model audit or financial build-or-buy decision | 2.4 | 1.2 price a client engagement, 1.5 manage agreed work, 2.2 test customer demand or packaging, 10.1 compare infrastructure costs |
 | UI screen, working website, accessible interactive carousel | 3.1 | 11.1 static graphic design or 8.13 a conversion landing page |
 | Visual preferences, reusable interface design tokens | 3.2 | 3.1 implementation |
 | Single generated brand image or edit | 8.5 | 11.1 composed graphic |
@@ -52,7 +53,7 @@ Use the descriptions in `references/routes.json` to select a plausible owner, th
 | Finished LinkedIn company-page post | 8.8 | 8.6 positioning |
 | Organic Reddit community research or replies | 8.1 | 8.20 other social channels |
 | Reddit-specific paid advert | 8.2 | 8.19 general paid media |
-| General Instagram, TikTok, Threads or multi-channel organic copy | 8.20 | 8.21 live publishing |
+| Editorial calendar, content mix, general Instagram, TikTok, Threads or multi-channel organic copy | 8.20 | 8.21 live publishing |
 | Organic publishing plan, account queues, scheduling, publication or status checks | 8.21 | 8.20 editorial calendar and drafting |
 | Content performance and what to repeat | 8.9 | 8.16 audience research or 2.3 product retention |
 | Multi-platform paid media budget, audience, measurement | 8.19 | 8.21 organic publishing |
@@ -103,6 +104,8 @@ For 7.1 SEO/AEO audits and 7.2 authorised SEO implementation, read the complete 
 For 4.8 production model monitoring, rollout, promotion or rollback decisions, read the complete 4.8 workflow, then the complete `references/ai-operations-acceptance.md`. Apply the relevant quality, comparison and recovery checks to the model-backed behaviour. Use 4.7 for building data pipelines, 4.6 for AI application implementation and 9.4 for infrastructure when requested as distinct deliverables.
 
 For **incremental polling** design, review or approved execution, select and read complete 12.1 first, then consult the narrowly scoped `references/automation-polling-reliability.md` for equal timestamps, late arrivals, stable cursors, daylight-saving schedules and ambiguous downstream acknowledgements. It adds an illustrative acceptance fixture, not a required external platform or another master prompt.
+
+For material forecasts, profitability or choice of investment in a project, use `references/financial-model-checks.md` after the selected workflow. Follow the requested decision. A quote can use margin calculations without becoming a separate modelling exercise. Use 2.4 for an independently requested financial model. Product pricing and validation stay with 2.2. Reuse existing demand, retention, AI usage and cost evidence.
 
 For a substantive competitive product review, read complete 2.2 and then complete `references/competitive-review-acceptance.md`. Reuse the evidence in later roadmap and go-to-market work without repeating the comparison.
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.6.0
+
+- Add 2.4 for business financial modelling, cash flow, decision thresholds and forecast reviews. Keep routine quotes, product validation and infrastructure decisions with their existing workflows.
+- Improve discovery, estimates, AI-assisted effort, retainers, onboarding and change forecasts across 1.1 to 1.5.
+- Agree material creative preferences before a series, reuse approved assets and check each placement, audio handoff and publishing queue. Keep a simple request simple.
+- Git installations with the old 53-workflow check need v2.5.1 first. ZIP and copied installations can go directly to this release.
+
 ## 2.5.1
 
 - Prepare Git installations for the addition of workflow 2.4 in v2.6.0. Check the declared catalogue size, required workflows and individual file hashes during updates and rollback. Later releases can add workflows without another fixed limit. All 53 existing workflows are unchanged.

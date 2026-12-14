@@ -28,6 +28,7 @@ REFERENCE_FILES = (
     'references/website-content-strategy.md',
     'references/content-quality-acceptance.md',
     'references/project-budget.md',
+    'references/financial-model-checks.md',
     'references/caching-and-database-strategy.md',
     'references/request-latency-diagnosis.md',
     'references/competitive-review-acceptance.md',
