@@ -1,29 +1,25 @@
 # Super Skills
 
-![Licence: MIT](https://img.shields.io/badge/licence-MIT-green) ![Release](https://img.shields.io/github/v/release/arpitexplores/super-skills)
+[![Latest release](https://img.shields.io/github/v/release/arpitexplores/super-skills?label=release&color=1677a0)](https://github.com/arpitexplores/super-skills/releases/latest) [![54 workflows](https://img.shields.io/badge/workflows-54-087e8b)](CATALOGUE.md) [![MIT licence](https://img.shields.io/badge/licence-MIT-985609)](LICENSE)
 
-**One skill. Complete workflows. Practical guidance across your projects.**
+Super Skills is an open-source **Agent Skill for Codex, Claude Code and Google Antigravity**. Install it once to give your AI coding agent [54 workflows across 12 categories](CATALOGUE.md), from planning and full-stack development to testing, SEO and marketing.
 
-Super Skills is an open source Agent Skill for AI coding, product development, design, AI search visibility, marketing and business operations. Install it once rather than managing separate skills for every task.
+Describe the result you want. For example, ask your agent to review a booking site before launch. Super Skills guides it through the relevant checks, separates verified results from open risks and flags anything that needs your approval. You can use the same skill to estimate the project, design the booking flow or write the website copy.
 
-Describe what you want to accomplish. Super Skills is designed to select the relevant complete workflow and apply its instructions to your project, from planning and research through implementation, testing and optimisation.
+[Get started](#get-started) · [Installation](#installation) · [Example requests](#example-requests) · [Compatibility](#compatibility-and-troubleshooting) · [Updates and rollback](#updates-and-rollback)
 
 ## What you can do
 
-- Estimate client work, check retainer capacity and forecast cost to complete.
-- Compare business options, model cash flow and find the point where a decision changes.
-- Plan a social calendar, prepare creative assets and check scheduling coverage.
-- Build websites, SaaS products, full stack applications and reliable APIs.
-- Plan products, validate ideas and design user experiences.
-- Develop AI applications, agents, RAG systems and data pipelines.
-- Plan and write websites that combine education, services and sales. Review the wording against your voice, evidence and reader needs.
-- Improve SEO, AEO, marketing campaigns and growth strategies.
-- Review security, accessibility, performance and release readiness.
-- Manage cloud infrastructure, costs, creative production and automation.
+| Task | Examples |
+| --- | --- |
+| [Client work](CATALOGUE.md#01-client-engagement-and-commercial) and [product planning](CATALOGUE.md#02-product-planning-and-architecture) | Scope client work, estimate costs, check retainer capacity and forecast cash flow. |
+| [UI/UX design](CATALOGUE.md#03-ui-ux-and-design) and [engineering](CATALOGUE.md#04-engineering-and-ai-agents) | Validate a product idea, design a UI, build a full-stack app or connect APIs, AI agents and data pipelines. |
+| [Testing](CATALOGUE.md#05-testing-and-quality-assurance) and [release readiness](CATALOGUE.md#09-deployment-and-client-handover) | Check security, privacy, accessibility, performance and recovery before deployment or client handover. |
+| [Content](CATALOGUE.md#06-content-and-documentation) and [SEO](CATALOGUE.md#07-seo-and-search-visibility) | Write website copy, audit technical SEO and review answer engine optimisation (AEO) for AI search. |
+| [Marketing](CATALOGUE.md#08-marketing-and-growth) and [creative production](CATALOGUE.md#11-creative-production) | Plan campaigns, write social posts, prepare graphics and video briefs, and check publishing schedules. |
+| [Operations](CATALOGUE.md#10-operations-and-resource-efficiency) and [automation](CATALOGUE.md#12-automation-and-connected-workflows) | Check recovery plans, control cloud costs and automate recurring work across apps. |
 
-The core skill works with the tools your agent already has. No additional skills, subscriptions or connected accounts are required to use the included guidance. Optional integrations depend on the task and your available tools.
-
-[Install](#installation) · [Example requests](#example-requests) · [Updates and rollback](#updates-and-rollback) · [Workflow catalogue](CATALOGUE.md) · [Release history](CHANGELOG.md)
+[Browse all workflows](CATALOGUE.md) · [Release history](CHANGELOG.md)
 
 ## Get started
 
@@ -31,7 +27,7 @@ Ask your AI agent:
 
 > Install Super Skills from https://github.com/arpitexplores/super-skills using the latest stable release. Confirm its exact tag and commit, verify the complete package and my agent's skills directory, and ask before installing or replacing anything. Install the complete folder as super-skills and verify discovery in a fresh session. Do not install additional tools or remove other skills.
 
-The core skill needs no extra dependencies or connected accounts. Python and Git are optional maintenance tools.
+The included guidance needs no extra skills, subscriptions or connected accounts. Optional integrations depend on your tools and permissions. Python and Git are optional maintenance tools.
 
 ## Example requests
 
