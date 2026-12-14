@@ -13,7 +13,8 @@ Describe what you want to accomplish. Super Skills is designed to select the rel
 - Build websites, SaaS products, full stack applications and reliable APIs.
 - Plan products, validate ideas and design user experiences.
 - Develop AI applications, agents, RAG systems and data pipelines.
-- Improve SEO, AEO, content, marketing campaigns and growth strategies.
+- Plan and write websites that combine education, services and sales. Review the wording against your voice, evidence and reader needs.
+- Improve SEO, AEO, marketing campaigns and growth strategies.
 - Review security, accessibility, performance and release readiness.
 - Manage cloud infrastructure, costs, creative production and automation.
 

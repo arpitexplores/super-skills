@@ -213,7 +213,7 @@
       "title": "Project Testing and Quality Assurance Prompt",
       "intent": "Test app and website functionality, security, scalability and independent design or editorial acceptance. Verify routes/templates, navigation/footer links, buttons, forms, placeholder copy, mobile menus, overflow, imagery and asynchronous status/retry/cancellation effects. Report untested and failed mandatory criteria.",
       "file": "prompts/05-testing-quality-assurance/5.1-project-testing-and-quality-assurance.md",
-      "git_blob_sha": "0579bd9f9a69544c67c0d3d173036b1e834caa8a",
+      "git_blob_sha": "1f949431ef5fa4a7cf55247bcff3a240574415a0",
       "optional_external_sources": [
         "R002",
         "R021",
@@ -226,9 +226,9 @@
     {
       "id": "6.1",
       "title": "Content and Documentation Governance Prompt",
-      "intent": "Establish reusable content foundations for voice, messaging, writing patterns and SEO. AI self-review checks outputs against independently defined editorial criteria and must reject unnatural yet technically valid copy. External validators remain optional.",
+      "intent": "Establish reusable writing standards, voice, documentation, content governance and editorial checks. Review drafts against independent criteria and preserve meaning across edits. External validators remain optional.",
       "file": "prompts/06-content-documentation/6.1-content-and-documentation-governance.md",
-      "git_blob_sha": "9a00ef1c443705a4b6c44a9b6300bbaae050ce47",
+      "git_blob_sha": "aaac65c3d5193d54e8dce6dd8a7e46cab65b6c32",
       "optional_external_sources": [
         "R008",
         "R020"
@@ -339,7 +339,7 @@
       "title": "Personal & Business Positioning and Messaging Strategy Prompt",
       "intent": "Develop evidence-based personal, business or combined positioning, brand voice, audiences and content themes. Includes a LinkedIn company tagline workflow with varied structures, evidence-backed claims, audience language and the 120-character limit. Independent and cross-platform. Also covers canonical links in social biographies and accurate eligible local business listings. Use the Value Proposition Canvas to choose a credible brand promise.",
       "file": "prompts/08-marketing-growth/8.6-personal-and-business-positioning-and-messaging-strategy.md",
-      "git_blob_sha": "a80cbf44734244167ef3dbf321b9d9cdb5d3302a",
+      "git_blob_sha": "9634a2cd9624af742491deeb94bf8d53336b8bf6",
       "optional_external_sources": [
         "R008",
         "R020"
@@ -460,9 +460,9 @@
     {
       "id": "8.17",
       "title": "Complete Website Content Strategy, Research & Copywriting Prompt",
-      "intent": "Plan, research, write or audit complete website content. Map intent, questions, proof and keywords; apply sourced page-specific targets, credible claims, FAQs and llms.txt planning, useful comparisons and programmatic page eligibility. Independently usable.",
+      "intent": "Plan, research, draft or review whole websites, mixed-purpose sites and individual website sections. Agree substantial direction and voice, preserve terms and show exact revisions. Map intent, proof, sourced page targets, keywords, FAQs, llms.txt and programmatic eligibility.",
       "file": "prompts/08-marketing-growth/8.17-complete-website-content-strategy-research-and-copywriting.md",
-      "git_blob_sha": "ee90674ed61ba54882052a5ae96195933014e0ab",
+      "git_blob_sha": "521ce6218641219e9c62eec8c14617f33524cf63",
       "optional_external_sources": [
         "R008",
         "R029",

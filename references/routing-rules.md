@@ -61,7 +61,7 @@ Use the descriptions in `references/routes.json` to select a plausible owner, th
 | Webinar outline, teaching sequence and presenter script | 8.11 | 11.2 producing the film |
 | Lead magnet, gating and delivery strategy | 8.12 | 8.13 sign-up page or 6.2 email consent |
 | Competitive product review to inform product or pricing decisions | 2.2 | 8.6 positioning copy; 8.18 go-to-market strategy |
-| Multi-page finished website copy | 8.17 | 8.13 standalone conversion landing page |
+| Website strategy, multi-page copy, website rewrites or a selected ordinary site page or section | 8.17 | 8.13 standalone conversion landing page, 8.14 article, 6.1 reusable policy |
 | One conversion landing page, including copy and implementation | 8.13 | 8.17 whole-site content or 3.1 UI-only work |
 | One website article | 8.14 | 8.15 Medium-specific editorial work |
 | Medium story, adaptation or publication submission | 8.15 | 8.14 website article |
@@ -95,6 +95,8 @@ For actual rendered UI, accessibility, responsive design or interaction QA, the 
 For material capacity and mixed-workload architecture, 9.4 owns infrastructure allocation and 4.3 owns backend enforcement, durable effects and storage lifecycle; 5.1 owns independent load and correctness evidence. 2.1 owns product targets, 4.2 security policy, 4.4 payment invariants, 10.1 resource costs, 10.2 operational recovery and 9.1 production go/no-go. For material load balancing, mixed-load, durable job/upload recovery or release/CI/CD/SLO/rollback acceptance, also read `references/release-slo-gate-acceptance.md` and apply relevant budget, isolation, non-vacuous measurement, build, telemetry and compatibility gates. No live execution, external specialist or release authorisation follows from this reference.
 
 For 9.1 deployment or 9.2 handover where multiple environments must be verified, read the complete selected workflow and `references/release-slo-gate-acceptance.md`. Reuse the environment map in the project's existing records and make each readiness decision in its own scope.
+
+For a mixed-purpose website, 8.17 owns the whole journey. Use `references/website-content-strategy.md` for substantive direction, including unsettled website voice in 8.6. For substantial website writing (including 8.13 and 8.14), governance in 6.1 and independent editorial checks in 5.1, use `references/content-quality-acceptance.md`. Keep the chosen workflow responsible. Do not turn a targeted edit into a full strategy review or load every related workflow. A request for website implementation alone does not reopen approved copy.
 
 For 7.1 SEO/AEO audits and 7.2 authorised SEO implementation, read the complete selected workflow, then the complete `references/seo-url-acceptance.md`. Apply the applicable evidence ledger, mandatory numerical keyword assessment, FAQ/llms.txt and URL-level checks for audits and implementation. A 7.1 request limited to a performance report from supplied exports uses the same complete workflow and reference, with the reporting criteria and supplied evidence. Keep crawl, page and index checks for a requested audit. For 8.17 website content, consult the reference for substantive SEO research, benchmarks, question mapping or programmatic planning where relevant. The reference does not permit unapproved crawling, writes or account access.
 

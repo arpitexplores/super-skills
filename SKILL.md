@@ -3,7 +3,7 @@ name: super-skills
 description: "Use for even brief client scopes, product plans, UI/UX, API performance, AI, QA test plans, documentation, SEO/AEO, social post drafts, marketing, launch readiness, cloud costs, graphics, video and cross-app automation. Covers longer projects and technical reviews, proposals, architecture, backend and agent engineering, databases, security, design systems, email, content, deployment, client handover, maintenance and resource optimisation. Read the matching workflow in full before optional specialists. Also use to check, update or roll back Super Skills. Respect explicitly selected alternatives and skip unrelated tasks such as simple spelling corrections."
 license: MIT
 metadata:
-  version: "2.4.0"
+  version: "2.5.0"
 ---
 
 # Super Skills
@@ -59,6 +59,10 @@ For a vague request to resume or take over, inspect enough authorised project co
 5. When a task calls for a specific existing rule or framework pattern, use the **optional** local `python3 -B <skill-root>/scripts/search_super_skills_guidance.py '<terms>'` lookup if Python is already available. Treat results as pointers to supporting text, not authoritative current standards or proof of full prompt loading; read the complete relevant source and check official documentation when needed. Do not invoke it for every request or install dependencies.
 6. Consider optional specialist expertise only if a concrete additional capability is needed. Read `references/specialist-policy.md`. Check the actual environment before claiming a skill, MCP server, CLI, browser, credentials or service is available. **Never install, connect or invoke an external specialist automatically**.
 7. Complete the permitted work, then check each relevant mandatory criterion against actual evidence, failure, blocked status or justified inapplicability. Differentiate a proposed plan from an executed and verified result. Static compilation, mocked checks and source inspection do not establish browser-rendered behaviour, production reachability or end-to-end execution.
+
+### Writing and editorial review
+
+Check all audience-facing content, including in-chat drafts, against the brief, verified facts, applicable owner preferences and intended reader outcome. Preserve terms, exceptions and certainty. Correct weak or misleading wording and recheck the final text. Keep small edits direct. For substantial website strategy or multi-page writing read `references/website-content-strategy.md` after the workflow. For a substantial new site or major rewrite, present the direction and any needed voice samples for owner approval before full copy unless already agreed. Use `references/content-quality-acceptance.md` for substantive website copy, editorial governance, consequential rewrites and editorial QA. Do not require extra setup or a printed checklist for routine work.
 
 ### Project continuity and critical review
 

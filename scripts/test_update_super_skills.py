@@ -43,6 +43,15 @@ class PackageTest(unittest.TestCase):
             for ref in re.findall(r"references/[a-z0-9_-]+[.]md",files[source].decode()):
                 self.assertIn(ref,indexed,f"{source} refers to unindexed guidance {ref}")
 
+    def test_editorial_guidance_lookup(self):
+        for query, expected in [
+            ("mixed site", "website-content-strategy.md"),
+            ("meaning preservation", "content-quality-acceptance.md"),
+        ]:
+            with self.subTest(query=query):
+                matches = guidance.search(ROOT, query, scope="references")
+                self.assertIn("references/" + expected, [hit["path"] for hit in matches])
+
     def test_missing_and_changed_file(self):
         files=integrity.read_local(ROOT)
         files.pop("LICENSE")

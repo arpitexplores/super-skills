@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.5.0
+
+- Agree the direction and writing style before drafting a substantial new website or major rewrite. Reuse approved choices for smaller edits.
+- Give educational, commercial and service pages distinct roles on the same site. Use research to decide what to write, where to put it and how to check it.
+- Check edits for changes to prices, conditions and promises. Review exact wording by page and section, including moves and removals.
+- Add both writing guides to offline search. Editorial review does not establish actual reader comprehension or enforce publication controls.
+
 ## 2.4.0
 
 - Connect product ideas and marketing copy to customer needs and supporting evidence with a shared Value Proposition Canvas guide.

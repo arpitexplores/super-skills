@@ -25,6 +25,8 @@ REFERENCE_FILES = (
     'references/seo-url-acceptance.md',
     'references/ai-operations-acceptance.md',
     'references/value-proposition-canvas.md',
+    'references/website-content-strategy.md',
+    'references/content-quality-acceptance.md',
     'references/project-budget.md',
     'references/caching-and-database-strategy.md',
     'references/request-latency-diagnosis.md',
