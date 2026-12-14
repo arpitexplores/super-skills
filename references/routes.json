@@ -462,7 +462,7 @@
       "title": "Complete Website Content Strategy, Research & Copywriting Prompt",
       "intent": "Plan, research, draft or review whole websites, mixed-purpose sites and individual website sections. Agree substantial direction and voice, preserve terms and show exact revisions. Map intent, proof, sourced page targets, keywords, FAQs, llms.txt and programmatic eligibility.",
       "file": "prompts/08-marketing-growth/8.17-complete-website-content-strategy-research-and-copywriting.md",
-      "git_blob_sha": "521ce6218641219e9c62eec8c14617f33524cf63",
+      "git_blob_sha": "8947d0b82347bf53b34d59d47ffa3ac845cdf737",
       "optional_external_sources": [
         "R008",
         "R029",
