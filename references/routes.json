@@ -543,7 +543,7 @@
       "title": "Client Handover & Operational Readiness Prompt",
       "intent": "Audit and complete client ownership and handover of service accounts, access, recovery, billing, assets, data, operations, support, documentation and training. Requires distinct client acceptance with evidence; no automatic transfers or account changes. Adds public policy ownership, customer data rights and production font, image and asset licence evidence.",
       "file": "prompts/09-deployment-client-handover/9.2-client-handover-and-operational-readiness.md",
-      "git_blob_sha": "c801ce27c5c315f136f499a811b48bb5d112d91d",
+      "git_blob_sha": "2fa8795fffe60c6a4b3b776f3fd976424cda116e",
       "optional_external_sources": [
         "R021",
         "R031"
