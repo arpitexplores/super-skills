@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.5.1
+
+- Prepare Git installations for the addition of workflow 2.4 in v2.6.0. Check the declared catalogue size, required workflows and individual file hashes during updates and rollback. Later releases can add workflows without another fixed limit. All 53 existing workflows are unchanged.
+
 ## 2.5.0
 
 - Agree the direction and writing style before drafting a substantial new website or major rewrite. Reuse approved choices for smaller edits.

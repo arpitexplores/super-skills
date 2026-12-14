@@ -34,6 +34,18 @@ class PackageTest(unittest.TestCase):
     def test_real_package(self):
         self.assertEqual(integrity.validate(integrity.read_local(ROOT))["route_count"],53)
 
+    def test_workflow_count_must_match_release(self):
+        files = integrity.read_local(ROOT)
+        wrong = "2.6.0" if len(json.loads(files["references/routes.json"])["prompts"]) == 53 else "2.5.1"
+        current = files["VERSION"].strip()
+        files["VERSION"] = (wrong + "\n").encode()
+        files["SKILL.md"] = files["SKILL.md"].replace(current, wrong.encode())
+        files[integrity.MANIFEST] = json.dumps({"schema_version": 1, "files": {
+            p: integrity.blob_sha(b) for p, b in files.items() if p != integrity.MANIFEST
+        }}).encode()
+        with self.assertRaisesRegex(ValueError, "complete workflows"):
+            integrity.validate(files)
+
     def test_offline_guidance_coverage(self):
         files=integrity.read_local(ROOT)
         prompts=set(integrity.validate(files)["pins"])

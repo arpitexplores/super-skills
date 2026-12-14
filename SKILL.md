@@ -3,7 +3,7 @@ name: super-skills
 description: "Use for even brief client scopes, product plans, UI/UX, API performance, AI, QA test plans, documentation, SEO/AEO, social post drafts, marketing, launch readiness, cloud costs, graphics, video and cross-app automation. Covers longer projects and technical reviews, proposals, architecture, backend and agent engineering, databases, security, design systems, email, content, deployment, client handover, maintenance and resource optimisation. Read the matching workflow in full before optional specialists. Also use to check, update or roll back Super Skills. Respect explicitly selected alternatives and skip unrelated tasks such as simple spelling corrections."
 license: MIT
 metadata:
-  version: "2.5.0"
+  version: "2.5.1"
 ---
 
 # Super Skills

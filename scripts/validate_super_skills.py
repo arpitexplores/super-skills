@@ -98,7 +98,13 @@ def validate(files):
     routes = json.loads(files["references/routes.json"])
     require(routes.get("schema_version") == 2 and routes.get("catalogue_name") == "Super Skills", "Unsupported route schema")
     items = routes.get("prompts")
-    require(isinstance(items, list) and len(items) == 53, "Expected 53 complete workflows")
+    # The installed validator checks both the incoming release and the rollback tree.
+    has_finance = tuple(map(int, version.split(".")[:2])) >= (2, 6)
+    expected_count = routes.get("workflow_count") if has_finance else 53
+    require(type(expected_count) is int and expected_count >= (54 if has_finance else 53),
+            "Invalid declared number of complete workflows")
+    require(isinstance(items, list) and len(items) == expected_count,
+            f"Expected {expected_count} complete workflows for {version}")
     registry = json.loads(files["references/specialist-sources.json"])
     require(isinstance(registry.get("sources"), list), "Invalid specialist registry")
     refs = [x["id"] for x in registry["sources"]]
@@ -118,9 +124,14 @@ def validate(files):
         require(len(files[path])>=500 and blob_sha(files[path])==item["git_blob_sha"], "Workflow hash mismatch: "+ident)
         ids.add(ident); pins[path]=item["git_blob_sha"]; links[ident]=path
     require({p for p in files if p.startswith("prompts/")}==set(pins), "Workflow file set mismatch")
-    require(len({i.split(".")[0] for i in ids})==12, "Expected 12 workflow categories")
+    # Protect the established routes even if a later release adds workflows or categories.
+    baseline = (5, 3, 2, 8, 1, 2, 2, 21, 4, 2, 2, 1)
+    required_ids = {f"{group}.{n}" for group, count in enumerate(baseline, 1)
+                    for n in range(1, count + 1)}
+    require(required_ids <= ids, "Missing established workflow IDs: " + ", ".join(sorted(required_ids - ids)))
     rows = CATALOGUE.findall(files["CATALOGUE.md"].decode("utf-8"))
-    require(len(rows)==53 and dict(rows)==links, "Catalogue route mismatch")
+    require(("2.4" in ids) == has_finance, "Financial workflow does not match package version")
+    require(len(rows)==len(links) and dict(rows)==links, "Catalogue route mismatch")
     for path in re.findall(r"(?:references|scripts)/[a-z0-9_/-]+\.(?:md|json|py)",skill):
         require(path in files, "Missing coordinator reference: "+path)
     return {"ok":True,"version":version,"route_count":len(ids),"prompt_files":len(pins),"package_files":len(files),"pins":pins}
