@@ -1,12 +1,14 @@
-# Super Skills
+# Super Skills – 54 Workflows for AI Coding Agents
+
+![Super Skills brings 54 workflows to OpenAI Codex, Claude Code and Google Antigravity](https://github.com/arpitexplores/super-skills/releases/download/v2.7.0/super-skills.png)
 
 [![Latest release](https://img.shields.io/github/v/release/arpitexplores/super-skills?label=release&color=1677a0)](https://github.com/arpitexplores/super-skills/releases/latest) [![54 workflows](https://img.shields.io/badge/workflows-54-087e8b)](CATALOGUE.md) [![MIT licence](https://img.shields.io/badge/licence-MIT-985609)](LICENSE)
 
-Super Skills is an open-source **Agent Skill for Codex, Claude Code and Google Antigravity**. Install it once to give your AI coding agent [54 workflows across 12 categories](CATALOGUE.md), from planning and full-stack development to testing, SEO and marketing.
+Super Skills is an open-source **Agent Skill for OpenAI Codex, Claude Code and Google Antigravity**. Install it once and access [54 reusable workflows across 12 categories](CATALOGUE.md), covering software development, design, testing, SEO, marketing and business operations.
 
 Describe the result you want. For example, ask your agent to review a booking site before launch. Super Skills guides it through the relevant checks, separates verified results from open risks and flags anything that needs your approval. You can use the same skill to estimate the project, design the booking flow or write the website copy.
 
-[Get started](#get-started) · [Installation](#installation) · [Example requests](#example-requests) · [Compatibility](#compatibility-and-troubleshooting) · [Updates and rollback](#updates-and-rollback)
+[Get started](#get-started) · [Installation](#installation) · [Example requests](#example-requests) · [FAQs](#frequently-asked-questions) · [Compatibility](#compatibility-and-troubleshooting) · [Updates and rollback](#updates-and-rollback)
 
 ## What you can do
 
@@ -32,12 +34,17 @@ The included guidance needs no extra skills, subscriptions or connected accounts
 ## Example requests
 
 - Audit my website's technical SEO and AI search visibility without changing files.
+- Audit my website's content and recommend improvements for search engines and AI answers.
 - Create a reusable design system for my SaaS dashboard.
 - Plan a full-stack feature across the UI, API and database.
+- Review my code changes for bugs, security risks and missing tests.
 - Review my application's authentication and security.
 - Review how we handle a deletion request across our app, suppliers and backups.
 - Check whether our support team can recover access during an email outage.
+- Compare hosting options for my application based on traffic, reliability and cost.
+- Build a cash flow forecast and calculate when my business will break even.
 - Prepare a marketing launch plan with measurable goals.
+- Create a 30-day social media content calendar using my existing brand guidelines.
 - Design a reliable automation with retries and approval gates.
 
 Describe the outcome naturally, or explicitly select the skill when your agent supports it. Browse the [full workflow catalogue](CATALOGUE.md).
@@ -77,6 +84,32 @@ For the optional updater, use a new checkout of the official public repository. 
 3. In a fresh session, try “Review the risks of launching a booking website. Give me a checklist only. Do not change anything.” Check which workflow file Claude read. In a separate session, try `/super-skills Review the launch risks for a booking website without making changes.` This checks direct invocation separately from automatic selection.
 
 These steps cover local Claude Code. A personal folder on your machine does not carry over to cloud sessions. See [Anthropic’s guidance on skill locations](https://code.claude.com/docs/en/skills#choose-where-skills-load).
+
+## Frequently asked questions
+
+### What is Super Skills?
+
+Super Skills is an open-source Agent Skill that gives AI coding agents reusable workflows for software development, design, business, marketing and operations.
+
+### Do I need to install all 54 workflows separately?
+
+No. Install Super Skills once. Your agent can select the relevant workflow based on your request.
+
+### Which AI coding agents can I use with Super Skills?
+
+Super Skills includes [local installation instructions](#installation) for OpenAI Codex, Claude Code and Google Antigravity. Available capabilities and automatic skill selection depend on the agent.
+
+### Can I use Super Skills for non-coding tasks?
+
+Yes. It includes workflows for business planning, financial modelling, client proposals, website content, SEO, social media, graphic design and other non-coding tasks.
+
+### Is Super Skills free?
+
+Yes. Super Skills is available under the [MIT licence](LICENSE). AI agents and optional third-party services may have their own costs.
+
+### How is Super Skills different from a prompt library?
+
+Super Skills selects a complete workflow for the requested task, applies relevant project instructions and guides the agent through execution, verification and documentation where appropriate.
 
 ## Compatibility and troubleshooting
 

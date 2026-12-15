@@ -1,5 +1,7 @@
 # Super Skills workflow catalogue
 
+Follow the [installation instructions](README.md#installation) for OpenAI Codex, Claude Code or Google Antigravity. One installation gives your AI coding agent all 54 workflows across 12 categories.
+
 Browse complete workflows by the outcome you want to achieve. Each workflow can be used independently. Workflow IDs identify responsibilities, not a mandatory sequence.
 
 ## 01 Client engagement and commercial
