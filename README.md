@@ -25,11 +25,20 @@ Describe the result you want. For example, ask your agent to review a booking si
 
 ## Get started
 
-Ask your AI agent:
+For a new installation, ask your AI agent to verify the release first.
 
 > Install Super Skills from https://github.com/arpitexplores/super-skills using the latest stable release. Confirm its exact tag and commit, verify the complete package and my agent's skills directory, and ask before installing or replacing anything. Install the complete folder as super-skills and verify discovery in a fresh session. Do not install additional tools or remove other skills.
 
 The included guidance needs no extra skills, subscriptions or connected accounts. Optional integrations depend on your tools and permissions. Python and Git are optional maintenance tools.
+
+After installation, open a fresh session. You can describe the task in your own words. **To select the skill directly**, use the example for your client.
+
+| Client | Example |
+| --- | --- |
+| Codex | `$super-skills Review our launch evidence. Advice only.` |
+| Claude Code or Antigravity App | `/super-skills Review our launch evidence. Advice only.` |
+
+For a quick check, ask which copy, version and workflow the agent used. Where available, inspect its file reads for the selected `SKILL.md`, the matching `VERSION` and the complete workflow. The [troubleshooting checks](#compatibility-and-troubleshooting) distinguish automatic selection from a direct request.
 
 ## Example requests
 
@@ -60,8 +69,10 @@ Download the [latest stable release](https://github.com/arpitexplores/super-skil
 | Agent | User level | Project level |
 | --- | --- | --- |
 | Codex | `~/.agents/skills/super-skills/` | `.agents/skills/super-skills/` |
-| Antigravity | `~/.gemini/config/skills/super-skills/` | `.agents/skills/super-skills/` |
+| Antigravity | `~/.gemini/config/skills/super-skills/` or shared `~/.agents/skills/super-skills/` | `.agents/skills/super-skills/` |
 | Claude Code | `~/.claude/skills/super-skills/` | `.claude/skills/super-skills/` |
+
+**Check for a shared copy before installing.** [Antigravity](https://antigravity.google/docs/skills/) can discover the same user folder as Codex. Its Gemini-specific global folder takes precedence over the shared global folder for the same skill name. If both clients load the shared copy, updating it affects both. In [Claude Code](https://code.claude.com/docs/en/skills), a personal skill can take precedence over a project skill of the same name. Check the active path before replacing anything.
 
 See the official [Codex](https://developers.openai.com/codex/skills/), [Antigravity](https://antigravity.google/docs/skills/) and [Claude Code](https://code.claude.com/docs/en/skills) instructions. Verify the actual client, configured directories, OS home path and reload requirements. User-level installation is suitable for shared use. For project-level use, open the containing project as the active workspace.
 
@@ -115,18 +126,16 @@ Super Skills selects a complete workflow for the requested task, applies relevan
 
 ## Compatibility and troubleshooting
 
-Super Skills uses the portable Agent Skills format. Discovery and sampled workflow selection were tested in Codex for v2.1.0. Earlier releases included sampled Antigravity discovery and routing checks. The Claude Code instructions follow Anthropic’s documentation. Runtime behaviour in Claude Code and Gemini CLI remains unverified. Client support, available tools and selection behaviour can vary. See the [release notes](https://github.com/arpitexplores/super-skills/releases) for version-specific compatibility details.
+Super Skills uses the [Agent Skills format](https://agentskills.io/specification). Compatible folder layouts do not guarantee that a client will activate the skill. Earlier releases included sampled Antigravity checks. Claude Code and Gemini CLI runtime behaviour remains unverified here. See the [release notes](https://github.com/arpitexplores/super-skills/releases) for version-specific results.
 
-After installation, start a fresh chat and describe your task in your own words. Leave your agent’s settings as they are. Your agent decides whether to open Super Skills. Once opened, Super Skills chooses the relevant workflow. You don't need to know a workflow number.
-
-If your agent skips the skill, check the active skills directory and any competing project instructions. You can also select the skill directly and describe the same task. For example, in Codex try `$super-skills Review the risks of launching my booking website.` In Antigravity, use `/super-skills` where supported.
+1. **Check discovery.** Confirm the client sees the intended copy. If the version is wrong, check for a same-name skill and the active project root. In the Antigravity App, open the skill entry to inspect its file.
+2. **Check automatic selection.** In a fresh session ask “Review the risks of launching my booking website. Advice only.” Look for a complete read of `prompts/09-deployment-client-handover/9.1-production-launch-readiness-and-deployment.md` from that copy. A good answer alone cannot establish which workflow ran.
+3. **Compare direct selection.** In a separate session repeat the same request with the [client-specific prefix](#get-started). If this works, you can use it without changing any settings. If file reads are unavailable, treat workflow use as unverified.
 
 <details>
 <summary>Optional checks for automatic selection in Codex</summary>
 
-A listing confirms discovery. To verify automatic selection, try a fresh request without naming the skill. Inspect the session’s file reads for the intended installation and the complete workflow. For the booking website example, look for `9.1-production-launch-readiness-and-deployment.md` under `prompts/09-deployment-client-handover/`. A correct answer alone cannot confirm that Super Skills ran.
-
-If a relevant request skips the skill, run `codex features list` from the project directory. On CLI 0.177.1, `omit_skill_descriptions` was enabled by default. If the flag exists and is enabled, try `codex --disable omit_skill_descriptions` for one CLI session. This leaves saved settings unchanged.
+[Codex CLI](https://developers.openai.com/codex/skills/) omits descriptions from the initial list by default starting in 0.176.0. The name alone may provide too little context for automatic selection. Run `codex features list` in the project directory. If `omit_skill_descriptions` exists and is enabled, try `codex --disable omit_skill_descriptions` for one session. Repeat the same natural request. This leaves saved settings unchanged.
 
 To compare Desktop and CLI in a [trusted project](https://developers.openai.com/codex/config-basic/), you can test the same setting in that project's `.codex/config.toml` with the owner's agreement. Use the existing `[features]` table or create it once.
 
@@ -135,7 +144,7 @@ To compare Desktop and CLI in a [trusted project](https://developers.openai.com/
 omit_skill_descriptions = false
 ```
 
-Start a fresh chat in that folder. Repeat a typical request without naming the skill, verify the workflow read, then try an unrelated request. This setting exposes descriptions for **all** available skills and can use more context. Clients may shorten descriptions or still skip a match. It does not force activation. Restore the previous value or remove the added setting to undo the change. If the flag is absent, check your client's [skill documentation](https://developers.openai.com/codex/skills/) before changing anything.
+Start a fresh chat in that folder. Repeat a typical request without naming the skill, verify the workflow read, then try an unrelated request. This setting affects **all** listed skills and can use more context. Clients may shorten descriptions or still skip a match. It does not force activation. Restore the previous value or remove the added setting to undo the change. If the flag is absent, check your client's [skill documentation](https://developers.openai.com/codex/skills/) before changing anything.
 
 </details>
 

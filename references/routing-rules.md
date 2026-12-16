@@ -1,14 +1,14 @@
 # Routing boundaries
 
-Use the descriptions in `references/routes.json` to select a plausible owner, then apply these distinctions. The decisive factor is what the user **wants delivered**, not a platform or library name that happens to appear in the request.
+Compare the scope of plausible entries in `references/routes.json` against the requested deliverable, exclusions and permitted actions. Read the relevant boundaries and conditional guidance below, including any required references for the selected IDs. Broaden the comparison when ownership is unclear.
 
 ## Selection checks
 
 - Identify the end product. Distinguish advice, a finished draft, an editable asset, implemented code, independent verification and a completed external action.
 - Observe negative requirements. “Give me hooks, **not footage**” routes to concepts, even though “footage” occurs in the text.
 - Separate the requested result from inputs. “Create UGC clips **from these scripts**” requests video production, not merely script writing.
-- If the user requests one task, choose one primary ID and read its complete file. Use the supporting rule below only for a specific unresolved question.
-- When the request has several independently complete deliverables, use multiple owners sequentially or with a deliberate handoff, respecting existing approvals and checking authority for each action.
+- For one outcome, read one complete primary workflow. A question that only informs that outcome is support. If the user wants two independently usable results, select an owner for each. A buyer email uses 6.2. A separate design for retrying delivery across systems also needs 12.1. Neither request authorises sending.
+- Carry the relevant facts, constraints, uncertainties and permission limits into each handoff. On a follow-up keep the current owner for a refinement. Reassess ownership if the requested result or mode changes, such as moving from an audit to approved repairs. Preserve exclusions and check which actions are now authorised.
 - A brief or unpublished request with meaningful deliverables that fit this catalogue remains eligible for its matching master workflow. Judge by the requested outcome, not length or whether the result will be published. Trivial or unrelated requests need no forced skill invocation.
 - If even the final deliverable cannot be identified, ask one targeted question. Do not load many complete prompts just to compensate for ambiguity.
 - If the request is outside the catalogue, use available ordinary capabilities without pretending a matching master exists.

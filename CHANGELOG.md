@@ -2,6 +2,8 @@
 
 ## 2.8.0
 
+- Clarify direct selection, shared installations and checks for which copy an agent used. Distinguish automatic selection from an explicit request.
+- Focus routing on the relevant entries, recover incomplete reads and carry approved decisions and outstanding effects across handovers. Tie completion claims to evidence for the current revision.
 - Extend 7.1 to investigate missing AI recommendations and track mentions, citations, accuracy and visibility without requiring clicks. Keep provider metrics separate and preserve existing public-site checks.
 - Extend 7.2 to verify approved changes and withdrawals across pages, languages, feeds and other destinations while respecting publication limits.
 - Extend 2.3 to reconcile conversions across systems, assess web and native app performance and choose the next experiment. Add conditional guidance for consent, retries, refunds and incomplete evidence.
