@@ -78,7 +78,7 @@ Compare the scope of plausible entries in `references/routes.json` against the r
 | Backend-only API, database, internal background job or webhook | 4.3 | 4.5 cross-layer feature; 12.1 standalone cross-app workflow |
 | Slow user action, request or database-backed operation with a reported latency problem | 4.3 | Request latency diagnosis reference; 5.1 for independent verification; 10.1 when cost or overall resource use is a separate concern |
 | Database strategy or platform comparison, including the effects of caching | 10.1 | 2.1 product foundations; 4.3 backend implementation; 9.4 provisioning |
-| Full-stack feature spanning UI, APIs, persistence and tests | 4.5 | 4.3 backend-only work |
+| Application code review, refactoring, debugging or a feature spanning UI, APIs, persistence and tests | 4.5 | 4.3 backend-only work, 5.1 independent verification, 10.2 live incidents |
 | Payments, subscription entitlements, financial provider webhooks | 4.4 | 4.3 generic backend integration |
 | Persistent cross-application scheduling and retries | 12.1 | 4.3 internal job; 4.7 data pipeline |
 | Cloud infrastructure design, load balancing, IAM, IaC and CI/CD engineering | 9.4 | 9.1 release readiness; 10.1 cost optimisation |
@@ -88,9 +88,13 @@ Compare the scope of plausible entries in `references/routes.json` against the r
 | Diagnose live incidents and ongoing support | 10.2 | 9.1 launch verification |
 | Application authentication, threat modelling, tenant isolation | 4.2 | 9.4 cloud provider configuration |
 | Privacy or data governance review, tracking permissions, supplier data use or individual rights requests | 4.2 | 1.3 contract terms, 6.2 email consent, 10.2 active incident |
-| Independent website/application acceptance tests | 5.1 | 3.1 design and repair |
+| Independent acceptance tests, test selection or intermittent test failures | 5.1 | 3.1 design and repair, 9.4 pipeline implementation |
 
 ## Conditional references
+
+For material refactoring, disputed fault diagnoses or changes to test coverage, use the relevant section of `references/engineering-change-review.md`. A coding assistant working on an app follows the app task. Use 4.1 for building an agent and 4.8 for evaluating AI approaches, including coding performance. For a local edit with known consumers, keep the checks local.
+
+For significant recurring work or spending limits, consult `references/project-budget.md` during planning. Keep the feature with its original owner. Use 10.1 for a cost decision, 9.4 for infrastructure controls and 9.1 for launch approval. Verify enforcement before relying on a hard limit.
 
 For actual rendered UI, accessibility, responsive design or interaction QA, the selected complete master prompt remains primary and the internal `references/design-quality-acceptance.md` adds the required state/keyboard/focus/contrast evidence checklist. This is not a separate skill or a replacement for 5.1 or 3.1.
 

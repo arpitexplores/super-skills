@@ -77,6 +77,17 @@ class PackageTest(unittest.TestCase):
                 matches = guidance.search(ROOT, query, scope="references")
                 self.assertIn("references/" + expected, [hit["path"] for hit in matches])
 
+    def test_engineering_and_cost_lookup(self):
+        for query, expected in [
+            ("technical debt", "engineering-change-review.md"),
+            ("test selection", "engineering-change-review.md"),
+            ("SDK retries", "project-budget.md"),
+            ("hard spending limit", "project-budget.md"),
+        ]:
+            with self.subTest(query=query):
+                matches = guidance.search(ROOT, query, scope="references")
+                self.assertIn("references/" + expected, [hit["path"] for hit in matches])
+
     def test_privacy_and_recovery_lookup(self):
         for query, expected in [
             ("rights request", "privacy-and-data-governance.md"),

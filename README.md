@@ -48,11 +48,13 @@ For a quick check, ask which copy, version and workflow the agent used. Where av
 - Audit my website's content and recommend improvements for search engines and AI answers.
 - Create a reusable design system for my SaaS dashboard.
 - Plan a full-stack feature across the UI, API and database.
-- Review my code changes for bugs, security risks and missing tests.
+- Review my code changes for bugs, security risks and missing tests. Which checks would catch a regression?
+- Can we simplify this code without breaking older clients or queued jobs?
 - Review my application's authentication and security.
 - Review how we handle a deletion request across our app, suppliers and backups.
 - Check whether our support team can recover access during an email outage.
 - Compare hosting options for my application based on traffic, reliability and cost.
+- Estimate what automatic retries could add to our bill before we build them. Would our spending limit hold?
 - Build a cash flow forecast and calculate when my business will break even.
 - Prepare a marketing launch plan with measurable goals.
 - Create a 30-day social media content calendar using my existing brand guidelines.

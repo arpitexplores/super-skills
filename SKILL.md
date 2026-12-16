@@ -1,9 +1,9 @@
 ---
 name: super-skills
-description: "Use for even brief client scopes, quotes, financial models, cash flow forecasts, product plans, UI/UX, API performance, AI, QA test plans, documentation, SEO/AEO, AI search visibility, website and app analytics, conversion tracking, social post drafts, marketing, launch readiness, cloud costs, graphics, video and cross-app automation. Covers longer projects and technical reviews, proposals, architecture, backend and agent engineering, databases, security, privacy, data rights, incident response, recovery, design systems, email, content, deployment, client handover, maintenance and resource optimisation. Read the matching workflow in full before optional specialists. Also use to check, update or roll back Super Skills. Respect explicitly selected alternatives and skip unrelated tasks such as simple spelling corrections."
+description: "Use for even brief client scopes, quotes, financial models, cash flow forecasts, product plans, UI/UX, code review, debugging, refactoring, API performance, AI, QA test plans, documentation, SEO/AEO, AI search visibility, website and app analytics, conversion tracking, social post drafts, marketing, launch readiness, cloud costs, graphics, video and cross-app automation. Covers longer projects and technical reviews, proposals, architecture, backend and agent engineering, databases, security, privacy, data rights, incident response, recovery, design systems, email, content, deployment, client handover, maintenance and resource optimisation. Read the matching workflow in full before optional specialists. Also use to check, update or roll back Super Skills. Respect explicitly selected alternatives and skip unrelated tasks such as simple spelling corrections."
 license: MIT
 metadata:
-  version: "2.8.0"
+  version: "2.9.0"
 ---
 
 # Super Skills
@@ -38,7 +38,8 @@ For a vague request to resume or take over, inspect enough authorised project co
 2. Look up plausible entries in `references/routes.json` by ID, title or intent. Read their scope and file paths. Use the relevant boundaries in `references/routing-rules.md` for overlaps and handoffs. Widen the search if the fit is uncertain. Choose by the requested result, never by a keyword alone. Avoid loading the whole index for an obvious match.
 3. Read the **entire selected workflow** under `prompts/` before substantive work. Apply the same rule to supporting workflows and guides required in full. If a read is cut short, fetch the missing ranges and check for gaps through the end. Reuse complete, unchanged material still available in context. After a summary or version change, recover any required text no longer available. If blocked, disclose the gap and limit the conclusion to supported facts. Never claim a partial read as complete.
 4. Apply the project's own authoritative instructions and accepted decisions, then the complete workflow and any relevant supporting sources. The master prompt owns task expectations. Do not substitute a checklist for the full master prompt. For multiple distinct requested outcomes, assign one primary workflow per deliverable with a clear handoff.
-   - For material project budget decisions, including estimates (1.2) and operating costs (10.1), use `references/project-budget.md`.
+   - For consequential refactors, uncertain fault diagnosis, test selection changes or AI coding comparisons, use the relevant section of `references/engineering-change-review.md`.
+   - For material project budget decisions, including estimates (1.2), operating costs (10.1) and new recurring charges during feature design, use `references/project-budget.md`.
    - For a standalone business model, financial forecast or workbook audit use 2.4. Read `references/financial-model-checks.md` for substantive financial models or material calculations in other workflows. Keep simple answers short.
    - For recurring social or creative work, unsettled production decisions, asset revisions or multi-provider handoffs, use the relevant parts of `references/marketing-execution-handoff-acceptance.md` after the selected workflow.
    - For a substantive 2.2 competitive product comparison, read `references/competitive-review-acceptance.md` after the workflow.

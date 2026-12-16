@@ -28,6 +28,8 @@ Use 2.3 to trace a conversion across a website, app and booking provider, or to 
 
 ## 04 Engineering and AI agents
 
+Use 4.5 to review or refactor application code, 4.3 for a backend issue and 5.1 to check the result independently. Use 4.8 when comparing the quality and cost of AI coding approaches.
+
 * **4.1 AI Agent Engineering Prompt** [Workflow](prompts/04-engineering-ai-agents/4.1-ai-agent-engineering.md)
 * **4.2 Security & Authentication Engineering Prompt** [Workflow](prompts/04-engineering-ai-agents/4.2-security-and-authentication-engineering.md)
 * **4.3 Backend, Database & API Integration Engineering Prompt** [Workflow](prompts/04-engineering-ai-agents/4.3-backend-database-and-api-integration-engineering.md)
@@ -85,6 +87,8 @@ Use 7.1 to investigate AI mentions, citations and recommendations or review sear
 * **9.4 Cloud Infrastructure & DevOps Engineering Prompt** [Workflow](prompts/09-deployment-client-handover/9.4-cloud-infrastructure-and-devops-engineering.md)
 
 ## 10 Operations and resource efficiency
+
+Use 10.1 to estimate recurring spend before building a feature or compare whole bills under different workloads. Use 9.4 to design infrastructure controls and 10.2 for an operational incident.
 
 * **10.1 Resource Efficiency and Cost Optimisation Prompt** [Workflow](prompts/10-operations-resource-efficiency/10.1-resource-efficiency-and-cost-optimisation.md)
 * **10.2 Ongoing Maintenance & Support Prompt** [Workflow](prompts/10-operations-resource-efficiency/10.2-ongoing-maintenance-and-support.md)

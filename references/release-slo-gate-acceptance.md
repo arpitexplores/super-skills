@@ -22,6 +22,8 @@ Verify the map against accessible provider configuration and observed deployment
 
 ## Launch controls and recovery
 
+- When launch depends on a hard spending or capacity limit, verify the scope of enforcement across revisions, regions and callers, including deployment overlap, in-flight work and delayed reporting. Check the behaviour at exhaustion and on recovery in an authorised environment. Follow `references/project-budget.md` for spending controls. A warning alone cannot satisfy a hard limit. Keep unrelated launch decisions separate.
+
 - Where deployment and activation can differ, assess readiness and approval for each separately. Distinguish the proposed revision, the running build and configuration for each service, and later commits that only record evidence. Resolve conflicts with older plans using the latest authorised decisions. Trace critical controls from the agreed setting to the code or infrastructure that enforces it. A configuration check, hidden button or healthy probe alone cannot prove the action is blocked.
 - For a restricted launch or pause, check what happens if the setting is missing, reset on restart or replaced by an older value on restore. Verify that each relevant entry point refuses prohibited new work while accepted work can finish or be reconciled safely. If that boundary is unverified, hold the step that relies on it. Never toggle controls or trigger real effects during a read-only assessment.
 - For required recurring safeguards such as backups, distinguish a one-off rehearsal from active coverage. Verify the schedule, a recent successful run, independent detection of missed runs and alert delivery to the responder. Keep deferred requirements open unless the approver explicitly accepts the risk.

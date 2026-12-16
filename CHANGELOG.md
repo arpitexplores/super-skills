@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.9.0
+
+- Review application changes against existing behaviour, hidden consumers and the cost of maintaining an alternative. Check whether older clients and queued work can survive a refactor.
+- Diagnose intermittent faults and select tests by risk. Check that the intended assertions ran and could detect a regression. Compare AI-assisted work through review and acceptance.
+- Estimate polling and retry costs during feature design. Compare shared bills, prepaid commitments and actual savings. Check whether provider limits protect the intended workload during rollouts and failures.
+
 ## 2.8.0
 
 - Clarify direct selection, shared installations and checks for which copy an agent used. Distinguish automatic selection from an explicit request.

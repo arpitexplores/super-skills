@@ -150,9 +150,9 @@
     {
       "id": "4.3",
       "title": "Backend, Database & API Integration Engineering Prompt",
-      "intent": "Implement and verify backend data, APIs, migrations, jobs and integrations, including server-side form validation, parameterised queries and safe file uploads. Diagnose slow requests using elapsed time by phase and database call counts. Scope traceable errors and attributable admin or business history as needed. Verify authoritative job status, cancellation and recovery without duplicate effects.",
+      "intent": "Implement and verify backend data, APIs, migrations, jobs and integrations, including server-side form validation, parameterised queries and safe file uploads. Diagnose slow requests using elapsed time by phase and database call counts. Scope traceable errors and attributable admin or business history as needed. Verify authoritative job status, cancellation and recovery without duplicate effects. Estimate paid retries across callers, workers and SDKs.",
       "file": "prompts/04-engineering-ai-agents/4.3-backend-database-and-api-integration-engineering.md",
-      "git_blob_sha": "d8f1576cc9751c5351522fe28acd1e306b63a919",
+      "git_blob_sha": "3d9a8bc1e64a46fa90c3fe05898d21c828e75345",
       "optional_external_sources": [
         "R003",
         "R028",
@@ -175,9 +175,9 @@
     {
       "id": "4.5",
       "title": "Full-Stack Feature Development & Refactoring Prompt",
-      "intent": "Own full-stack SaaS feature implementation and refactoring across application layers, contracts, migrations, UI state, integrated tests and acceptance. Verify authoritative job status, cancellation and recovery without duplicate effects.",
+      "intent": "Own full-stack SaaS feature implementation and refactoring across application layers, contracts, migrations, UI state, integrated tests and acceptance. Verify authoritative job status, cancellation and recovery without duplicate effects. Review application code, diagnose bugs and assess technical debt and refactoring, including hidden consumers and compatibility.",
       "file": "prompts/04-engineering-ai-agents/4.5-full-stack-feature-development-and-refactoring.md",
-      "git_blob_sha": "1bc318c622ce6c356155fce4027ce1687b4323dc",
+      "git_blob_sha": "7322f80049dd821da5120d8daa5da96fe81b7a01",
       "optional_external_sources": [
         "R003",
         "R028",
@@ -220,9 +220,9 @@
     {
       "id": "5.1",
       "title": "Project Testing and Quality Assurance Prompt",
-      "intent": "Test app and website functionality, security, scalability and independent design or editorial acceptance. Verify routes/templates, navigation/footer links, buttons, forms, placeholder copy, mobile menus, overflow, imagery and asynchronous status/retry/cancellation effects. Report untested and failed mandatory criteria.",
+      "intent": "Test app and website functionality, security, scalability and independent design or editorial acceptance. Verify routes/templates, navigation/footer links, buttons, forms, placeholder copy, mobile menus, overflow, imagery and asynchronous status/retry/cancellation effects. Report untested and failed mandatory criteria. Choose tests by risk, investigate intermittent failures and verify reduced test selection.",
       "file": "prompts/05-testing-quality-assurance/5.1-project-testing-and-quality-assurance.md",
-      "git_blob_sha": "1f949431ef5fa4a7cf55247bcff3a240574415a0",
+      "git_blob_sha": "ed0c56346ee1092366bca652e6c5b47494c66d67",
       "optional_external_sources": [
         "R002",
         "R021",
@@ -563,9 +563,9 @@
     {
       "id": "9.4",
       "title": "Cloud Infrastructure & DevOps Engineering Prompt",
-      "intent": "Design, provision, migrate and verify cloud infrastructure, environment architecture, load balancing, provider access, repeatable infrastructure as code and CI/CD. Distinguish infrastructure work from launch approval and cost-only reviews.",
+      "intent": "Design, provision, migrate and verify cloud infrastructure, environment architecture, load balancing, provider access, repeatable infrastructure as code and CI/CD. Distinguish infrastructure work from launch approval and cost-only reviews. Check the actual scope and enforcement of scaling and spending limits.",
       "file": "prompts/09-deployment-client-handover/9.4-cloud-infrastructure-and-devops-engineering.md",
-      "git_blob_sha": "6854772cb97cbab151d0fa205c130fd029b33f1b",
+      "git_blob_sha": "f0f74e369e473f2c8bc7e9130823c1059067a2ed",
       "optional_external_sources": [
         "R005",
         "R028",
@@ -578,9 +578,9 @@
     {
       "id": "10.1",
       "title": "Resource Efficiency and Cost Optimisation Prompt",
-      "intent": "Use before development, during implementation or on an existing app to compare suitable database engines and providers, model idle and growth costs, assess migration total cost and optimise infrastructure usage. Covers compute, queries, storage, development environments, hosting and approved repairs without requiring a companion prompt.",
+      "intent": "Use before development, during implementation or on an existing app to compare suitable database engines and providers, model idle and growth costs, assess migration total cost and optimise infrastructure usage. Covers compute, queries, storage, development environments, hosting and approved repairs without requiring a companion prompt. Estimate recurring feature costs and compare shared bills, prepaid commitments and avoidable spend.",
       "file": "prompts/10-operations-resource-efficiency/10.1-resource-efficiency-and-cost-optimisation.md",
-      "git_blob_sha": "f0175fb487fff00e0734e3e38924e42f67d4d8e9",
+      "git_blob_sha": "203d3acdc56a88e2871271909fe8ce4474c3c97f",
       "optional_external_sources": [
         "R028",
         "R026",
