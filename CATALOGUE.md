@@ -14,6 +14,8 @@ Browse complete workflows by the outcome you want to achieve. Each workflow can 
 
 ## 02 Product planning and architecture
 
+Use 2.3 to trace a conversion across a website, app and booking provider, or to check whether a performance improvement helped users complete a task.
+
 * **2.1 AI Product Development Prompt** [Workflow](prompts/02-product-planning-architecture/2.1-ai-product-development.md)
 * **2.2 Product Discovery, Market Validation & Monetisation Strategy Prompt** [Workflow](prompts/02-product-planning-architecture/2.2-product-discovery-market-validation-and-monetisation-strategy.md)
 * **2.3 Product Analytics, User Activation & Retention Optimisation Prompt** [Workflow](prompts/02-product-planning-architecture/2.3-product-analytics-user-activation-and-retention-optimisation.md)
@@ -45,6 +47,8 @@ Browse complete workflows by the outcome you want to achieve. Each workflow can 
 * **6.2 Transactional & Marketing Email Communications, Compliance & Lifecycle Engineering Prompt** [Workflow](prompts/06-content-documentation/6.2-transactional-and-marketing-email-communications-compliance-and-lifecycle-engineering.md)
 
 ## 07 SEO and search visibility
+
+Use 7.1 to investigate AI mentions, citations and recommendations or review search performance. Use 7.2 to implement approved changes and verify the affected destinations.
 
 * **7.1 SEO and AEO Audit Prompt** [Workflow](prompts/07-seo-search-visibility/7.1-seo-and-aeo-audit.md)
 * **7.2 SEO and AEO Implementation Prompt** [Workflow](prompts/07-seo-search-visibility/7.2-seo-and-aeo-implementation.md)

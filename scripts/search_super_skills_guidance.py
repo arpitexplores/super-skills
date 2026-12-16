@@ -24,6 +24,7 @@ REFERENCE_FILES = (
     'references/marketing-execution-handoff-acceptance.md',
     'references/release-slo-gate-acceptance.md',
     'references/seo-url-acceptance.md',
+    'references/journey-measurement.md',
     'references/ai-operations-acceptance.md',
     'references/value-proposition-canvas.md',
     'references/website-content-strategy.md',

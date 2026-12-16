@@ -4,7 +4,7 @@
 
 [![Latest release](https://img.shields.io/github/v/release/arpitexplores/super-skills?label=release&color=1677a0)](https://github.com/arpitexplores/super-skills/releases/latest) [![54 workflows](https://img.shields.io/badge/workflows-54-087e8b)](CATALOGUE.md) [![MIT licence](https://img.shields.io/badge/licence-MIT-985609)](LICENSE)
 
-Super Skills is an open-source **Agent Skill for OpenAI Codex, Claude Code and Google Antigravity**. Install it once and access [54 reusable workflows across 12 categories](CATALOGUE.md), covering software development, design, testing, SEO, marketing and business operations.
+Super Skills is an open-source **Agent Skill for OpenAI Codex, Claude Code and Google Antigravity**. Install it once and access [54 reusable workflows across 12 categories](CATALOGUE.md), covering software development, design, testing, SEO, AI search visibility, product analytics, marketing and business operations.
 
 Describe the result you want. For example, ask your agent to review a booking site before launch. Super Skills guides it through the relevant checks, separates verified results from open risks and flags anything that needs your approval. You can use the same skill to estimate the project, design the booking flow or write the website copy.
 
@@ -34,6 +34,8 @@ The included guidance needs no extra skills, subscriptions or connected accounts
 ## Example requests
 
 - Audit my website's technical SEO and AI search visibility without changing files.
+- Why do AI answers mention our brand but recommend a competitor? Compare the supplied examples and check the claims against their sources.
+- Our analytics show fewer purchases than the order system. Reconcile the counts and suggest the smallest test to explain the gap.
 - Audit my website's content and recommend improvements for search engines and AI answers.
 - Create a reusable design system for my SaaS dashboard.
 - Plan a full-stack feature across the UI, API and database.

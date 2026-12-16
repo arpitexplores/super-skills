@@ -79,9 +79,9 @@
     {
       "id": "2.3",
       "title": "Product Analytics, User Activation & Retention Optimisation Prompt",
-      "intent": "Define trustworthy product events and metrics, measure first value, feature use and retention across user or account cohorts, diagnose churn and test improvements. Works for new or existing SaaS and other digital products without imposing a vendor.",
+      "intent": "Define trustworthy product metrics, reconcile cross-domain conversion tracking and confirmed outcomes, compare web and native app performance, measure activation and retention, diagnose churn and test improvements without imposing a vendor.",
       "file": "prompts/02-product-planning-architecture/2.3-product-analytics-user-activation-and-retention-optimisation.md",
-      "git_blob_sha": "10b7221dc2eef676ee0c6f35fbcf57aca0aa8c00",
+      "git_blob_sha": "caacdc48e1a5fad75584cc5bd414ed4b1803f5fe",
       "optional_external_sources": [
         "R008",
         "R031"
@@ -257,9 +257,9 @@
     {
       "id": "7.1",
       "title": "SEO and AEO Audit Prompt",
-      "intent": "Read-only multi-platform SEO/AEO audit, organic traffic diagnosis and search performance reporting. Required llms.txt, useful FAQ/FAQPage and numerical keyword evidence for audits; sourced page-specific targets, search/AI evidence, local/ecommerce and bounded advanced analysis.",
+      "intent": "Read-only multi-platform SEO/AEO audit, AI search visibility and missing recommendations, organic traffic diagnosis and search reporting. Assess mentions, citations and evidence. Required llms.txt, matching FAQs and numerical keyword checks for audits, including local and ecommerce sites.",
       "file": "prompts/07-seo-search-visibility/7.1-seo-and-aeo-audit.md",
-      "git_blob_sha": "df59c9f464d369da935305ca4971485d9b6cb6fe",
+      "git_blob_sha": "0aae270f379c29c8f8b59fb62279fd5d8a0bc5d3",
       "optional_external_sources": [
         "R029",
         "R002",
@@ -270,9 +270,9 @@
     {
       "id": "7.2",
       "title": "SEO and AEO Implementation Prompt",
-      "intent": "Authorised multi-platform SEO/AEO implementation, migration and programmatic pilot. Maintain required llms.txt, useful matching FAQs and numerical keyword checks; verify before/after URL evidence, preserve functionality and permissions.",
+      "intent": "Implement approved SEO/AEO fixes, migrations and programmatic pilots. Verify updates and withdrawals across affected destinations, preserve permissions and functionality, check required llms.txt, matching FAQs and numerical keyword evidence before and after.",
       "file": "prompts/07-seo-search-visibility/7.2-seo-and-aeo-implementation.md",
-      "git_blob_sha": "20a047b44c80efc12de2877d639e3d7c0a3a9b54",
+      "git_blob_sha": "f96ca9545f8c5293cceafe341755e07cfd46d143",
       "optional_external_sources": [
         "R029",
         "R003",

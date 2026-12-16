@@ -66,7 +66,7 @@ Use the descriptions in `references/routes.json` to select a plausible owner, th
 | One conversion landing page, including copy and implementation | 8.13 | 8.17 whole-site content or 3.1 UI-only work |
 | One website article | 8.14 | 8.15 Medium-specific editorial work |
 | Medium story, adaptation or publication submission | 8.15 | 8.14 website article |
-| Technical SEO/AEO diagnosis or read-only search performance reporting | 7.1 | 7.2 approved implementation; 4.7 building a data pipeline |
+| Technical SEO/AEO diagnosis, AI search visibility, missing recommendations or read-only search performance reporting | 7.1 | 7.2 approved implementation; 4.7 building a data pipeline |
 | Authorised implementation of SEO/AEO fixes | 7.2 | 7.1 audit |
 | SPF, DKIM, DMARC, MX, DNS or sender-domain configuration | 9.3 | 6.2 email content, compliance and lifecycle |
 | Transactional or marketing email content, consent, unsubscribes | 6.2 | 9.3 domain authentication |
@@ -74,7 +74,7 @@ Use the descriptions in `references/routes.json` to select a plausible owner, th
 | Model-backed search, retrieval, grounded Q&A without autonomous tools | 4.6 | 4.1 agent execution |
 | Independent model evaluation, production model monitoring, or model/prompt rollout and rollback decisions | 4.8 | 4.6 building the AI application; 4.7 data pipelines; 9.4 deployment infrastructure |
 | General ETL/ELT, data warehouse, business intelligence | 4.7 | 2.3 product activation analytics |
-| Product cohorts, adoption, first value and retention | 2.3 | 4.7 data pipelines |
+| Product measurement, conversion tracking, comparison of web and native app performance, cohorts, adoption, first value and retention | 2.3 | 4.7 data pipelines, 4.3 slow operations, 4.4 payment implementation, 10.2 operational monitoring |
 | Backend-only API, database, internal background job or webhook | 4.3 | 4.5 cross-layer feature; 12.1 standalone cross-app workflow |
 | Slow user action, request or database-backed operation with a reported latency problem | 4.3 | Request latency diagnosis reference; 5.1 for independent verification; 10.1 when cost or overall resource use is a separate concern |
 | Database strategy or platform comparison, including the effects of caching | 10.1 | 2.1 product foundations; 4.3 backend implementation; 9.4 provisioning |
@@ -104,7 +104,9 @@ For 9.1 deployment or 9.2 handover where multiple environments must be verified,
 
 For a mixed-purpose website, 8.17 owns the whole journey. Use `references/website-content-strategy.md` for substantive direction, including unsettled website voice in 8.6. For substantial website writing (including 8.13 and 8.14), governance in 6.1 and independent editorial checks in 5.1, use `references/content-quality-acceptance.md`. Keep the chosen workflow responsible. Do not turn a targeted edit into a full strategy review or load every related workflow. A request for website implementation alone does not reopen approved copy.
 
-For 7.1 SEO/AEO audits and 7.2 authorised SEO implementation, read the complete selected workflow, then the complete `references/seo-url-acceptance.md`. Apply the applicable evidence ledger, mandatory numerical keyword assessment, FAQ/llms.txt and URL-level checks for audits and implementation. A 7.1 request limited to a performance report from supplied exports uses the same complete workflow and reference, with the reporting criteria and supplied evidence. Keep crawl, page and index checks for a requested audit. For 8.17 website content, consult the reference for substantive SEO research, benchmarks, question mapping or programmatic planning where relevant. The reference does not permit unapproved crawling, writes or account access.
+For conflicting conversion counts, journeys spanning systems or web versus native app performance, read `references/journey-measurement.md` after the selected workflow. Keep the user's decision in scope. Use 2.3 for outcome measurement, 5.1 for independent verification and 9.1 for release acceptance. Consult other owners only for a material gap.
+
+For 7.1 discovery questions, search reporting, SEO/AEO audits and 7.2 authorised SEO implementation, read the complete selected workflow, then the complete `references/seo-url-acceptance.md`. Apply the applicable evidence ledger, mandatory numerical keyword assessment, FAQ/llms.txt and URL-level checks for audits and implementation. A 7.1 request limited to a performance report from supplied exports uses the same complete workflow and reference, with the reporting criteria and supplied evidence. For a focused discovery question, use the relevant evidence without expanding it into an audit. Keep crawl, page and index checks for a requested audit. For 8.17 website content, consult the reference for substantive SEO research, benchmarks, question mapping or programmatic planning where relevant. The reference does not permit unapproved crawling, writes or account access.
 
 For 4.8 production model monitoring, rollout, promotion or rollback decisions, read the complete 4.8 workflow, then the complete `references/ai-operations-acceptance.md`. Apply the relevant quality, comparison and recovery checks to the model-backed behaviour. Use 4.7 for building data pipelines, 4.6 for AI application implementation and 9.4 for infrastructure when requested as distinct deliverables.
 

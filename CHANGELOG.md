@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.8.0
+
+- Extend 7.1 to investigate missing AI recommendations and track mentions, citations, accuracy and visibility without requiring clicks. Keep provider metrics separate and preserve existing public-site checks.
+- Extend 7.2 to verify approved changes and withdrawals across pages, languages, feeds and other destinations while respecting publication limits.
+- Extend 2.3 to reconcile conversions across systems, assess web and native app performance and choose the next experiment. Add conditional guidance for consent, retries, refunds and incomplete evidence.
+
 ## 2.7.0
 
 - Route privacy reviews and data rights requests to 4.2. Trace supplier use, retained copies, customer responses and follow-up through recovery.
