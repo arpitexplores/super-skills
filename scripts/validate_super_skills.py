@@ -74,6 +74,45 @@ def read_local(root):
             require(total <= MAX_TOTAL, "Package exceeds size limit")
     return files
 
+DISCOVERY = "references/discovery.json"
+ENTRY = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*-super-skills")
+
+
+def discovery_entries(files):
+    """Generate thin, version-bound entry points. Never copy workflow bodies."""
+    version = files["VERSION"].decode().strip()
+    rows = json.loads(files[DISCOVERY])
+    require(isinstance(rows, list) and rows, "Missing discovery groups")
+    entries = {}
+    covered = []
+    for row in rows:
+        require(isinstance(row, dict) and set(row) == {"name", "description", "workflows"},
+                "Invalid discovery group")
+        name, description, ids = row["name"], row["description"], row["workflows"]
+        require(isinstance(name, str) and len(name) <= 64 and ENTRY.fullmatch(name)
+                and name not in entries, "Invalid or duplicate discovery name")
+        require(isinstance(description, str) and 1 <= len(description.strip()) <= 600
+                and description.isprintable(), "Invalid discovery description")
+        require(isinstance(ids, list) and ids and all(isinstance(i, str) for i in ids),
+                "Missing workflow IDs")
+        covered.extend(ids)
+        hint = json.dumps(description + " Skip unrelated requests and simple corrections.", ensure_ascii=False)
+        entries[name] = f"""---
+name: {name}
+description: {hint}
+metadata:
+  version: "{version}"
+---
+
+Read `../super-skills/VERSION` and the complete `../super-skills/SKILL.md` relative to this file before starting. Require version {version}. If either is missing, unreadable or mismatched, report the incomplete installation and stop. Never substitute another copy.
+
+Use the coordinator's directory for all further paths. Look up {', '.join(ids)} in `references/routes.json` as starting points. Select by the requested outcome, including other routes when appropriate. Read the full selected workflow and its required guides before answering. Recover any truncated reads. Respect the user's scope, exclusions and permissions.
+""".encode()
+    require(sorted(covered) == sorted(r["id"] for r in json.loads(files["references/routes.json"])["prompts"]),
+            "Discovery groups must cover each workflow exactly once")
+    return entries
+
+
 def validate(files):
     require(REQUIRED <= files.keys(), "Required package files missing: " + ", ".join(sorted(REQUIRED-files.keys())))
     require(all(allowed(p) for p in files), "Unexpected package path")
@@ -134,6 +173,9 @@ def validate(files):
     require(len(rows)==len(links) and dict(rows)==links, "Catalogue route mismatch")
     for path in re.findall(r"(?:references|scripts)/[a-z0-9_/-]+\.(?:md|json|py)",skill):
         require(path in files, "Missing coordinator reference: "+path)
+    if int(version.split(".")[0]) >= 3:
+        require(DISCOVERY in files, "Missing discovery index")
+        discovery_entries(files)
     return {"ok":True,"version":version,"route_count":len(ids),"prompt_files":len(pins),"package_files":len(files),"pins":pins}
 
 def main():

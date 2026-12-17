@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.0
+
+- Choose the standard single folder or an enhanced installation with 20 task shortcuts. Both use the same 54 workflows. No plugin or personal instructions are required. Automatic selection depends on the client.
+- Preview, check, update and restore a copied bundle as one installation. Keep one previous version and recover interrupted changes. Existing Git installations keep their update path.
+- Use the new installation and update requests in the README. No workflow text changed.
+
 ## 2.9.0
 
 - Review application changes against existing behaviour, hidden consumers and the cost of maintaining an alternative. Check whether older clients and queued work can survive a refactor.

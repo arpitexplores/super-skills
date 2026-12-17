@@ -1,9 +1,9 @@
 ---
 name: super-skills
-description: "Use for even brief client scopes, quotes, financial models, cash flow forecasts, product plans, UI/UX, code review, debugging, refactoring, API performance, AI, QA test plans, documentation, SEO/AEO, AI search visibility, website and app analytics, conversion tracking, social post drafts, marketing, launch readiness, cloud costs, graphics, video and cross-app automation. Covers longer projects and technical reviews, proposals, architecture, backend and agent engineering, databases, security, privacy, data rights, incident response, recovery, design systems, email, content, deployment, client handover, maintenance and resource optimisation. Read the matching workflow in full before optional specialists. Also use to check, update or roll back Super Skills. Respect explicitly selected alternatives and skip unrelated tasks such as simple spelling corrections."
+description: "Use for project work, including short requests for client scopes, quotes, financial models, cash flow forecasts, product plans, UI/UX, code review, debugging, refactoring, API performance, AI, QA test plans, documentation, SEO/AEO, AI search visibility, website and app analytics, conversion tracking, social post drafts, marketing, launch readiness, cloud costs, graphics, video and cross-app automation. Covers longer projects and technical reviews, proposals, architecture, backend and agent engineering, databases, security, privacy, data rights, incident response, recovery, design systems, email, content, deployment, client handover, maintenance and resource optimisation. Read the matching workflow in full before optional specialists. Also use to check, update or roll back Super Skills. Respect explicitly selected alternatives and skip unrelated tasks such as simple spelling corrections."
 license: MIT
 metadata:
-  version: "2.9.0"
+  version: "3.0.0"
 ---
 
 # Super Skills
@@ -14,13 +14,15 @@ Select one primary workflow for each outcome covered by this skill. A spelling c
 
 Resolve all paths from the directory of **this** `SKILL.md`, even in a different project. Keep the coordinator, routing index, prompts and references from that copy together. If installations compete, check the selected path and `VERSION` before diagnosing behaviour. A listing only proves discovery. For an invocation check, identify the actual workflow read and any missing evidence. Never assume a plausible answer proves activation.
 
+In an enhanced installation, task entries are alternative ways to start this same coordinator. Check the sibling version when following an entry. Its suggested IDs never override the requested outcome or an explicit choice. Do not start a second copy of the workflow.
+
 `CATALOGUE.md` lists the workflows. `PACKAGE_MANIFEST.json` pins package contents. The optional `scripts/validate_super_skills.py` checks local integrity without writing.
 
 ## Updating the installed skill
 
-A request to update, check or roll back Super Skills is skill maintenance, not a business workflow. Read `references/update-policy.md` and the installation and update sections of `README.md`. Locate the existing registration and check whether another client shares it. If an excluded client would also change, resolve that scope conflict before replacement. Never install a duplicate.
+A request to install, update, check, recover or roll back Super Skills is skill maintenance, not a business workflow. Read `references/update-policy.md` and the installation and update sections of `README.md`. Locate the existing registration and check whether another client shares it. If an excluded client would also change, resolve that scope conflict before replacement. Never install a duplicate.
 
-An explicit update request authorises applying the verified release, including its workflow changes. Check the current installation and verify the exact tag and commit from the official public repository. Use the latest stable release for a general update request and respect a specifically requested release. For Git, use `scripts/update_super_skills.py` with `--apply` and the verified tag and commit. A request to check or preview is read-only. For a ZIP or copied installation use a staged verified replacement with recoverable previous contents. Report workflow changes in the receipt. Stop on a verification failure, local changes, ambiguous ownership or any other updater refusal. Ask only if a concrete issue requires the user's decision or permission. Installing additional tools and rolling back require separate authorisation. There is no automatic updater or schedule.
+An explicit update request authorises applying the verified release, including its workflow changes. Check the current installation and verify the exact tag and commit from the official public repository. Use the latest stable release for a general update request and respect a specifically requested release. For Git, use `scripts/update_super_skills.py` with `--apply` and the verified tag and commit. A request to check or preview is read-only. Preserve the installation type unless the user requests a switch. For an enhanced copy or any sibling task entries or management record, check the entire set and use the bundle procedure in the update policy. Never update the coordinator alone. For a standard ZIP or copied installation use a staged verified replacement with recoverable previous contents. Report workflow changes in the receipt. Stop on a verification failure, local changes, ambiguous ownership or any other updater refusal. Ask only if a concrete issue requires the user's decision or permission. Installing additional tools and rolling back require separate authorisation. There is no automatic updater or schedule.
 
 ## Independent execution
 

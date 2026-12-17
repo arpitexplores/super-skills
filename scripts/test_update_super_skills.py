@@ -124,6 +124,182 @@ class PackageTest(unittest.TestCase):
                       "file:///tmp/fake","https://github.com:444/arpitexplores/super-skills"):
             self.assertFalse(updater.trusted_remote(value))
 
+class BundleTest(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        base = Path(temp.name).resolve()
+        self.live = base / "skills"
+        self.state = base / ".super-skills-state"
+        self.files = integrity.read_local(ROOT)
+        updater.stage_copy(base, self.files, False)
+        self.source = base / updater.CORE
+        self.name = next(iter(integrity.discovery_entries(self.files)))
+        self.entry = self.live / self.name / "SKILL.md"
+
+    def invoke(self, action, *extra):
+        argv = [action, "--skills", str(self.live)]
+        if action in ("apply", "preview"):
+            argv.extend(["--source", str(self.source), "--sha256", updater.folder_pin(self.source)])
+        with redirect_stdout(StringIO()) as log:
+            self.assertEqual(updater.bundle_cli(argv + list(extra)), 0)
+        return log.getvalue()
+
+    def newer(self):
+        set_version(self.source, "90.0.1")
+        manifest(self.source)
+
+    def test_invalid_discovery(self):
+        for key, bad in (("name", "../bad-super-skills"), ("name", "a"*60+"-super-skills"),
+                         ("workflows", ["1.1", "1.1"]), ("workflows", ["42.1"]),
+                         ("description", "x\ny")):
+            rows = json.loads(self.files[integrity.DISCOVERY])
+            rows[0][key] = bad
+            with self.assertRaises(ValueError):
+                integrity.discovery_entries({**self.files, integrity.DISCOVERY: json.dumps(rows).encode()})
+
+    def test_preview_and_refusal_leave_no_files(self):
+        self.assertIn("PREVIEW ONLY", self.invoke("preview"))
+        with self.assertRaises(updater.UpdateRefused):
+            self.invoke("apply", "--sha256", "a"*64)
+        self.assertFalse(self.live.exists())
+        self.assertFalse(self.state.exists())
+
+    def test_cycle_and_retention(self):
+        self.live.mkdir()
+        other = self.live / "other"
+        other.write_bytes(b"keep")
+        self.invoke("apply")
+        self.invoke("check")
+        first = self.entry.read_bytes()
+        self.assertIn("ALREADY CURRENT", self.invoke("apply"))
+        with self.assertRaises(updater.UpdateRefused):
+            self.invoke("rollback")
+        self.newer()
+        self.invoke("apply")
+        self.assertNotEqual(first, self.entry.read_bytes())
+        self.invoke("rollback")
+        self.assertEqual(first, self.entry.read_bytes())
+        self.invoke("check")
+        with self.assertRaises(updater.UpdateRefused):
+            self.invoke("rollback")
+        self.assertEqual(other.read_bytes(), b"keep")
+
+    def test_renamed_shortcut_is_removed_and_restored(self):
+        self.invoke("apply")
+        self.newer()
+        index = self.source / integrity.DISCOVERY
+        groups = json.loads(index.read_bytes())
+        groups[0]["name"] = "renamed-entry-super-skills"
+        index.write_text(json.dumps(groups))
+        manifest(self.source)
+        self.assertIn("REMOVE " + self.name, self.invoke("preview"))
+        self.invoke("apply")
+        self.assertFalse(self.entry.parent.exists())
+        self.invoke("rollback")
+        self.assertTrue(self.entry.is_file())
+        self.assertFalse((self.live / groups[0]["name"]).exists())
+
+    def test_unmanaged_copy_and_git(self):
+        self.live.mkdir()
+        updater.stage_copy(self.live, self.files, False)
+        core = self.live / updater.CORE
+        pin = updater.folder_pin(core)
+        with self.assertRaises(updater.UpdateRefused):
+            self.invoke("apply")
+        (core / ".git").mkdir()
+        with self.assertRaises(updater.UpdateRefused):
+            self.invoke("apply", "--from-sha256", pin)
+        (core / ".git").rmdir()
+        self.invoke("apply", "--from-sha256", pin)
+        self.invoke("rollback")
+        self.assertEqual(set(self.live.iterdir()), {core})
+        self.assertEqual(updater.folder_pin(core), pin)
+
+    def test_collision_and_local_changes(self):
+        self.entry.parent.mkdir(parents=True)
+        with self.assertRaises(updater.UpdateRefused):
+            self.invoke("apply")
+        self.entry.parent.rmdir()
+        self.invoke("apply")
+        self.entry.write_bytes(b"custom")
+        for action in ("preview", "apply", "check", "rollback"):
+            with self.assertRaises(updater.UpdateRefused):
+                self.invoke(action)
+            self.assertEqual(self.entry.read_bytes(), b"custom")
+
+    def test_refuse_links_and_stale_folders(self):
+        self.invoke("apply")
+        stale = self.live / "old-super-skills"
+        stale.mkdir()
+        with self.assertRaises(updater.UpdateRefused):
+            self.invoke("check")
+        stale.rmdir()
+        self.entry.unlink()
+        self.entry.symlink_to(self.source / "SKILL.md")
+        with self.assertRaises(updater.UpdateRefused):
+            self.invoke("apply")
+
+    def test_restoration_on_error(self):
+        self.invoke("apply")
+        first = self.entry.read_bytes()
+        self.newer()
+        move = updater.move_checked
+
+        def fail(src, dst, pin):
+            if dst == self.live / updater.CORE and src.parent.name == "new":
+                raise OSError("injected move failure")
+            move(src, dst, pin)
+
+        with patch.object(updater, "move_checked", fail), self.assertRaises(OSError):
+            self.invoke("apply")
+        self.invoke("check")
+        self.assertEqual(first, self.entry.read_bytes())
+
+    def test_interruption_and_recovery(self):
+        self.invoke("apply")
+        self.newer()
+        original = updater.verify_backup
+        with patch.object(updater, "verify_backup") as verify:
+            def stop(job):
+                if job.name == "pending":
+                    raise OSError("interrupted")
+                return original(job)
+            verify.side_effect = stop
+            with patch.object(updater, "restore_interrupted", side_effect=OSError("power loss")), self.assertRaises(OSError):
+                self.invoke("apply")
+        with self.assertRaises(updater.UpdateRefused):
+            self.invoke("apply")
+        self.invoke("recover")
+        self.invoke("check")
+        self.assertEqual(updater.strict_core(self.live / updater.CORE), self.files)
+
+    def test_lock_and_unsafe_receipt(self):
+        self.invoke("apply")
+        with updater.bundle_lock(self.state), self.assertRaises(updater.UpdateRefused):
+            self.invoke("apply")
+        path = self.state / "previous" / updater.PLAN
+        plan = json.loads(path.read_bytes())
+        plan["after"]["../bad-super-skills"] = "0"*64
+        path.write_text(json.dumps(plan))
+        with self.assertRaises(updater.UpdateRefused):
+            self.invoke("check")
+
+    def test_corrupt_backup_and_downgrade(self):
+        self.invoke("apply")
+        self.newer()
+        self.invoke("apply")
+        set_version(self.source, "90.0.0")
+        manifest(self.source)
+        with self.assertRaisesRegex(updater.UpdateRefused, "downgrade"):
+            self.invoke("apply")
+        backup = self.state / "previous" / "old" / self.name / "SKILL.md"
+        backup.write_text("manual edit")
+        for action in ("check", "apply", "rollback"):
+            with self.assertRaises(updater.UpdateRefused):
+                self.invoke(action)
+
+
 class UpdateTest(unittest.TestCase):
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory()

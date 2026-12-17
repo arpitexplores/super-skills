@@ -2,7 +2,35 @@
 
 Only the direct official public repository `arpitexplores/super-skills` on GitHub is trusted by this Git updater. The existing installation must be an ordinary clean Git checkout on local `main`, from the approved origin. It must already have the current `super-skills` identity. This is not a migration tool for old standalone skills or another coordinator.
 
-## Local check
+## Enhanced installation and recovery
+
+Use this for a copied installation with task entries. Keep the standard single folder for Git, for clients restricted to one folder, or if Python 3.9+ is unavailable. Do not install tools without approval. An ordinary update keeps the user's current layout. Switching to enhanced needs a request for that option. Before changing anything, inspect user, workspace and shared registrations, links, other clients and local changes. Resolve duplicate or excluded copies first.
+
+1. Verify the official stable GitHub release, exact tag, peeled commit on public main and intended scope. Check the SHA-256 of the enhanced ZIP against the release notes before extracting to a new, empty staging area outside discovery. Reject unsafe paths, links, duplicates or unexpected contents. Match every file of its `super-skills` folder to that commit, including hidden files. Review the scripts before use. Do not run a downloaded script based solely on its own manifest.
+2. Use an existing Python 3.9+ interpreter in the verified staging copy of `super-skills`. Keep that copy separate throughout the operation. Set `SKILLS` to the absolute physical path of the selected **parent** directory ending in `skills`. Set `PIN` to the SHA-256 of `PACKAGE_MANIFEST.json` independently obtained from the verified target commit. The helper validates the core and generates all entries from its discovery index. Never copy loose sibling folders over an installation.
+3. For a first migration from an existing standard copy add `--from-sha256 "$OLD_PIN"` to **both** preview and apply. Obtain the previous manifest hash independently from that exact official release. A Git checkout, missing proof, unexpected folder, stale entry, conflicting version or edited file requires investigation. Do not bypass refusals.
+4. Check the path, scope and changes in the preview. Run apply only for an authorised install or update. Close active sessions using those folders during changes. The helper moves folders individually. It does not make every change visible at once.
+
+```sh
+python3 -B scripts/update_super_skills.py bundle preview --skills "$SKILLS" --sha256 "$PIN"
+```
+
+For an authorised change and the local verification afterwards, use
+
+```sh
+python3 -B scripts/update_super_skills.py bundle apply --skills "$SKILLS" --sha256 "$PIN"
+python3 -B scripts/update_super_skills.py bundle check --skills "$SKILLS"
+```
+
+For checks alone use only the last command. Confirm the version, complete inventory and active paths in a fresh client session. Try a typical request and a separate explicit invocation. Report changed workflows, entries, recovery location, any shared clients and what could actually be verified. A local check cannot confirm the latest online release or automatic selection.
+
+The helper stores one previous inventory and its files beside the skills directory in `.super-skills-state/previous`. Keep this private, outside discovery and out of version control. A repeat install of identical contents keeps the previous copy. The first installation has no version to roll back to.
+
+- For a failed move the helper attempts to restore the starting installation. If interrupted, inspect `.super-skills-state/pending` and the destination. After explicit recovery approval, use `python3 -B scripts/update_super_skills.py bundle recover --skills "$SKILLS"` from the separately verified staging copy. This resumes restoration of the interrupted operation. Verify the restored starting state, which may have been an empty directory or an unmanaged copy.
+- To undo a completed upgrade, confirm the target and obtain separate rollback approval. Run `python3 -B scripts/update_super_skills.py bundle rollback --skills "$SKILLS"` from the verified staging copy, then check and repeat the fresh-session test. This restores one previous complete set, including a prior single folder on migration. A repeated rollback is refused.
+- If any check fails, retain the live files and state for review. Never force a replacement or delete an unknown folder. An abandoned stage, retired backup or partial cleanup requires manual inspection against the verified manifests. Do not assume a failed command means nothing moved. For a restored standard copy, review the management record before returning to ordinary single-folder maintenance.
+
+## Local Git check
 
 `python3 -B scripts/update_super_skills.py`
 
@@ -48,4 +76,4 @@ After an explicit request and explanation of the target, run `python3 -B scripts
 
 Rollback also validates the current package before reset. Unreadable or invalid package data can block rollback even when HEAD is clean and the recovery refs exist. If access can be safely restored, reassess before requesting another rollback. Otherwise preserve the checkout and refs for separately authorised recovery.
 
-Use the Git updater for a Git-backed installation. For a copied or ZIP installation, use the staged replacement and full-folder restoration procedure in README.md. A client without local execution access must report that it cannot perform an update. Do not claim platform compatibility solely from source or unit tests.
+Use the Git updater for a Git-backed installation. For a standard copied installation use the staged replacement and full-folder restoration procedure in README.md. For an enhanced copy follow the bundle procedure above. A client without local execution access must report that it cannot perform an update. Do not claim platform compatibility solely from source or unit tests.

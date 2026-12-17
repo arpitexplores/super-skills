@@ -1,0 +1,176 @@
+[
+  {
+    "name": "client-quotes-and-project-estimates-super-skills",
+    "description": "Scope client work, draft proposals and contracts, estimate costs, onboard clients or manage changes.",
+    "workflows": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5"
+    ]
+  },
+  {
+    "name": "product-planning-and-market-research-super-skills",
+    "description": "Plan a product or architecture, validate demand, compare competitors and assess pricing.",
+    "workflows": [
+      "2.1",
+      "2.2"
+    ]
+  },
+  {
+    "name": "analyse-checkout-drop-off-and-conversions-super-skills",
+    "description": "Reconcile website, app and provider totals, investigate drop-off or measure retention and outcomes.",
+    "workflows": [
+      "2.3"
+    ]
+  },
+  {
+    "name": "forecast-cash-flow-and-funding-super-skills",
+    "description": "Forecast cash balances, funding gaps or break-even and audit financial models.",
+    "workflows": [
+      "2.4"
+    ]
+  },
+  {
+    "name": "design-mobile-and-web-interfaces-super-skills",
+    "description": "Plan user flows, interfaces, accessibility, visual preferences and design systems.",
+    "workflows": [
+      "3.1",
+      "3.2"
+    ]
+  },
+  {
+    "name": "ai-agents-and-model-evaluation-super-skills",
+    "description": "Design AI agents, retrieval and model integrations or evaluate AI quality and operations.",
+    "workflows": [
+      "4.1",
+      "4.6",
+      "4.8"
+    ]
+  },
+  {
+    "name": "review-security-privacy-and-data-deletion-super-skills",
+    "description": "Review authentication, permissions, privacy, data deletion or security controls.",
+    "workflows": [
+      "4.2"
+    ]
+  },
+  {
+    "name": "backend-apis-databases-and-payments-super-skills",
+    "description": "Design or debug APIs, databases, billing, data pipelines and integrations.",
+    "workflows": [
+      "4.3",
+      "4.4",
+      "4.7"
+    ]
+  },
+  {
+    "name": "code-review-and-development-super-skills",
+    "description": "Build, review or refactor application code and trace bugs across the stack.",
+    "workflows": [
+      "4.5"
+    ]
+  },
+  {
+    "name": "review-test-coverage-and-plan-qa-super-skills",
+    "description": "Plan tests, challenge coverage and verify whether a fix prevents regressions.",
+    "workflows": [
+      "5.1"
+    ]
+  },
+  {
+    "name": "resolve-documentation-conflicts-and-plan-email-super-skills",
+    "description": "Resolve conflicting documentation, govern content or plan transactional and marketing emails.",
+    "workflows": [
+      "6.1",
+      "6.2"
+    ]
+  },
+  {
+    "name": "seo-and-ai-search-super-skills",
+    "description": "Audit or improve SEO, local discovery and AI recommendations, citations and search visibility.",
+    "workflows": [
+      "7.1",
+      "7.2"
+    ]
+  },
+  {
+    "name": "social-media-content-super-skills",
+    "description": "Plan social calendars, write posts, repurpose content or prepare approved publishing and distribution.",
+    "workflows": [
+      "8.1",
+      "8.3",
+      "8.6",
+      "8.7",
+      "8.8",
+      "8.16",
+      "8.20",
+      "8.21"
+    ]
+  },
+  {
+    "name": "marketing-campaigns-and-advertising-super-skills",
+    "description": "Plan growth, sales funnels, webinars, advertising and experiments or evaluate campaign results.",
+    "workflows": [
+      "8.2",
+      "8.9",
+      "8.10",
+      "8.11",
+      "8.12",
+      "8.18",
+      "8.19"
+    ]
+  },
+  {
+    "name": "write-and-improve-website-copy-super-skills",
+    "description": "Write or revise websites, landing pages, blogs and articles for the intended audience.",
+    "workflows": [
+      "8.13",
+      "8.14",
+      "8.15",
+      "8.17"
+    ]
+  },
+  {
+    "name": "assess-launch-readiness-and-deployment-super-skills",
+    "description": "Assess whether a release can go live, plan deployment or rollback, or verify handover and domain setup.",
+    "workflows": [
+      "9.1",
+      "9.2",
+      "9.3"
+    ]
+  },
+  {
+    "name": "calculate-hosting-costs-and-cloud-savings-super-skills",
+    "description": "Compare cloud bills, hosting, scaling limits, retries and actual cash savings.",
+    "workflows": [
+      "9.4",
+      "10.1"
+    ]
+  },
+  {
+    "name": "incident-recovery-and-maintenance-super-skills",
+    "description": "Investigate incidents, restore service or plan ongoing maintenance and support.",
+    "workflows": [
+      "10.2"
+    ]
+  },
+  {
+    "name": "create-graphics-and-video-briefs-super-skills",
+    "description": "Plan or produce brand graphics, editable artwork, generated images, motion and video assets.",
+    "workflows": [
+      "8.4",
+      "8.5",
+      "11.1",
+      "11.2"
+    ]
+  },
+  {
+    "name": "spreadsheet-and-app-automation-super-skills",
+    "description": "Automate tasks across apps and spreadsheets, including handoffs, polling, retries and recovery.",
+    "workflows": [
+      "12.1"
+    ]
+  }
+]

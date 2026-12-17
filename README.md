@@ -4,7 +4,7 @@
 
 [![Latest release](https://img.shields.io/github/v/release/arpitexplores/super-skills?label=release&color=1677a0)](https://github.com/arpitexplores/super-skills/releases/latest) [![54 workflows](https://img.shields.io/badge/workflows-54-087e8b)](CATALOGUE.md) [![MIT licence](https://img.shields.io/badge/licence-MIT-985609)](LICENSE)
 
-Super Skills is an open-source **Agent Skill for OpenAI Codex, Claude Code and Google Antigravity**. Install it once and access [54 reusable workflows across 12 categories](CATALOGUE.md), covering software development, design, testing, SEO, AI search visibility, product analytics, marketing and business operations.
+Super Skills is an open-source **Agent Skill for OpenAI Codex, Claude Code and Google Antigravity**. Choose one folder or add task shortcuts without a plugin. Both options give you [54 reusable workflows across 12 categories](CATALOGUE.md), covering software development, design, testing, SEO, AI search visibility, product analytics, marketing and business operations.
 
 Describe the result you want. For example, ask your agent to review a booking site before launch. Super Skills guides it through the relevant checks, separates verified results from open risks and flags anything that needs your approval. You can use the same skill to estimate the project, design the booking flow or write the website copy.
 
@@ -25,11 +25,11 @@ Describe the result you want. For example, ask your agent to review a booking si
 
 ## Get started
 
-For a new installation, ask your AI agent to verify the release first.
+**Paste this into your agent** to install without editing configuration files.
 
-> Install Super Skills from https://github.com/arpitexplores/super-skills using the latest stable release. Confirm its exact tag and commit, verify the complete package and my agent's skills directory, and ask before installing or replacing anything. Install the complete folder as super-skills and verify discovery in a fresh session. Do not install additional tools or remove other skills.
+> Install Super Skills from https://github.com/arpitexplores/super-skills using the latest stable release. Check for existing or shared copies first. Verify the official tag, commit and package before running any scripts. Follow the release's installation guide. Prefer the enhanced option if compatible. Show me the location and ask before installing or switching layouts. Verify the result and tell me how to try it in a fresh chat. Leave other skills and settings alone. Do not install extra tools.
 
-The included guidance needs no extra skills, subscriptions or connected accounts. Optional integrations depend on your tools and permissions. Python and Git are optional maintenance tools.
+The included guidance needs no extra skills, subscriptions or connected accounts. Optional integrations depend on your tools and permissions. The standard option works without Python or Git. The enhanced installer needs Python 3.9 or later.
 
 After installation, open a fresh session. You can describe the task in your own words. **To select the skill directly**, use the example for your client.
 
@@ -66,7 +66,12 @@ Describe the outcome naturally, or explicitly select the skill when your agent s
 
 These instructions cover local installations of Super Skills for Codex, Antigravity and Claude Code.
 
-Download the [latest stable release](https://github.com/arpitexplores/super-skills/releases/latest) for the recommended installation. Keep the complete folder together, named `super-skills`. The steps below explain how to verify and register it with your agent.
+Use the [latest stable release](https://github.com/arpitexplores/super-skills/releases/latest). Choose one layout per installation.
+
+- **Enhanced** adds 20 task shortcuts alongside `super-skills`. These give the agent more chances to recognise a request and add more names to its skills list. All shortcuts use the same 54 workflows. Use this option if your client can read neighbouring folders.
+- **Standard** keeps just `super-skills`. Choose this for a shorter skills list, a Git installation or a client that restricts access between folders. Existing installations can stay on this layout.
+
+The table shows the main folder for both layouts.
 
 | Agent | User level | Project level |
 | --- | --- | --- |
@@ -80,7 +85,15 @@ See the official [Codex](https://developers.openai.com/codex/skills/), [Antigrav
 
 The Google entry above is for Antigravity. [Gemini CLI](https://geminicli.com/docs/cli/skills/) can also discover the Codex `.agents/skills/` locations. Check for an existing copy before registering another.
 
+### Enhanced installation
+
+Use the release asset `super-skills-enhanced.zip`. Follow the [verification, preview and installation instructions](references/update-policy.md#enhanced-installation-and-recovery) from a separate staging folder. The installer creates the main folder and matching shortcuts in the same skills directory. Keep the recovery folder outside that directory. Never merge a ZIP into your skills directory.
+
+In a fresh chat, try “Can this release go live?” If the agent skips the skill, use the [direct command](#get-started). In Codex you can also choose a specific shortcut such as `$assess-launch-readiness-and-deployment-super-skills`. Automatic selection varies with the client and the request.
+
 ### Install from ZIP
+
+These steps install the **standard** layout.
 
 1. Choose a stable release tag and confirm its exact commit.
 2. Download its source ZIP and extract it in a fresh folder.
@@ -94,7 +107,7 @@ For the optional updater, use a new checkout of the official public repository. 
 
 ### Claude Code in a local terminal
 
-1. Follow the ZIP or Git steps above. Choose **one** Claude Code location from the table. Place `SKILL.md`, `prompts/`, `references/`, `scripts/` and all other release files directly inside `super-skills/`. Keep hidden files and avoid an extra versioned subfolder. No plugin or changes to `CLAUDE.md` are needed.
+1. Follow the enhanced, standard ZIP or Git steps above. Choose **one** Claude Code location from the table. Place `SKILL.md`, `prompts/`, `references/`, `scripts/` and all other release files directly inside `super-skills/`. Keep hidden files and avoid an extra versioned subfolder. No plugin or changes to `CLAUDE.md` are needed.
 2. Start Claude Code in your project and check that `super-skills` appears in `/skills`. If the wrong version loads, check for a same-named personal or managed skill before changing anything.
 3. In a fresh session, try “Review the risks of launching a booking website. Give me a checklist only. Do not change anything.” Check which workflow file Claude read. In a separate session, try `/super-skills Review the launch risks for a booking website without making changes.` This checks direct invocation separately from automatic selection.
 
@@ -156,17 +169,21 @@ The complete workflows are included in one package; earlier standalone skills ar
 
 ## Updates and rollback
 
+Ask **“Check for Super Skills updates without changing anything”** or **“Update my Super Skills to the latest stable release and verify it. Keep my current layout.”** To undo an upgrade, ask **“Restore my previous verified Super Skills installation and check it.”**
+
+For enhanced installations, [check, update or restore the complete set](references/update-policy.md#enhanced-installation-and-recovery). Never update an individual shortcut or replace just the main folder. If an entry reports a missing or mismatched version, stop and check the installation first.
+
 An explicit request to update covers the verified release and its bundled workflow changes. A request to check for updates is read-only. For Git installations, the optional updater needs Git and Python 3.9+. It defaults to a local check and never updates automatically. Use `--preview` to review changes without replacing anything. Use `--apply` with the verified tag and commit when the user asks to update. See the [update policy](references/update-policy.md) for the verification steps, refusal cases and rollback.
 
 Git installations on v2.5.0 use a validator that accepts exactly 53 workflows. For an authorised upgrade to v2.6.0, verify and apply v2.5.1 first, then verify and apply v2.6.0. Check each tag and commit separately. This intermediate update keeps the same workflows. See the [Git upgrade steps](references/update-policy.md#crossing-the-53-workflow-limit). Copied installations can go directly to the verified target.
 
-For ZIP or copied installations, verify a staged replacement first and preserve the prior complete folder outside discovery. If an update fails, stop and preserve both versions. With separate rollback approval, restore the complete prior folder and verify integrity and discovery again. Never merge versions or discard user modifications.
+For standard ZIP or copied installations, verify a staged replacement first and preserve the prior complete folder outside discovery. If an update fails, stop and preserve both versions. With separate rollback approval, restore the complete prior folder and verify integrity and discovery again. Never merge versions or discard user modifications.
 
 Keep the package directory clean. Git-ignored files are not part of a release; unexpected local files still cause integrity checks to refuse operation.
 
 ## Contributing and security
 
-Report reproducible workflow or routing issues with the agent version, request, expected workflow, actual selection, evidence and limitations. Propose focused improvements with a testable acceptance case. Keep one discoverable skill, independent complete workflows, intent-based routing and existing approval boundaries. Avoid bulk imports or unrelated rewrites. Use plain British English where practical.
+Report reproducible workflow or routing issues with the agent version, request, expected workflow, actual selection, evidence and limitations. Propose focused improvements with a testable acceptance case. Keep one shared coordinator, independent complete workflows, intent-based routing and existing approval boundaries. Avoid bulk imports or unrelated rewrites. Use plain British English where practical.
 
 Contribute only material you can redistribute under MIT or disclose its third-party terms and required notices. Do not submit proprietary client data, credentials or unreviewed executables. Run the read-only validator and offline tests where authorised. Maintainers must regenerate the manifest and affected pins. A passing source check does not prove agent behaviour.
 
