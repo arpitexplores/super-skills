@@ -3,6 +3,7 @@
 ## 3.0.0
 
 - Choose the standard single folder or an enhanced installation with 20 task shortcuts. Both use the same 54 workflows. No plugin or personal instructions are required. Automatic selection depends on the client.
+- Find shortcuts for project quotes, hosting bills and recurring spreadsheet syncs. The coordinator now specifies when to check the supporting guidance for these tasks and for financial forecasts.
 - Preview, check, update and restore a copied bundle as one installation. Keep one previous version and recover interrupted changes. Existing Git installations keep their update path.
 - Use the new installation and update requests in the README. No workflow text changed.
 

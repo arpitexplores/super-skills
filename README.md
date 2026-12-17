@@ -89,7 +89,7 @@ The Google entry above is for Antigravity. [Gemini CLI](https://geminicli.com/do
 
 Use the release asset `super-skills-enhanced.zip`. Follow the [verification, preview and installation instructions](references/update-policy.md#enhanced-installation-and-recovery) from a separate staging folder. The installer creates the main folder and matching shortcuts in the same skills directory. Keep the recovery folder outside that directory. Never merge a ZIP into your skills directory.
 
-In a fresh chat, try “Can this release go live?” If the agent skips the skill, use the [direct command](#get-started). In Codex you can also choose a specific shortcut such as `$assess-launch-readiness-and-deployment-super-skills`. Automatic selection varies with the client and the request.
+In a fresh chat, try “Can this release go live?” If the agent skips the skill, use the [direct command](#get-started). In Codex you can also choose a specific shortcut such as `$assess-launch-readiness-and-deployment-super-skills`. Automatic selection varies with the client and the request. For work where the checks matter, start with the direct command. For example, in Codex try `$super-skills Compare our current and proposed hosting bills. Show which charges would actually change.`
 
 ### Install from ZIP
 

@@ -1,7 +1,7 @@
 [
   {
-    "name": "client-quotes-and-project-estimates-super-skills",
-    "description": "Scope client work, draft proposals and contracts, estimate costs, onboard clients or manage changes.",
+    "name": "prepare-fixed-price-quotes-and-proposals-super-skills",
+    "description": "Prepare client quotes, fixed prices, project estimates and proposals, define scope and exclusions, or handle contracts, onboarding and changes.",
     "workflows": [
       "1.1",
       "1.2",
@@ -142,8 +142,8 @@
     ]
   },
   {
-    "name": "calculate-hosting-costs-and-cloud-savings-super-skills",
-    "description": "Compare cloud bills, hosting, scaling limits, retries and actual cash savings.",
+    "name": "calculate-server-and-hosting-bills-super-skills",
+    "description": "Work out monthly hosting bills, shared allowances, overages and real savings from changing usage, or plan cloud infrastructure.",
     "workflows": [
       "9.4",
       "10.1"
@@ -167,8 +167,8 @@
     ]
   },
   {
-    "name": "spreadsheet-and-app-automation-super-skills",
-    "description": "Automate tasks across apps and spreadsheets, including handoffs, polling, retries and recovery.",
+    "name": "automate-spreadsheet-sync-and-app-workflows-super-skills",
+    "description": "Automate recurring work across apps, sync spreadsheet rows to other tools, prevent duplicates and recover missed changes after retries.",
     "workflows": [
       "12.1"
     ]
