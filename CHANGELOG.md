@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.2.0
+
+- Choose a concrete opening, story and ending for the audience, with examples for captions, scripts, email, ads and web pages.
+- Plan organic Instagram content around the job of each format, account capabilities, accessibility and approved preferences.
+- Turn performance evidence into a specific revision and a fair next comparison. Check missing data and competing explanations.
+- Plan campaign delivery, follow-up and stop decisions around capacity, costs and permission.
+- Check changeable facts when they affect a decision. Keep straightforward edits focused. Both installation options retain 54 workflows.
+
 ## 3.1.0
 
 - Choose a technology stack, reuse existing resources and plan setup, scaling, recovery and handover around the owner's needs.

@@ -1,5 +1,18 @@
 # Marketing evidence and small-experiment acceptance
 
+## Creative comparison for 8.9
+
+Use the requested outcome to choose the measure. For awareness distinguish relevant reach from recall. For education look for successful use. For community separate meaningful contributions from staff replies. For sales check unique eligible outcomes after cancellations and the cost of obtaining them. Keep volume and efficiency visible together.
+
+1. Match the actual version and creative moment to its published audience, format, offer, exposure, observation age and conversion window. Record definitions, source, sample and missing or suppressed fields. Separate promoted, collaborative, trial and organic audiences. If the asset is missing, report what the numbers support and label possible edits as hypotheses.
+2. Compare appropriate peers excluding the item. Show counts and comparable medians where available. Do not divide by zero or assume sessions are unique people. With little history, test one affordable comparison rather than asserting a benchmark.
+3. Find the first point where the intended outcome falters. Low distribution with good response suggests checking eligibility or audience. Early exits warrant inspecting the actual first frame against the promise. A replay may reveal confusion. Strong clicks and weak signups warrant testing the destination, mobile friction and tracking. Poor lead quality can reflect unclear terms, response delays or lack of capacity. Check these before changing the hook.
+4. Preserve what works. Specify the new line, shot, sequence or operational fix, what's held steady, review window, primary measure, guardrail and repeat, revise or stop decision. For an authorised brief, record what evidence would overturn it. Keep counterexamples and revisit after a changed audience, offer or reporting definition. A one-off observation is provisional.
+
+Example: one post reached 5,000 accounts and brought 10 qualified trials. Another reached 2,000 and brought 8. The first brought more trials, the second yielded 4 per thousand reached versus 2. If the second opens with a logo before the demonstration, try opening on the action. Keep the offer and audience comparable. Check both totals and rates after equal qualification time. An observational result cannot establish what caused the difference.
+
+## Campaign evidence
+
 Read the **complete Master 8.18** first for business-wide marketing decisions. Use complete 2.2 for a substantive pricing/market validation task or complete 2.3 for product cohorts and retention where relevant. This reference supplies a narrow worked acceptance example, not another required framework or a tool.
 
 ## Evidence is about independent customers, not mentions

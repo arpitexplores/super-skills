@@ -59,6 +59,8 @@ Use 7.1 to investigate AI mentions, citations and recommendations or review sear
 
 ## 08 Marketing and growth
 
+Use 8.20 for organic Instagram copy, 8.9 to learn from past posts and 8.18 to plan a campaign across channels. For writing decisions see the [opening and story examples](references/creative-writing.md). For profile, format and reporting choices see [organic Instagram](references/instagram-organic.md). Use 8.21 for authorised distribution.
+
 * **8.1 Reddit Growth, Research & Community Engagement Prompt** [Workflow](prompts/08-marketing-growth/8.1-reddit-growth-research-and-community-engagement.md)
 * **8.2 Reddit Paid Advertising & Campaign Optimisation Prompt** [Workflow](prompts/08-marketing-growth/8.2-reddit-paid-advertising-and-campaign-optimisation.md)
 * **8.3 UGC Ad Strategy, Concepts & Scripts Prompt** [Workflow](prompts/08-marketing-growth/8.3-ugc-ad-strategy-concepts-and-scripts.md)

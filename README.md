@@ -60,7 +60,9 @@ For a quick check, ask which copy, version and workflow the agent used. Where av
 - Estimate what automatic retries could add to our bill before we build them. Would our spending limit hold?
 - Build a cash flow forecast and calculate when my business will break even.
 - Prepare a marketing launch plan with measurable goals.
-- Create a 30-day social media content calendar using my existing brand guidelines.
+- Write three different openings for an Instagram Reel and turn the strongest one into a script in my brand voice.
+- Compare our posts by qualified enquiries. What should we change in the next one?
+- Plan a campaign we can deliver within our budget and available places. Keep it in draft.
 - Design a reliable automation with retries and approval gates.
 
 Describe the outcome naturally, or explicitly select the skill when your agent supports it. Browse the [full workflow catalogue](CATALOGUE.md).

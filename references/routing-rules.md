@@ -53,11 +53,11 @@ Compare the scope of plausible entries in `references/routes.json` against the r
 | Finished LinkedIn company-page post | 8.8 | 8.6 positioning |
 | Organic Reddit community research or replies | 8.1 | 8.20 other social channels |
 | Reddit-specific paid advert | 8.2 | 8.19 general paid media |
-| Editorial calendar, content mix, general Instagram, TikTok, Threads or multi-channel organic copy | 8.20 | 8.21 live publishing |
+| Editorial calendar, content mix, organic Instagram captions, Stories and Reel scripts, TikTok, Threads or multi-channel organic copy | 8.20 | 8.21 live publishing |
 | Organic publishing plan, account queues, scheduling, publication or status checks | 8.21 | 8.20 editorial calendar and drafting |
-| Content performance and what to repeat | 8.9 | 8.16 audience research or 2.3 product retention |
+| Content results, creative diagnosis, comparing hooks and what to test next | 8.9 | 8.16 audience research or 2.3 product retention |
 | Multi-platform paid media budget, audience, measurement | 8.19 | 8.21 organic publishing |
-| Business-wide marketing plan and roadmap | 8.18 | 8.10 one funnel or 8.20 finished social copy |
+| Marketing strategy, campaign execution plan and roadmap | 8.18 | 8.10 one funnel or 8.20 finished social copy |
 | Conversion journey, funnel stages and follow-up strategy | 8.10 | 8.18 whole programme or 8.13 one page |
 | Webinar outline, teaching sequence and presenter script | 8.11 | 11.2 producing the film |
 | Lead magnet, gating and delivery strategy | 8.12 | 8.13 sign-up page or 6.2 email consent |
@@ -121,6 +121,8 @@ For **incremental polling** design, review or approved execution, select and rea
 For material forecasts, profitability or choice of investment in a project, use `references/financial-model-checks.md` after the selected workflow. Follow the requested decision. A quote can use margin calculations without becoming a separate modelling exercise. Use 2.4 for a standalone forecast, sensitivity analysis or financial decision. Product pricing and validation stay with 2.2. Reuse existing demand, retention, AI usage and cost evidence.
 
 For a substantive competitive product review, read complete 2.2 and then complete `references/competitive-review-acceptance.md`. Reuse the evidence in later roadmap and go-to-market work without repeating the comparison.
+
+For one creative idea adapted across channels, preserve the verified promise and give each surface its own job. Use `references/creative-writing.md` with the selected owner for opening, story and script decisions. Preserve specialist responsibilities for creator ads (8.3), website copy (8.17), landing pages (8.13), webinars (8.11), email (6.2), graphics (11.1) and finished films (11.2). A caption or script does not require rendering. For organic Instagram choices use `references/instagram-organic.md` with 8.20, or with 8.9 for interpreting results. Route by the requested decision even if another shortcut suggested the topic. A performance review can include one concrete rewrite without starting a campaign.
 
 For business-wide marketing strategy, read **complete 8.18** first. When customer records are repeated, evidence conflicts, marketing outcomes are double-attributed or pilot traffic is too low for causal claims, consult `references/marketing-evidence-experiment-acceptance.md`. It gives an optional small synthetic acceptance example, not a mandatory framework or account access.
 

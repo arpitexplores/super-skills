@@ -2,6 +2,15 @@
 
 Read the complete relevant Master workflow first. For an unpublished campaign comprising paid advertising, one landing page and organic social copy, use complete 8.19, 8.13 and 8.20 as appropriate to each distinct deliverable; use complete 6.2 for opted-in email, 8.21 for explicitly approved publication, or 11.1/11.2 for actual rendered creative. Do not infer that drafting permits delivery, account access or expenditure. Use the applicable handoff guidance or synthetic example.
 
+## Campaign delivery checks for 8.18
+
+Use the smallest workable sequence. For each essential step connect the audience need, asset and version, destination, owner, timing, available capacity and evidence of success. Remove channels that add no distinct value. An educational campaign may end with successful use or understanding.
+
+- **Before release.** Check the actual offer, price, availability, local time, rights, disclosures, accessibility, consent and approved versions. Verify the mobile path through confirmation, including broken links, duplicate callbacks and withdrawal. Check who handles replies, how quickly and where exceptions go. Hold the affected step when a material check fails.
+- **Cost and capacity.** Compare extra retained sales needed to recover the proposed costs with places actually available after expected demand. At positive contribution per additional sale, round committed and proposed campaign costs divided by that contribution up to a whole sale. Show the remaining decision separately if some cost is sunk. At zero or negative contribution more volume alone cannot recover positive costs. Respect cash limits, response time and non-sales objectives.
+- **During delivery.** Name the monitoring and pause owner and agree when to check failed delivery, cost, quality and fulfilment. Define what happens if full, late, broken or over budget, including pending reminders. Act only with authority or alert the owner. Never assume permission to enrol, send, boost or schedule monitoring.
+- **Afterwards.** Reconcile distinct accepted outcomes across channels when mature. Separate attribution from additional effect. Give the next brief one change, its evidence, an owner and review condition.
+
 ## Versioned creative review
 
 - Use the existing brief or content record when copy and rendered creative pass between contributors. Link the exact render and caption versions, approved brand references and evidence for material claims. Include applicable rights, open questions and who resolves them.
@@ -30,7 +39,7 @@ Fixture has click `C01`, rejected enquiry `L00`, and accepted enquiry `L01` deli
 
 A consent-withdrawal event for `L01` suppresses subsequent marketing sends and relevant optional tracking according to the applicable policy. Record the withdrawal time and decision; do not assume deletion of records that must legally be retained. The email is a draft until opt-in is confirmed and a send is expressly authorised.
 
-Block campaign launch whenever material conditions are missing: approved offer/pricing/capacity and substantiated claims, use rights and channel policy, accessible destination and functioning CTA, attribution and dedup checks, applicable privacy/consent requirements, named approving owner, authorised platform/account access, **approved spend limit**, and a named monitoring/pause owner. Approval for copy is not approval to publish or spend. An unapproved amount, missing cap or absent release owner must yield **BLOCKED**, even if copy and links look valid. Only claim launched, delivered, measured or sold if corresponding real receipts exist.
+Block campaign launch whenever material conditions are missing: approved offer/pricing/capacity and substantiated claims, use rights and channel policy, accessible destination and functioning CTA, attribution and dedup checks, applicable privacy/consent requirements, named approving owner, authorised platform/account access, **approved spend limit**, and a named monitoring/pause owner. Approval for copy is not approval to publish or spend. An explicitly unpaid plan has a zero limit for new spend. Confirm it uses existing resources and no automatic boost. Never treat silence as approval of a budget. A fee, paid reuse or boost needs separate authority and a cap. An unapproved expense, missing required limit or absent release owner must yield **BLOCKED**, even if copy and links look valid. Preparation can continue within scope. Only claim launched, delivered, measured or sold if corresponding real receipts exist.
 
 ## Fresh Super Skills-only audit check
 

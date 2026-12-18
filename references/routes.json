@@ -381,9 +381,9 @@
     {
       "id": "8.9",
       "title": "Content Performance Analysis & Optimisation Prompt",
-      "intent": "Analyse personal and business content results across platforms with verified measurement, fair comparisons, audience response quality, indirect commercial signals and clear decisions on what to repeat, adapt or stop.",
+      "intent": "Analyse content results, compare creative and diagnose social performance. Check audience, reporting limits and business outcomes. Turn evidence into a specific revision and the next test.",
       "file": "prompts/08-marketing-growth/8.9-content-performance-analysis-and-optimisation.md",
-      "git_blob_sha": "c0deb5f79dd90a91df88686a558ec63a2f930a03",
+      "git_blob_sha": "e654d97926ff18d85ac234aa39fb793047713249",
       "optional_external_sources": [
         "R020",
         "R008",
@@ -482,9 +482,9 @@
     {
       "id": "8.18",
       "title": "Complete Marketing Strategy, Go-to-Market Planning & Execution Roadmap Prompt",
-      "intent": "Independently plan complete marketing and go-to-market activity across customer research, channel choices, offers, budgets, customer lifecycle, measurement and a feasible execution roadmap. Reuses approved context without fixed documentation or forced channels.",
+      "intent": "Plan a marketing campaign or go-to-market strategy across channels, offers, budgets, capacity, delivery, follow-up and measurement. Keep planning, publication and spend decisions separate.",
       "file": "prompts/08-marketing-growth/8.18-complete-marketing-strategy-go-to-market-planning-and-execution-roadmap.md",
-      "git_blob_sha": "6fab9d614729bbe8f2206ec6ef410e2ac2f409e9",
+      "git_blob_sha": "1f58af8341cdaaaf0daa99c0a02eb84925753beb",
       "optional_external_sources": [
         "R008",
         "R020",
@@ -504,9 +504,9 @@
     {
       "id": "8.20",
       "title": "Cross-Platform Social Content & Repurposing Prompt",
-      "intent": "Own cross-platform organic social content, including Instagram, TikTok, Facebook, X and YouTube Shorts copy, channel-specific repurposing and editorial calendars, outside dedicated LinkedIn and Reddit prompts. Agree recurring preferences and build production calendars with mix and sequence checks.",
+      "intent": "Write organic Instagram captions, Stories, Reel scripts and cross-platform posts for TikTok, Facebook, X and YouTube Shorts. Adapt openings, style, content mix and calendars to the project. Preserve dedicated LinkedIn and Reddit ownership.",
       "file": "prompts/08-marketing-growth/8.20-cross-platform-social-content-and-repurposing.md",
-      "git_blob_sha": "08202a0ab7c497ae7a938c3e9a569e2c98eb055d",
+      "git_blob_sha": "1770492988c6ba2e8c45bac1ee0d41dbb80e348c",
       "optional_external_sources": [
         "R020",
         "R008"
