@@ -43,6 +43,8 @@ Use 4.5 to review or refactor application code, 4.3 for a backend issue and 5.1 
 
 ## 05 Testing and quality assurance
 
+Use 5.1 to plan or verify [device and responsive coverage](references/device-and-responsive-testing.md) for websites, web platforms, embedded views and installed apps.
+
 * **5.1 Project Testing and Quality Assurance Prompt** [Workflow](prompts/05-testing-quality-assurance/5.1-project-testing-and-quality-assurance.md)
 
 ## 06 Content and documentation

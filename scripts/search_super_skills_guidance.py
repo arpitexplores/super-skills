@@ -14,6 +14,7 @@ from pathlib import Path
 
 REFERENCE_FILES = (
     'references/design-quality-acceptance.md',
+    'references/device-and-responsive-testing.md',
     'references/routing-rules.md',
     'references/project-continuity-and-review.md',
     'references/privacy-and-data-governance.md',

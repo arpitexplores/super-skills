@@ -88,7 +88,7 @@ Compare the scope of plausible entries in `references/routes.json` against the r
 | Diagnose live incidents and ongoing support | 10.2 | 9.1 launch verification |
 | Application authentication, threat modelling, tenant isolation | 4.2 | 9.4 cloud provider configuration |
 | Privacy or data governance review, tracking permissions, supplier data use or individual rights requests | 4.2 | 1.3 contract terms, 6.2 email consent, 10.2 active incident |
-| Independent acceptance tests, test selection or intermittent test failures | 5.1 | 3.1 design and repair, 9.4 pipeline implementation |
+| Independent acceptance tests, device and responsive QA, browser and installed app coverage, test selection or intermittent failures | 5.1 | 3.1 design and repair, 9.4 pipeline implementation |
 
 ## Conditional references
 
@@ -97,6 +97,8 @@ For technology choices and service comparisons use `references/technology-select
 For material refactoring, disputed fault diagnoses or changes to test coverage, use the relevant section of `references/engineering-change-review.md`. A coding assistant working on an app follows the app task. Use 4.1 for building an agent and 4.8 for evaluating AI approaches, including coding performance. For a local edit with known consumers, keep the checks local.
 
 For significant recurring work or spending limits, consult `references/project-budget.md` during planning. Keep the feature with its original owner. Use 10.1 for a cost decision, 9.4 for infrastructure controls and 9.1 for launch approval. Verify enforcement before relying on a hard limit.
+
+Use `references/device-and-responsive-testing.md` for material device and responsive decisions, including mobile, desktop, installed web apps and embedded views. 5.1 owns independent verification and coverage plans. Keep interface design with 3.1, release decisions with 9.1, comparative product analytics with 2.3 and diagnosis of a specific backend slowdown with 4.3. A platform name alone does not trigger a device review.
 
 For actual rendered UI, accessibility, responsive design or interaction QA, the selected complete master prompt remains primary and the internal `references/design-quality-acceptance.md` adds the required state/keyboard/focus/contrast evidence checklist. This is not a separate skill or a replacement for 5.1 or 3.1.
 

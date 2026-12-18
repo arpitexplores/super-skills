@@ -2,6 +2,8 @@
 
 Use after reading the complete selected workflow for material infrastructure, backend, mixed-workload testing or release decisions (typically 9.4, 4.3 or 5.1; 9.1 owns launch decisions). Apply only relevant criteria. It is acceptance guidance, not a deployment engine, monitoring integration, automatic rollback policy or substitute for real authorised operations.
 
+When device support affects launch, compare required journeys with current evidence for the distributed build using `references/device-and-responsive-testing.md`. Separate a missing mandatory test from an optional unsampled combination. Do not infer a physical-device or upgrade pass from emulation or a clean install.
+
 ## Build and start contract
 
 - Identify the approved commit, lockfile and package-manager version, build command, expected generated artefact, actual runtime start command, runtime configuration and environment. Verify the artefact that the production command will run exists and is compatible with that command. Compilation, a source-level check or successful package installation alone does not prove production startup.

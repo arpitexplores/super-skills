@@ -76,6 +76,9 @@ class PackageTest(unittest.TestCase):
             ("citation share", "seo-url-acceptance.md"),
             ("onward transmission", "journey-measurement.md"),
             ("native app", "journey-measurement.md"),
+            ("device hub", "device-and-responsive-testing.md"),
+            ("split view", "device-and-responsive-testing.md"),
+            ("upgrade in place", "device-and-responsive-testing.md"),
         ]:
             with self.subTest(query=query):
                 matches = guidance.search(ROOT, query, scope="references")

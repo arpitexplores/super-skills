@@ -2,6 +2,7 @@
 
 ## 3.2.0
 
+- Plan and verify responsive websites, web platforms and installed apps across browsers, window sizes, assistive technology and devices. Distinguish simulation from hardware evidence and check upgrades, interruptions and recovery.
 - Choose a concrete opening, story and ending for the audience, with examples for captions, scripts, email, ads and web pages.
 - Plan organic Instagram content around the job of each format, account capabilities, accessibility and approved preferences.
 - Turn performance evidence into a specific revision and a fair next comparison. Check missing data and competing explanations.

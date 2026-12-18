@@ -16,7 +16,7 @@ Describe the result you want. For example, ask your agent to review a booking si
 | --- | --- |
 | [Client work](CATALOGUE.md#01-client-engagement-and-commercial) and [product planning](CATALOGUE.md#02-product-planning-and-architecture) | Scope client work, estimate costs, check retainer capacity and forecast cash flow. |
 | [UI/UX design](CATALOGUE.md#03-ui-ux-and-design) and [engineering](CATALOGUE.md#04-engineering-and-ai-agents) | Validate a product idea, design a UI, build a full-stack app or connect APIs, AI agents and data pipelines. |
-| [Testing](CATALOGUE.md#05-testing-and-quality-assurance) and [release readiness](CATALOGUE.md#09-deployment-and-client-handover) | Check security, privacy, accessibility, performance and recovery before deployment or client handover. |
+| [Testing](CATALOGUE.md#05-testing-and-quality-assurance) and [release readiness](CATALOGUE.md#09-deployment-and-client-handover) | Check responsive layouts, device compatibility, security, privacy, accessibility, performance and recovery before deployment or client handover. |
 | [Content](CATALOGUE.md#06-content-and-documentation) and [SEO](CATALOGUE.md#07-seo-and-search-visibility) | Write website copy, audit technical SEO and review answer engine optimisation (AEO) for AI search. |
 | [Marketing](CATALOGUE.md#08-marketing-and-growth) and [creative production](CATALOGUE.md#11-creative-production) | Plan campaigns, write social posts, prepare graphics and video briefs, and check publishing schedules. |
 | [Operations](CATALOGUE.md#10-operations-and-resource-efficiency) and [automation](CATALOGUE.md#12-automation-and-connected-workflows) | Check recovery plans, control cloud costs and automate recurring work across apps. |
@@ -50,6 +50,8 @@ For a quick check, ask which copy, version and workflow the agent used. Where av
 - Plan a full-stack feature across the UI, API and database.
 - Review my code changes for bugs, security risks and missing tests. Which checks would catch a regression?
 - Can we simplify this code without breaking older clients or queued jobs?
+- Will our website still work in a narrow tablet window with the keyboard open? Test the booking journey.
+- Plan our iOS and Android app upgrade checks. What needs a real device?
 - Review my application's authentication and security.
 - Review how we handle a deletion request across our app, suppliers and backups.
 - Check whether our support team can recover access during an email outage.

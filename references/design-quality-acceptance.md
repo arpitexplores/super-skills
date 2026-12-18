@@ -16,6 +16,8 @@ Read this entire file after the complete primary master prompt whenever the requ
 
 ## Visual and responsive matrix
 
+For device selection, responsive transitions, installed products and hardware evidence apply the relevant checks in `references/device-and-responsive-testing.md`. Reuse the same observations for visual and functional review.
+
 - Test user-specified widths; when not specified choose representative narrow/mobile, tablet and desktop widths. Include **short mobile viewport heights**, intermediate breakpoints and landscape/orientation where relevant. Inspect the full page, not just initial document width.
 - Check content clipping, horizontal scrolling, sticky/fixed overlays, text wrapping, card grids, navigation drawers, scroll targets, safe-area and zoom/reflow, font loading, text expansion, content variations and empty/loading/error states.
 - For every important image-backed heading or button, test image failure/fallback. Check text remains readable on the actual fallback pixels, including gradients, changing image regions and hover/focus states. Inspect sample points rather than relying on one computed foreground/background value.

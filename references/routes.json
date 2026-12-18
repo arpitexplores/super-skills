@@ -220,9 +220,9 @@
     {
       "id": "5.1",
       "title": "Project Testing and Quality Assurance Prompt",
-      "intent": "Test app and website functionality, security, scalability and independent design or editorial acceptance. Verify routes/templates, navigation/footer links, buttons, forms, placeholder copy, mobile menus, overflow, imagery and asynchronous status/retry/cancellation effects. Report untested and failed mandatory criteria. Choose tests by risk, investigate intermittent failures and verify reduced test selection.",
+      "intent": "Plan and verify responsive and device testing across browsers, tablets, desktop, iOS, Android, hybrid and installed web apps. Test functionality, device transitions, upgrades, security, scalability and independent design or editorial acceptance. Verify routes/templates, navigation/footer links, buttons, forms, placeholder copy, mobile menus, overflow, imagery and asynchronous status/retry/cancellation effects. Report untested and failed mandatory criteria. Choose tests by risk, investigate intermittent failures and verify reduced test selection.",
       "file": "prompts/05-testing-quality-assurance/5.1-project-testing-and-quality-assurance.md",
-      "git_blob_sha": "ed0c56346ee1092366bca652e6c5b47494c66d67",
+      "git_blob_sha": "1953d1d2413e296a31045fe621df0f53127db5e3",
       "optional_external_sources": [
         "R002",
         "R021",
