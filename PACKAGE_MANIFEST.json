@@ -94,8 +94,8 @@
     "references/update-policy.md": "6608c937c42bab996d8e4ff7015e4097fd286481",
     "references/value-proposition-canvas.md": "18542e03da96d9bbebd609cb33f85bfebb577c1a",
     "references/website-content-strategy.md": "b285c5b8acd93454ca7a0c28a6ff01974c8d7f47",
-    "scripts/search_super_skills_guidance.py": "c193f9706ecb9d31d6bbd2bb9095625528c98e66",
-    "scripts/test_update_super_skills.py": "0bfe2f9ad3afbd243071846d406a313c7a53fdcb",
+    "scripts/search_super_skills_guidance.py": "81d6a6ae5dbc5c048387054944a8c8684f8f7aa2",
+    "scripts/test_update_super_skills.py": "d7913c600573f5bb0cc46a32eb033a8f5bd5e727",
     "scripts/update_super_skills.py": "5f66d4e891e5eb595ca5a6da876992a214d57529",
     "scripts/validate_super_skills.py": "758f63f98ecc987c2f92bd238bc3597fef0dbd9e"
   }

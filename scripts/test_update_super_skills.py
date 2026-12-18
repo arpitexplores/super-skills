@@ -62,6 +62,10 @@ class PackageTest(unittest.TestCase):
         for query, expected in [
             ("mixed site", "website-content-strategy.md"),
             ("meaning preservation", "content-quality-acceptance.md"),
+            ("opening menu", "creative-writing.md"),
+            ("initial views", "instagram-organic.md"),
+            ("creative comparison", "marketing-evidence-experiment-acceptance.md"),
+            ("campaign delivery checks", "marketing-execution-handoff-acceptance.md"),
         ]:
             with self.subTest(query=query):
                 matches = guidance.search(ROOT, query, scope="references")
