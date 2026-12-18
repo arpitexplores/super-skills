@@ -36,7 +36,7 @@ Compare the scope of plausible entries in `references/routes.json` against the r
 | Contract, amendment or negotiated legal terms | 1.3 | 1.5 assessing a change against agreed scope |
 | Client onboarding, access requests and kickoff | 1.4 | 9.2 transferring control at handover |
 | Delivery progress, milestone acceptance or scope change | 1.5 | 1.2 revised quote or 1.3 proposed contract terms |
-| Product architecture, project foundations and technical continuity | 2.1 | 2.2 deciding what to build or 6.1 editorial standards |
+| Choose a technology stack for a new or existing product, plan project foundations or technical continuity | 2.1 | 2.2 deciding what to build or 6.1 editorial standards |
 | Standalone financial model, cash flow forecast, break-even or sensitivity analysis, model audit or financial build-or-buy decision | 2.4 | 1.2 price a client engagement, 1.5 manage agreed work, 2.2 test customer demand or packaging, 10.1 compare infrastructure costs |
 | UI screen, working website, accessible interactive carousel | 3.1 | 11.1 static graphic design or 8.13 a conversion landing page |
 | Visual preferences, reusable interface design tokens | 3.2 | 3.1 implementation |
@@ -81,16 +81,18 @@ Compare the scope of plausible entries in `references/routes.json` against the r
 | Application code review, refactoring, debugging or a feature spanning UI, APIs, persistence and tests | 4.5 | 4.3 backend-only work, 5.1 independent verification, 10.2 live incidents |
 | Payments, subscription entitlements, financial provider webhooks | 4.4 | 4.3 generic backend integration |
 | Persistent cross-application scheduling and retries | 12.1 | 4.3 internal job; 4.7 data pipeline |
-| Cloud infrastructure design, load balancing, IAM, IaC and CI/CD engineering | 9.4 | 9.1 release readiness; 10.1 cost optimisation |
+| Hosting setup, cloud infrastructure design, load balancing, IAM, IaC and CI/CD engineering | 9.4 | 9.1 release readiness; 10.1 cost optimisation |
 | Launch readiness, authorised deployment and live verification | 9.1 | 9.4 infrastructure building or 9.2 client acceptance |
 | Client handover, billing, ownership and operational independence | 9.2 | 9.1 production readiness or 10.2 ongoing support |
-| Compare infrastructure bills, save costs | 10.1 | 9.4 provisioning |
+| Compare hosting plans, live service prices or infrastructure bills, save costs | 10.1 | 9.4 provisioning |
 | Diagnose live incidents and ongoing support | 10.2 | 9.1 launch verification |
 | Application authentication, threat modelling, tenant isolation | 4.2 | 9.4 cloud provider configuration |
 | Privacy or data governance review, tracking permissions, supplier data use or individual rights requests | 4.2 | 1.3 contract terms, 6.2 email consent, 10.2 active incident |
 | Independent acceptance tests, test selection or intermittent test failures | 5.1 | 3.1 design and repair, 9.4 pipeline implementation |
 
 ## Conditional references
+
+For technology choices and service comparisons use `references/technology-selection.md` after the primary workflow. Keep whole-product choices with 2.1, infrastructure design and setup with 9.4, database and infrastructure price comparisons with 10.1. Preserve another primary outcome such as 2.2 product pricing or 2.4 forecasting. Verify each real service's live official pricing on every comparison, with dated sources or explicit gaps. When the offer and delivery costs affect each other, reconcile demand, billed activity, capacity and cash with the budget and financial checks below.
 
 For material refactoring, disputed fault diagnoses or changes to test coverage, use the relevant section of `references/engineering-change-review.md`. A coding assistant working on an app follows the app task. Use 4.1 for building an agent and 4.8 for evaluating AI approaches, including coding performance. For a local edit with known consumers, keep the checks local.
 

@@ -4,7 +4,7 @@
 
 [![Latest release](https://img.shields.io/github/v/release/arpitexplores/super-skills?label=release&color=1677a0)](https://github.com/arpitexplores/super-skills/releases/latest) [![54 workflows](https://img.shields.io/badge/workflows-54-087e8b)](CATALOGUE.md) [![MIT licence](https://img.shields.io/badge/licence-MIT-985609)](LICENSE)
 
-Super Skills is an open-source **Agent Skill for OpenAI Codex, Claude Code and Google Antigravity**. Choose one folder or add task shortcuts without a plugin. Both options give you [54 reusable workflows across 12 categories](CATALOGUE.md), covering software development, design, testing, SEO, AI search visibility, product analytics, marketing and business operations.
+Super Skills is an open-source **Agent Skill for OpenAI Codex, Claude Code and Google Antigravity**. Choose one folder or add task shortcuts without a plugin. Both options give you [54 reusable workflows across 12 categories](CATALOGUE.md), covering software development, design, testing, SEO, AI search visibility, product analytics, marketing, technology stack selection and business operations.
 
 Describe the result you want. For example, ask your agent to review a booking site before launch. Super Skills guides it through the relevant checks, separates verified results from open risks and flags anything that needs your approval. You can use the same skill to estimate the project, design the booking flow or write the website copy.
 
@@ -53,7 +53,9 @@ For a quick check, ask which copy, version and workflow the agent used. Where av
 - Review my application's authentication and security.
 - Review how we handle a deletion request across our app, suppliers and backups.
 - Check whether our support team can recover access during an email outage.
-- Compare hosting options for my application based on traffic, reliability and cost.
+- I'm building my first subscription app. Choose a technology stack I can manage and explain what can wait.
+- Compare hosting and database plans using live prices. What will I pay before my first customer and when should I upgrade?
+- Will my monthly price cover free trials and heavy users? Show me when the business breaks even and when cash could run short.
 - Estimate what automatic retries could add to our bill before we build them. Would our spending limit hold?
 - Build a cash flow forecast and calculate when my business will break even.
 - Prepare a marketing launch plan with measurable goals.
@@ -114,6 +116,10 @@ For the optional updater, use a new checkout of the official public repository. 
 These steps cover local Claude Code. A personal folder on your machine does not carry over to cloud sessions. See [Anthropic’s guidance on skill locations](https://code.claude.com/docs/en/skills#choose-where-skills-load).
 
 ## Frequently asked questions
+
+### How does Super Skills compare service prices?
+
+It guides your agent to check each provider’s official prices during the comparison, cite dated sources and apply the charges to your workload. If a price needs a private quote or the agent cannot access current information, it should flag the gap and explain how it affects the decision. You decide whether to change plans.
 
 ### What is Super Skills?
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.1.0
+
+- Choose a technology stack, reuse existing resources and plan setup, scaling, recovery and handover around the owner's needs.
+- Check live official prices for each service compared. Show dated sources, missing prices and the cost before and after growth.
+- Connect customer pricing, free trials and actual usage to infrastructure costs, break-even and cash flow. Keep simple requests focused.
+- Both installation options retain the same 54 workflows and use the new shared decision guide.
+
 ## 3.0.0
 
 - Choose the standard single folder or an enhanced installation with 20 task shortcuts. Both use the same 54 workflows. No plugin or personal instructions are required. Automatic selection depends on the client.

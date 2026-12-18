@@ -57,7 +57,7 @@
     {
       "id": "2.1",
       "title": "AI Product Development Prompt",
-      "intent": "Define product foundations, architecture, technical acceptance, security and safe releases. Audit six documentation functions across existing authoritative sources, check them against code and tests, and verify continuity for a fresh AI assistant session without requiring six separate files.",
+      "intent": "Choose a technology stack for a new or existing product. Define product foundations, architecture, technical acceptance, security and safe releases. Audit six documentation functions across existing authoritative sources, check them against code and tests, and verify continuity for a fresh AI assistant session without requiring six separate files.",
       "file": "prompts/02-product-planning-architecture/2.1-ai-product-development.md",
       "git_blob_sha": "d4b59c2b50656307bd7695fbcf5838b1b55a27ab",
       "optional_external_sources": [
@@ -69,7 +69,7 @@
     {
       "id": "2.2",
       "title": "Product Discovery, Market Validation & Monetisation Strategy Prompt",
-      "intent": "Assess new or existing SaaS and digital product opportunities through customer evidence, competitive product reviews, small validation tests, willingness to pay, comparable pricing, packaging and unit economics. Recommend whether to proceed, refine, test or stop. Use the Value Proposition Canvas for product fit and the Opportunity Solution Tree for feature discovery.",
+      "intent": "Assess new or existing SaaS and digital product opportunities through customer evidence, competitive product reviews, small validation tests, willingness to pay, comparable pricing, packaging and unit economics. Check pricing against delivery costs and customer usage. Recommend whether to proceed, refine, test or stop. Use the Value Proposition Canvas for product fit and the Opportunity Solution Tree for feature discovery.",
       "file": "prompts/02-product-planning-architecture/2.2-product-discovery-market-validation-and-monetisation-strategy.md",
       "git_blob_sha": "1a59ef381671bd85d7080fc4914cad93ca5e1c61",
       "optional_external_sources": [
@@ -90,7 +90,7 @@
     {
       "id": "2.4",
       "title": "Business Financial Modelling & Decision Support Prompt",
-      "intent": "Build or audit standalone business forecasts and financial models. Compare cash flow, margins, reserve shortfalls, unit economics, break-even, build versus buy and sensitivity to demand, timing or AI costs. Keep product validation with 2.2 and client quotes with 1.2.",
+      "intent": "Build or audit standalone business forecasts and financial models. Compare cash flow, margins, reserve shortfalls, unit economics, break-even, build versus buy and sensitivity to demand, timing or AI costs. Connect profitability to technology costs and capacity. Keep product validation with 2.2 and client quotes with 1.2.",
       "file": "prompts/02-product-planning-architecture/2.4-business-financial-modelling-and-decision-support.md",
       "git_blob_sha": "8de452b4f751052b22585ef78e43045fa5052385",
       "optional_external_sources": []
@@ -563,7 +563,7 @@
     {
       "id": "9.4",
       "title": "Cloud Infrastructure & DevOps Engineering Prompt",
-      "intent": "Design, provision, migrate and verify cloud infrastructure, environment architecture, load balancing, provider access, repeatable infrastructure as code and CI/CD. Distinguish infrastructure work from launch approval and cost-only reviews. Check the actual scope and enforcement of scaling and spending limits.",
+      "intent": "Select hosting, guide setup, design, provision, migrate and verify cloud infrastructure, environment architecture, load balancing, provider access, repeatable infrastructure as code and CI/CD. Distinguish infrastructure work from launch approval and cost-only reviews. Check the actual scope and enforcement of scaling and spending limits.",
       "file": "prompts/09-deployment-client-handover/9.4-cloud-infrastructure-and-devops-engineering.md",
       "git_blob_sha": "f0f74e369e473f2c8bc7e9130823c1059067a2ed",
       "optional_external_sources": [
@@ -578,7 +578,7 @@
     {
       "id": "10.1",
       "title": "Resource Efficiency and Cost Optimisation Prompt",
-      "intent": "Use before development, during implementation or on an existing app to compare suitable database engines and providers, model idle and growth costs, assess migration total cost and optimise infrastructure usage. Covers compute, queries, storage, development environments, hosting and approved repairs without requiring a companion prompt. Estimate recurring feature costs and compare shared bills, prepaid commitments and avoidable spend.",
+      "intent": "Compare live service prices and hosting plans. Use before development, during implementation or on an existing app to compare suitable database engines and providers, model idle and growth costs, assess migration total cost and optimise infrastructure usage. Covers compute, queries, storage, development environments, hosting and approved repairs without requiring a companion prompt. Estimate recurring feature costs and compare shared bills, prepaid commitments and avoidable spend.",
       "file": "prompts/10-operations-resource-efficiency/10.1-resource-efficiency-and-cost-optimisation.md",
       "git_blob_sha": "203d3acdc56a88e2871271909fe8ce4474c3c97f",
       "optional_external_sources": [

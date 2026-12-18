@@ -12,7 +12,7 @@
   },
   {
     "name": "product-planning-and-market-research-super-skills",
-    "description": "Plan a product or architecture, validate demand, compare competitors and assess pricing.",
+    "description": "Choose a technology stack, plan a product or architecture, validate demand, compare competitors and assess pricing.",
     "workflows": [
       "2.1",
       "2.2"
@@ -143,7 +143,7 @@
   },
   {
     "name": "calculate-server-and-hosting-bills-super-skills",
-    "description": "Work out monthly hosting bills, shared allowances, overages and real savings from changing usage, or plan cloud infrastructure.",
+    "description": "Compare live service prices, work out monthly hosting bills, shared allowances, overages and real savings from changing usage, or plan cloud infrastructure.",
     "workflows": [
       "9.4",
       "10.1"

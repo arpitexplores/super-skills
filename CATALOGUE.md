@@ -14,6 +14,8 @@ Browse complete workflows by the outcome you want to achieve. Each workflow can 
 
 ## 02 Product planning and architecture
 
+Use 2.1 to choose a technology stack, 9.4 to plan hosting and setup, or 10.1 to compare current service prices. For a paid product, connect those costs to customer pricing in 2.2 and profitability in 2.4.
+
 Use 2.3 to trace a conversion across a website, app and booking provider, or to check whether a performance improvement helped users complete a task.
 
 * **2.1 AI Product Development Prompt** [Workflow](prompts/02-product-planning-architecture/2.1-ai-product-development.md)
