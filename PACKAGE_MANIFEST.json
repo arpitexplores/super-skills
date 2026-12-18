@@ -88,12 +88,12 @@
     "references/seo-url-acceptance.md": "8737c092ce6c6e5aa825d67f1936eb9dc49ecf1a",
     "references/specialist-policy.md": "2ba51a1c9fad58709be7df95359626245c9d7eb0",
     "references/specialist-sources.json": "b7b7f8dc523c6b926d9d5e3342049ded120520e1",
-    "references/technology-selection.md": "a90e23be677294737e165bd2be10c49678b9ce9c",
+    "references/technology-selection.md": "8281227a4fce5bc356ad6012a88a7df562a1ccc1",
     "references/update-policy.md": "6608c937c42bab996d8e4ff7015e4097fd286481",
     "references/value-proposition-canvas.md": "18542e03da96d9bbebd609cb33f85bfebb577c1a",
     "references/website-content-strategy.md": "b285c5b8acd93454ca7a0c28a6ff01974c8d7f47",
-    "scripts/search_super_skills_guidance.py": "df075f877ce4ebc14523989c6aed414a0cae136e",
-    "scripts/test_update_super_skills.py": "3ca51a470935768fe2d9a47940a0aebeace67b54",
+    "scripts/search_super_skills_guidance.py": "c193f9706ecb9d31d6bbd2bb9095625528c98e66",
+    "scripts/test_update_super_skills.py": "f449ad24f8590bb1a42294511ccee12a3e76158a",
     "scripts/update_super_skills.py": "5f66d4e891e5eb595ca5a6da876992a214d57529",
     "scripts/validate_super_skills.py": "758f63f98ecc987c2f92bd238bc3597fef0dbd9e"
   }
