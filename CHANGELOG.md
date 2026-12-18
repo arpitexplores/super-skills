@@ -5,6 +5,7 @@
 - Choose a technology stack, reuse existing resources and plan setup, scaling, recovery and handover around the owner's needs.
 - Check live official prices for each service compared. Show dated sources, missing prices and the cost before and after growth.
 - Connect customer pricing, free trials and actual usage to infrastructure costs, break-even and cash flow. Keep simple requests focused.
+- Check payment proceeds, shared costs and profit by package. Compare the owner's available time with the cost of hiring or moving to self-service.
 - Both installation options retain the same 54 workflows and use the new shared decision guide.
 
 ## 3.0.0

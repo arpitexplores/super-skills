@@ -69,7 +69,7 @@
     {
       "id": "2.2",
       "title": "Product Discovery, Market Validation & Monetisation Strategy Prompt",
-      "intent": "Assess new or existing SaaS and digital product opportunities through customer evidence, competitive product reviews, small validation tests, willingness to pay, comparable pricing, packaging and unit economics. Check pricing against delivery costs and customer usage. Recommend whether to proceed, refine, test or stop. Use the Value Proposition Canvas for product fit and the Opportunity Solution Tree for feature discovery.",
+      "intent": "Assess new or existing SaaS and digital product opportunities through customer evidence, competitive product reviews, small validation tests, willingness to pay, comparable pricing, packaging and unit economics. Check pricing against feature costs and customer usage by segment. Recommend whether to proceed, refine, test or stop. Use the Value Proposition Canvas for product fit and the Opportunity Solution Tree for feature discovery.",
       "file": "prompts/02-product-planning-architecture/2.2-product-discovery-market-validation-and-monetisation-strategy.md",
       "git_blob_sha": "1a59ef381671bd85d7080fc4914cad93ca5e1c61",
       "optional_external_sources": [
@@ -90,7 +90,7 @@
     {
       "id": "2.4",
       "title": "Business Financial Modelling & Decision Support Prompt",
-      "intent": "Build or audit standalone business forecasts and financial models. Compare cash flow, margins, reserve shortfalls, unit economics, break-even, build versus buy and sensitivity to demand, timing or AI costs. Connect profitability to technology costs and capacity. Keep product validation with 2.2 and client quotes with 1.2.",
+      "intent": "Build or audit standalone business forecasts and financial models. Compare cash flow, margins, reserve shortfalls, unit economics, break-even, build versus buy and sensitivity to demand, timing or AI costs. Assess package profitability, payment proceeds, founder capacity, hiring and self-service economics. Keep product validation with 2.2 and client quotes with 1.2.",
       "file": "prompts/02-product-planning-architecture/2.4-business-financial-modelling-and-decision-support.md",
       "git_blob_sha": "8de452b4f751052b22585ef78e43045fa5052385",
       "optional_external_sources": []

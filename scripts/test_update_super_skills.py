@@ -85,6 +85,10 @@ class PackageTest(unittest.TestCase):
             ("hard spending limit", "project-budget.md"),
             ("live prices", "technology-selection.md"),
             ("customer mix", "technology-selection.md"),
+            ("premium trial features", "technology-selection.md"),
+            ("package profitability", "financial-model-checks.md"),
+            ("founder capacity", "financial-model-checks.md"),
+            ("self-service", "financial-model-checks.md"),
         ]:
             with self.subTest(query=query):
                 matches = guidance.search(ROOT, query, scope="references")

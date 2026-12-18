@@ -18,12 +18,12 @@ Use only the parts that affect this decision. Work from the owner's goal and cur
 
 ## Connect the offer to the bill
 
-For a commercial decision that could change pricing, affordability or profitability, reuse the existing project budget and financial model checks. Use one set of assumptions in both directions. For an internal tool compare useful results, time saved and actual spending. Keep an agency's private delivery margin separate from its client's business.
+Use one set of assumptions for the service bill, project budget and financial checks. For an internal tool compare useful results, time saved and actual spending. Keep an agency's delivery margin separate from its client's business.
 
-- For each material customer group identify who pays, the unit sold, price, payment method, frequency, collection timing and what is included. Separate buyers, seats, active users, trials and churn. Distinguish order value from retained revenue. Verify who bears fees, refunds and disputes and whether they apply per subscription or per transaction.
-- Connect each group to peak demand, successful results, supplier-billed attempts including retries, storage growth and support. Price no customers, first sales, normal growth and a plausible adverse mix. Include idle schedules, failed work and free users. Compare the same customer count at different activity levels.
-- Show what remains after variable costs by group. Deduct fixed and stepped expenses once for the operating result. Separate owner time, acquisition and one-off work. Check the lowest cash balance and reserve before receipts, including obligations after annual prepayment. Label incomplete results and estimates. Do not call a partial margin profit.
-- Test break-even within each feasible capacity band and just across supplier price steps. A single extra operation can reprice a whole plan. Work backwards to the price, usage or customer mix needed. Challenge it with lower take-up or retention. Verify willingness to pay separately. Compare tuning delivery, a smaller pilot, changing the setup or a clearer offer such as included usage with explicit excess terms. Keep existing commitments and let the owner decide.
+- Map each customer group to who pays, how often, how much and for what. Check actual collection and fee evidence before relying on advertised pricing. Separate buyers, accounts, sites, seats and active users. Model paid, trial and free access including premium trial features, plan changes and churn.
+- For each costly feature trace a successful outcome through billable attempts, retries, messages per action, imports, AI calls, storage, idle schedules and human support. Check shared usage at the busiest interval and over the billing period. Find the first charge or interruption, affected customers and safe fallback. A monthly allowance can conceal a daily limit.
+- Compare zero customers, first sales, growth and the same customer count with heavier usage. Check the next supplier price step and feasible break-even on both sides. Work backwards to the price, usage or customer mix needed. Test lower take-up and retention. Verify willingness to pay separately.
+- Compare tuning delivery, a smaller pilot, changing the setup or clarifying included usage and excess terms. Preserve agreed offers. When a constraint could reverse the choice, give the conditional result and ask only for the missing decision or evidence.
 
 ## Decide when to change
 

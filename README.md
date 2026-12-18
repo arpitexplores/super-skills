@@ -56,6 +56,7 @@ For a quick check, ask which copy, version and workflow the agent used. Where av
 - I'm building my first subscription app. Choose a technology stack I can manage and explain what can wait.
 - Compare hosting and database plans using live prices. What will I pay before my first customer and when should I upgrade?
 - Will my monthly price cover free trials and heavy users? Show me when the business breaks even and when cash could run short.
+- We onboard every customer ourselves. When would it pay to automate setup or hire help?
 - Estimate what automatic retries could add to our bill before we build them. Would our spending limit hold?
 - Build a cash flow forecast and calculate when my business will break even.
 - Prepare a marketing launch plan with measurable goals.

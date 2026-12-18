@@ -27,7 +27,7 @@
   },
   {
     "name": "forecast-cash-flow-and-funding-super-skills",
-    "description": "Forecast cash balances, funding gaps or break-even and audit financial models.",
+    "description": "Forecast cash balances, funding gaps or break-even, compare package profitability, assess hiring or self-service costs and audit financial models.",
     "workflows": [
       "2.4"
     ]
