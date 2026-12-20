@@ -2,8 +2,8 @@
 
 ## 3.4.0
 
+- Preserve what works in creative revisions, check that the subject stays clear through movement and weigh gains against losses before choosing a version. Support a fresh direction when requested.
 - Compare story ideas, rehearse dialogue, stage reveals and direct movement around what viewers need to see. Check real reading time and separate a first impression from evidence of understanding.
-
 - Turn longer recordings into self-contained clips, edit presenter takes, time graphics and effects to the action, and check the delivered file. Suggest optional production tools only where they help, with an existing-tool alternative and separate installation approval.
 - Add standalone sound design and audio production for voice, interviews, podcasts, music, effects and loops. Both editions now include 55 workflows. Enhanced adds a dedicated audio shortcut and preserves all 20 existing shortcut names.
 - Time a read or action before detailed video work, direct shots and sound together, and check the exported mix, captions and picture. Distinguish recorded speech from on-screen text and post descriptions.

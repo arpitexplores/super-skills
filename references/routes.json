@@ -320,7 +320,7 @@
       "title": "AI UGC Ad Production & Quality Control Prompt",
       "intent": "Produce and verify UGC video using genuine footage, AI or hybrid methods chosen for credibility, fidelity and overall production effort. Covers product and creator references, physical interactions, claim-critical shot reviews, final export accessibility, cost-aware repairs, rights and disclosures.",
       "file": "prompts/08-marketing-growth/8.4-ai-ugc-ad-production-and-quality-control.md",
-      "git_blob_sha": "b17de0c9e2e12987ee8987f8292e59c70fdf3b60",
+      "git_blob_sha": "3bd45fb7d44266d24df716246ab294170c7237ae",
       "optional_external_sources": [
         "R013",
         "R014",
@@ -390,7 +390,7 @@
       "title": "Content Performance Analysis & Optimisation Prompt",
       "intent": "Analyse content results, compare creative and diagnose social performance. Use 8.19 when the decision is whether to boost, advertise or spend. Check audience, reporting limits and business outcomes. Turn evidence into a specific revision and the next test.",
       "file": "prompts/08-marketing-growth/8.9-content-performance-analysis-and-optimisation.md",
-      "git_blob_sha": "aa45c8d54bf2711e47194a479f1789d40af79fdc",
+      "git_blob_sha": "828ea1c6115fbf271c87d34491f1fb381f0e667c",
       "optional_external_sources": [
         "R020",
         "R008",
@@ -513,7 +513,7 @@
       "title": "Cross-Platform Social Content & Repurposing Prompt",
       "intent": "Write organic Instagram captions, Stories, Reel scripts and cross-platform posts for TikTok, Facebook, X and YouTube Shorts. Adapt openings, style, content mix and calendars to the project. Preserve dedicated LinkedIn and Reddit ownership.",
       "file": "prompts/08-marketing-growth/8.20-cross-platform-social-content-and-repurposing.md",
-      "git_blob_sha": "63d590e656de334cdf097554e7917bfdef1ae8d9",
+      "git_blob_sha": "7aba08e74897ef3069661889f1e4feb26252cafa",
       "optional_external_sources": [
         "R020",
         "R008"
@@ -617,7 +617,7 @@
       "title": "Graphic Design, Brand Visuals & Editable Creative Assets Prompt",
       "intent": "Own graphic design, visual identity applications and editable social assets, including composition, typography, multi-slide consistency, exact text, print/export checks and delivery QA. Check full composition and placement crops separately.",
       "file": "prompts/11-creative-production/11.1-graphic-design-brand-visuals-and-editable-creative-assets.md",
-      "git_blob_sha": "f7a02f9a71a344bdd12752ea4d960bdf6085b533",
+      "git_blob_sha": "29f3fa5304461bd840ddaa3b97bc55634c873822",
       "optional_external_sources": [
         "R018",
         "R020",
@@ -630,7 +630,7 @@
       "title": "Video, Motion & Product Film Production Prompt",
       "intent": "Own non-UGC video, product demos, launch films and motion asset production, including treatment, storyboard, motion graphics, compositing, editing, sound, captions, exports and deliverable QA. Edit presenters, cut long recordings into short videos, reframe speakers and choose video tools. Check music selection authority, timeline and exported playback. Transcribe videos and Reels, separate on-screen text from speech, direct shots and verify timing and sync.",
       "file": "prompts/11-creative-production/11.2-video-motion-and-product-film-production.md",
-      "git_blob_sha": "b16eb53097d08b1e2d04fc5f0644dc111a2ef478",
+      "git_blob_sha": "c8fec0aed0fb888d757129450781f3b0485e48b9",
       "optional_external_sources": [
         "R013",
         "R014",
