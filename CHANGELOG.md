@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.4.0
+
+- Add standalone sound design and audio production for voice, interviews, podcasts, music, effects and loops. Both editions now include 55 workflows. Enhanced keeps the same 20 shortcut names.
+- Time a read or action before detailed video work, direct shots and sound together, and check the exported mix, captions and picture. Distinguish recorded speech from on-screen text and post descriptions.
+- Suggest optional interface feedback when useful, from a pressed control to a loading indicator or confirmed result. Preserve accessibility and respect reduced motion.
+
 ## 3.3.0
 
 - Check that a fix preserves other valid behaviour, including earlier fixes affected by later edits. Derive tests from real journeys, dependencies and failure paths.

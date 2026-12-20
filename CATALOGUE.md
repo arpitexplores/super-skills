@@ -1,6 +1,6 @@
 # Super Skills workflow catalogue
 
-Follow the [installation instructions](README.md#installation) for OpenAI Codex, Claude Code or Google Antigravity. One installation gives your AI coding agent all 54 workflows across 12 categories.
+Follow the [installation instructions](README.md#installation) for OpenAI Codex, Claude Code or Google Antigravity. One installation gives your AI coding agent all 55 workflows across 12 categories.
 
 Browse complete workflows by the outcome you want to achieve. Each workflow can be used independently. Workflow IDs identify responsibilities, not a mandatory sequence.
 
@@ -103,6 +103,7 @@ Use 10.1 to estimate recurring spend before building a feature or compare whole 
 
 * **11.1 Graphic Design, Brand Visuals & Editable Creative Assets Prompt** [Workflow](prompts/11-creative-production/11.1-graphic-design-brand-visuals-and-editable-creative-assets.md)
 * **11.2 Video, Motion & Product Film Production Prompt** [Workflow](prompts/11-creative-production/11.2-video-motion-and-product-film-production.md)
+* **11.3 Sound Design & Audio Production Prompt** [Workflow](prompts/11-creative-production/11.3-sound-design-and-audio-production.md)
 
 ## 12 Automation and connected workflows
 

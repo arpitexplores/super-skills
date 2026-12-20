@@ -1,10 +1,10 @@
-# Super Skills – 54 Workflows for AI Coding Agents
+# Super Skills – 55 Workflows for AI Coding Agents
 
-![Super Skills brings 54 workflows to OpenAI Codex, Claude Code and Google Antigravity](https://github.com/arpitexplores/super-skills/releases/download/v2.7.0/super-skills.png)
+![Super Skills brings 55 workflows to OpenAI Codex, Claude Code and Google Antigravity](https://github.com/arpitexplores/super-skills/releases/download/v3.4.0/super-skills.png)
 
-[![Latest release](https://img.shields.io/github/v/release/arpitexplores/super-skills?label=release&color=1677a0)](https://github.com/arpitexplores/super-skills/releases/latest) [![54 workflows](https://img.shields.io/badge/workflows-54-087e8b)](CATALOGUE.md) [![MIT licence](https://img.shields.io/badge/licence-MIT-985609)](LICENSE)
+[![Latest release](https://img.shields.io/github/v/release/arpitexplores/super-skills?label=release&color=1677a0)](https://github.com/arpitexplores/super-skills/releases/latest) [![55 workflows](https://img.shields.io/badge/workflows-55-087e8b)](CATALOGUE.md) [![MIT licence](https://img.shields.io/badge/licence-MIT-985609)](LICENSE)
 
-Super Skills is an open-source **Agent Skill for OpenAI Codex, Claude Code and Google Antigravity**. Choose one folder or add task shortcuts without a plugin. Both options give you [54 reusable workflows across 12 categories](CATALOGUE.md), covering software development, design, testing, SEO, AI search visibility, product analytics, marketing, technology stack selection and business operations.
+Super Skills is an open-source **Agent Skill for OpenAI Codex, Claude Code and Google Antigravity**. Choose one folder or add task shortcuts without a plugin. Both options give you [55 reusable workflows across 12 categories](CATALOGUE.md), covering software development, design, testing, SEO, AI search visibility, product analytics, marketing, video, sound design, audio production, technology stack selection and business operations.
 
 Describe the result you want. For example, ask your agent to fix duplicate bookings while preserving valid repeat visits. Super Skills helps it plan regression tests, check the booking flow on relevant devices and explain what remains unverified. You can also review launch requirements, plan paid and organic content or research where customers discover your brand.
 
@@ -18,7 +18,7 @@ Describe the result you want. For example, ask your agent to fix duplicate booki
 | [UI/UX design](CATALOGUE.md#03-ui-ux-and-design) and [engineering](CATALOGUE.md#04-engineering-and-ai-agents) | Validate a product idea, design a UI, build a full-stack app or connect APIs, AI agents and data pipelines. |
 | [Testing](CATALOGUE.md#05-testing-and-quality-assurance) and [release readiness](CATALOGUE.md#09-deployment-and-client-handover) | Check responsive layouts, device compatibility, security, privacy, accessibility, performance and recovery before deployment or client handover. |
 | [Content](CATALOGUE.md#06-content-and-documentation) and [SEO](CATALOGUE.md#07-seo-and-search-visibility) | Write website copy, audit technical SEO and review answer engine optimisation (AEO) for AI search. |
-| [Marketing](CATALOGUE.md#08-marketing-and-growth) and [creative production](CATALOGUE.md#11-creative-production) | Plan campaigns, write social posts, prepare graphics and video briefs, and check publishing schedules. |
+| [Marketing](CATALOGUE.md#08-marketing-and-growth) and [creative production](CATALOGUE.md#11-creative-production) | Plan campaigns, write social posts, prepare graphics, direct video edits, mix podcasts and check publishing schedules. |
 | [Operations](CATALOGUE.md#10-operations-and-resource-efficiency) and [automation](CATALOGUE.md#12-automation-and-connected-workflows) | Check recovery plans, control cloud costs and automate recurring work across apps. |
 
 [Browse all workflows](CATALOGUE.md) · [Release history](CHANGELOG.md)
@@ -46,6 +46,9 @@ For a quick check, ask which copy, version and workflow the agent used. Where av
 - Why do AI answers mention our brand but recommend a competitor? Compare the supplied examples and check the claims against their sources.
 - Our analytics show fewer purchases than the order system. Reconcile the counts and suggest the smallest test to explain the gap.
 - Audit my website's content and recommend improvements for search engines and AI answers.
+- Suggest two interaction improvements for a mobile form. Keep it usable with reduced motion and a slow connection.
+- Brief a video editor using my footage and a timed voice-over. Show where the picture should change and where to leave space.
+- Help me clean up this interview and check the final podcast mix. Keep the recordings local.
 - Create a reusable design system for my SaaS dashboard.
 - Plan a full-stack feature across the UI, API and database.
 - Review my code changes for bugs, security risks and missing tests. Which checks would catch a regression?
@@ -75,7 +78,7 @@ These instructions cover local installations of Super Skills for Codex, Antigrav
 
 Use the [latest stable release](https://github.com/arpitexplores/super-skills/releases/latest). Choose one layout per installation.
 
-- **Enhanced** adds 20 task shortcuts alongside `super-skills`. These give the agent more chances to recognise a request and add more names to its skills list. All shortcuts use the same 54 workflows. Use this option if your client can read neighbouring folders.
+- **Enhanced** adds 20 task shortcuts alongside `super-skills`. These give the agent more chances to recognise a request and add more names to its skills list. All shortcuts use the same 55 workflows. Use this option if your client can read neighbouring folders.
 - **Standard** keeps just `super-skills`. Choose this for a shorter skills list, a Git installation or a client that restricts access between folders. Existing installations can stay on this layout.
 
 The table shows the main folder for both layouts.
@@ -130,7 +133,7 @@ It guides your agent to check each provider’s official prices during the compa
 
 Super Skills is an open-source Agent Skill that gives AI coding agents reusable workflows for software development, design, business, marketing and operations.
 
-### Do I need to install all 54 workflows separately?
+### Do I need to install all 55 workflows separately?
 
 No. Install Super Skills once. Your agent can select the relevant workflow based on your request.
 

@@ -138,7 +138,8 @@ def validate(files):
     require(routes.get("schema_version") == 2 and routes.get("catalogue_name") == "Super Skills", "Unsupported route schema")
     items = routes.get("prompts")
     # The installed validator checks both the incoming release and the rollback tree.
-    has_finance = tuple(map(int, version.split(".")[:2])) >= (2, 6)
+    release = tuple(map(int, version.split(".")[:2]))
+    has_finance = release >= (2, 6)
     expected_count = routes.get("workflow_count") if has_finance else 53
     require(type(expected_count) is int and expected_count >= (54 if has_finance else 53),
             "Invalid declared number of complete workflows")
@@ -167,6 +168,8 @@ def validate(files):
     baseline = (5, 3, 2, 8, 1, 2, 2, 21, 4, 2, 2, 1)
     required_ids = {f"{group}.{n}" for group, count in enumerate(baseline, 1)
                     for n in range(1, count + 1)}
+    if release >= (3, 4):
+        required_ids.add("11.3")
     require(required_ids <= ids, "Missing established workflow IDs: " + ", ".join(sorted(required_ids - ids)))
     rows = CATALOGUE.findall(files["CATALOGUE.md"].decode("utf-8"))
     require(("2.4" in ids) == has_finance, "Financial workflow does not match package version")

@@ -34,7 +34,7 @@
   },
   {
     "name": "design-mobile-and-web-interfaces-super-skills",
-    "description": "Plan user flows, interfaces, accessibility, visual preferences and design systems.",
+    "description": "Plan user flows, interfaces, microinteractions, accessible feedback, visual preferences and design systems.",
     "workflows": [
       "3.1",
       "3.2"
@@ -158,12 +158,13 @@
   },
   {
     "name": "create-graphics-and-video-briefs-super-skills",
-    "description": "Plan or produce brand graphics, editable artwork, generated images, motion and video assets.",
+    "description": "Plan or produce brand graphics, editable artwork, generated images, motion, video, transcripts, sound design, voice, podcasts, music and audio mixes.",
     "workflows": [
       "8.4",
       "8.5",
       "11.1",
-      "11.2"
+      "11.2",
+      "11.3"
     ]
   },
   {

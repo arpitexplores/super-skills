@@ -44,7 +44,8 @@ Compare the scope of plausible entries in `references/routes.json` against the r
 | Finished editable social carousel, posters, static advertising graphics | 11.1 | 8.20 captions and slide copy; 8.5 standalone image |
 | UGC hooks, concepts, scripts or storyboard, **no finished footage** | 8.3 | 8.4 UGC footage |
 | Actual talking-head or creator-style UGC clips, even if a script is provided | 8.4 | 8.3 concept creation |
-| Non-UGC product launch film, demo or motion graphic | 11.2 | 8.4 creator-style UGC |
+| Film, demo, motion graphic, video transcript, shot breakdown or picture and sound handoff | 11.2 | 8.4 creator ad production, 8.20 social script, 8.9 performance analysis |
+| Standalone audio recording, audio transcript, podcast, restoration, voice, music, sound effect, loop, mix or audio master | 11.3 | 11.2 or 8.4 for a finished film with sound, 3.1 for interface behaviour |
 | Value Proposition Canvas for a product, unmet needs, feature options or an Opportunity Solution Tree | 2.2 | 2.1 implementation planning |
 | Reusable writing, documentation and editorial review standards | 6.1 | 8.6 brand positioning or 2.1 project continuity |
 | Content Value Proposition and editorial angles for a topic | 8.16 | Use the channel owner for finished copy |
@@ -123,6 +124,8 @@ For **incremental polling** design, review or approved execution, select and rea
 For material forecasts, profitability or choice of investment in a project, use `references/financial-model-checks.md` after the selected workflow. Follow the requested decision. A quote can use margin calculations without becoming a separate modelling exercise. Use 2.4 for a standalone forecast, sensitivity analysis or financial decision. Product pricing and validation stay with 2.2. Reuse existing demand, retention, AI usage and cost evidence.
 
 For a substantive competitive product review, read complete 2.2 and then complete `references/competitive-review-acceptance.md`. Reuse the evidence in later roadmap and go-to-market work without repeating the comparison.
+
+A video or Reel link can be a source for several requests. Use 11.2 to transcribe the recording or describe its technique, 3.1 to adapt an interaction to a working interface and 8.19 to decide whether to promote it. For audio alone use 11.3. The request to design an app sound belongs to 11.3, while implementing the state that triggers it belongs to the interface or feature owner. Consult relevant sections of `references/sound-and-picture.md` for production decisions. Missing media limits what can be verified without changing the task.
 
 For one creative idea adapted across channels, preserve the verified promise and give each surface its own job. Use `references/creative-writing.md` with the selected owner for opening, story and script decisions. Preserve specialist responsibilities for creator ads (8.3), website copy (8.17), landing pages (8.13), webinars (8.11), email (6.2), graphics (11.1) and finished films (11.2). A caption or script does not require rendering. For organic Instagram choices use `references/instagram-organic.md` with 8.20, or with 8.9 for interpreting results. Route by the requested decision even if another shortcut suggested the topic. A performance review can include one concrete rewrite without starting a campaign.
 

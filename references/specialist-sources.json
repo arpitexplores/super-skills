@@ -236,7 +236,7 @@
       "name": "Earshot",
       "url": "https://github.com/Leonxlnx/earshot",
       "role": "Audio specialist",
-      "mapped_workflows": "8.4, 11.2",
+      "mapped_workflows": "8.4, 11.2, 11.3",
       "additional_capability": "SFX, listening and recorded sound",
       "must_not_replace": "Not video rendering or music rights clearance",
       "licence_status": "MIT core; real-sound source recordings require per-asset rights",

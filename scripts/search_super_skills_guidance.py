@@ -24,6 +24,7 @@ REFERENCE_FILES = (
     'references/marketing-evidence-experiment-acceptance.md',
     'references/marketing-execution-handoff-acceptance.md',
     'references/creative-writing.md',
+    'references/sound-and-picture.md',
     'references/instagram-organic.md',
     'references/release-slo-gate-acceptance.md',
     'references/seo-url-acceptance.md',

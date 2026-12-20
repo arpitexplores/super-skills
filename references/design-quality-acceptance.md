@@ -60,6 +60,25 @@ Sample representative routes and important interactions in scope, including publ
 - **Authentication and paste.** Where account login or verification exists, check that username/password/one-time-code inputs support browser or password-manager autofill as appropriate and permit copy/paste; scripts must not defeat those mechanisms. Validate on a controlled test state or permitted test account, never by exposing passwords or authenticating without authority. See [WCAG 2.2 3.3.8 Accessible Authentication](https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html).
 - **Multiple form errors.** Where a form uses a linked error summary, create at least two validation errors in a safe in-memory/stubbed submission. Verify focus or announcement brings the summary to attention as designed, each link reaches the associated field, inline errors match and are programmatically connected to inputs, and the user can correct errors without losing values. A linked summary is a useful pattern, **not an unconditional requirement for every form**. Follow the product's actual form semantics; see [GOV.UK error summary pattern](https://design-system.service.gov.uk/components/error-summary/). Do not submit live data just to exercise this case.
 
+## Optional interaction patterns
+
+Choose by the problem. Prefer an existing component and the simplest clear response. Explain the useful change in context, including when to leave the design alone. These examples are neither required features nor acceptance criteria. A still design can pass. For a selected pattern, verify its actual states.
+
+| User need | Possible treatment | What to protect |
+| --- | --- | --- |
+| Did my press register? | A small button squeeze, tint or inset on a key, tile or control | Keep the hit area, layout and focus ring stable. Support keyboard and touch. Pressed does not mean saved. |
+| What will load here? | Reserve the real content shape with a skeleton and optional loading shimmer | Skip flashes for instant results. Keep usable content during refresh. Stop on failure or empty results and offer recovery. |
+| Where did it go? | Brief movement towards a basket, folder, playlist or selection tray | Show the destination by name or count even off screen. Keep focus in place. Distinguish a pending move from a confirmed addition and recover cleanly on rejection. |
+| How do I reach the main action again? | A sticky action bar for continuing, booking, comparing or saving | Respect eligibility and existing choices. Check zoom, keyboard, safe areas, short screens and last fields. Collapse or remove it when it covers content or focus. |
+| Is this entry acceptable? | Inline guidance or an instant tick once a meaningful check completes | Give words as well as an icon. Allow typing without premature errors. Valid format cannot prove availability or identity. Ignore stale checks after edits. |
+| Which view is selected? | A sliding indicator follows the active tab, step or segment | Separate keyboard focus from selection. Keep correct semantics and keys for that control, including rapid changes and right-to-left layouts. |
+| What changed in this total? | A count-up, count-down or brief emphasis on the changed figure | Expose the exact final value immediately to everyone for decisions. Avoid misleading intermediate figures, layout shifts and per-frame announcements. |
+| Where should I look next? | A subtle scroll reveal for a new section or illustration | Start with readable content. Preserve anchors, find-in-page, tab order and access if scripts or observers fail. Avoid repeated motion on return. |
+| Did the operation finish? | Transition the control from action to pending to the verified result, with text and an optional tick | Distinguish sent, queued and delivered. Keep uncertainty visible after a timeout. Preserve input, prevent duplicates and support safe retry. |
+| Is work still happening? | An animated preloader using a filling icon, outline, brand shape or repeated pulse | Tie determinate fill to real progress. With an unknown total use a visibly repeating cue or static phase text. Never simulate completion. A favourite toggle instead reflects its actual on/off state. |
+
+Provide an equivalent still change with reduced motion. Preserve legibility in high contrast. Keep decorative frames out of assistive announcements. Check rapid repeats, cancellation, load failure and low-powered devices where relevant. Avoid delaying a usable result just to finish an effect.
+
 ## Asynchronous journeys and interaction edge cases
 
 - For immediate feedback on reversible edits, make pending and failed states understandable without colour alone. Preserve other edits and focus. Test overlapping updates, stale replies, rejection and recovery after reopening. Keep consequential actions pending until confirmed. Record first visible feedback separately from confirmed completion.

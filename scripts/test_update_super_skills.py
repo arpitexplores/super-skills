@@ -71,6 +71,40 @@ class PackageTest(unittest.TestCase):
                 matches = guidance.search(ROOT, query, scope="references")
                 self.assertIn("references/" + expected, [hit["path"] for hit in matches])
 
+    def test_audio_route_cannot_be_silently_retired(self):
+        files = integrity.read_local(ROOT)
+        path = "references/routes.json"
+        routes = json.loads(files[path])
+        audio = next(row for row in routes["prompts"] if row["id"] == "11.3")
+        routes["prompts"].remove(audio)
+        routes["workflow_count"] -= 1
+        files[path] = json.dumps(routes).encode()
+        del files[audio["file"]]
+        files["CATALOGUE.md"] = b"".join(
+            line for line in files["CATALOGUE.md"].splitlines(True)
+            if audio["file"].encode() not in line)
+        groups = json.loads(files[integrity.DISCOVERY])
+        for group in groups:
+            if "11.3" in group["workflows"]:
+                group["workflows"].remove("11.3")
+        files[integrity.DISCOVERY] = json.dumps(groups).encode()
+        files[integrity.MANIFEST] = json.dumps({"schema_version": 1, "files": {
+            p: integrity.blob_sha(b) for p, b in files.items() if p != integrity.MANIFEST
+        }}).encode()
+        with self.assertRaisesRegex(ValueError, r"Missing established workflow IDs: 11\.3"):
+            integrity.validate(files)
+
+    def test_production_and_interaction_lookup(self):
+        for query, expected in [
+            ("sync drift", "sound-and-picture.md"),
+            ("mono compatibility", "sound-and-picture.md"),
+            ("animated preloader", "design-quality-acceptance.md"),
+            ("sliding indicator", "design-quality-acceptance.md"),
+        ]:
+            with self.subTest(query=query):
+                hits = guidance.search(ROOT, query, scope="references")
+                self.assertEqual(hits[0]["path"], "references/" + expected)
+
     def test_discovery_and_measurement_lookup(self):
         for query, expected in [
             ("citation share", "seo-url-acceptance.md"),

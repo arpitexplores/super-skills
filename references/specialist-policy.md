@@ -65,7 +65,7 @@ Approval to inspect, recommend or use an already installed specialist is **not**
 | Graphic art direction | R018 World Class Graphic Director, **licence not cleared for copying** |
 | Video analysis and production | R013 Rea Video, R014 Brag, R023 Cinetic |
 | Edited QA recordings or screen-based product demos | R037 Open Capture when existing recording tools cannot meet the deliverable efficiently |
-| Optional sound for video | R022 Earshot, with separate audio rights checks |
+| Optional sound effects for audio or video | R022 Earshot, with separate audio rights checks |
 | Paid multi-model generation | R026 inference.sh, only after specific permission and cost assessment |
 | Project acceptance gates | R021 Unlazy, with scripts/hooks reviewed before execution |
 | Repeated Python or Node dependency manifest checks | R038 Dependency Doctor when current checks leave a material gap |

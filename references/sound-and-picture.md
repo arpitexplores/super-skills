@@ -1,0 +1,49 @@
+# Sound and picture checks
+
+Use the relevant section after the primary workflow. Keep a transcription, a repair or a simple cue focused. Have the actual production owner coordinate the result. A recording plan is useful even without a studio. State limits instead of assuming access to media, paid tools, hardware or channels.
+
+## Timing and performance
+
+- Check what sets the pace. For a fixed 20-second slot with a required three seconds of silence at the end, a 19-second read needs at least two seconds removed. Music underneath the speech uses the same time. Rehearse the revised words at the intended pace. Protect required wording, action and pauses. Count the final decay if the deadline includes it.
+- Give playable direction. For instance, start close and conversational, pause after the question, let a latch click in the gap and stress the final instruction. A real latch demonstration needs its own sound if the click is evidence. For a fictional door, a performed click and a longer room reflection can suggest a large hall. A clean, quiet cut may work better than either.
+- For a team handoff use a common time origin and identify the cut. Match cue, entry, exit, leading layer, action or word, and what must be heard or read. Clarify whether time is elapsed seconds or frame timecode, including frame rate where applicable. Flag guide tracks for replacement. Confirm the cut before detailed finishing where revisions are costly.
+
+## Voice, capture and repair
+
+- Test the chosen distance with a loud phrase, quiet ending and difficult consonants. Check the actual recording for breath blasts, room reflections, wind, clothing noise, clipped peaks and channel problems. Move the mic or speaker and audition before relying on software. Capture clean room tone for joins. For multiple speakers keep isolated recordings and a common reference when feasible.
+- Preserve the original. Choose an alternative take for overload or missing detail. Compare gentle filtering for a rumble, narrow treatment for a hum or a representative noise sample for steady hiss. A changing crowd, strong echo or clipped consonant may need a pickup. Check the removed sound, if available, for speech. Back off if voices acquire a watery texture or lose consonants. Compare at similar apparent volume.
+- Edit in context. Trim distractions without changing intent, cadence or speaker relationships. Use short fades to remove edit clicks, match room tone at joins and avoid cutting useful breaths. Compare the line before and after a quotation. Do not invent missing words, audience reactions or a new voice to fix an unavailable take.
+- For dubbing or synthesis confirm the specific performer, language, use, processing location, retention and allowed reuse. Check pronunciation and meaning against an approved reference. Listen through names, numbers, units and joined fragments. Time a new performance for each language. Review visible mouth movement and whether a translation reveals information too early. Keep unresolved pronunciations explicit.
+
+## Music, effects and mixing
+
+- Choose one leading element at a time. Try the busiest passage with and without each competing layer. If a lyric masks speech, try an instrumental section or move the line. Smooth uneven clips before compression. Lower the bed only where needed and listen for abrupt changes, pumping, swallowed syllables and a distracting return after pauses.
+- For original music try a motif, pulse, harmonic direction and instrumental palette against the intended scene or listening experience. Shape sections, transitions and the final cadence. Compare the strongest alternative, including silence where appropriate. Avoid turning a reference into a copy. Keep a full performance intact where its dynamics are the point.
+- For effects consider distance, material, initial contact, body and tail. Synchronise performed effects to the visible contact or intended anticipation. Vary repeated footsteps or impacts when the scene calls for it. For seamless loops align the musical phrase and ambience, manage tails across the join and audition several repeats of the delivered format. Check repeated alerts for fatigue and confusion with other signals.
+- For mono compatibility listen to a fold-down. If an element vanishes, isolate duplicated or delayed paths, polarity, stereo widening and competing sounds. Compare a simpler centred signal before boosting volume. Test intended speakers, headphones or devices where available. A simulated small speaker is an approximation. Check spatial deliverables on a suitable system or report the limit.
+
+## Sync drift and finishing
+
+Check matching visible and audible events in the source, timeline and actual export. Compare a second player when the symptom could be playback-specific.
+
+| Observation | Investigate before changing the master |
+| --- | --- |
+| Same delay at every anchor | Check start offsets, slate, trim, player latency and track placement. Align once and recheck. |
+| Delay grows over time | Check recorder clocks, sample-rate interpretation, frame timing, variable-rate media and conversions. Establish the actual rate difference before correcting duration on a copy. Protect pitch and recheck multiple anchors. |
+| Delay changes suddenly | Inspect the cut, missing frames, gaps, track edits or a mismatched picture version. Repair the affected section. |
+| Correct before upload | Check the delivered file, selected track, processing state and player. Do not alter the source or upload again based on one preview. |
+
+Confirm source resolution, orientation, cropping, intended colour space and frame pacing. Check whether low-resolution editing copies, temporary voices, watermarks or placeholder graphics remain. Review critical movement at normal speed and inspect risky frames around contacts, cuts, transitions and joins. After a change to picture timing, reconcile dependent audio edits, descriptions, translations and captions against the new cut.
+
+## Transcript and access
+
+Use accessible playback or supplied media. Identify whether the evidence is audio, a caption track, text in the image, post copy or a script. A failed player or inaccessible track leaves speech unknown. If only a caption track is available, label a caption extract as such. Keep overlapping speakers distinct where possible. Mark uncertainty at the affected time. Compare machine output with speech through pauses and background noise. Preserve original language and separate any translation.
+
+Choose access appropriate to the experience. For audio alone offer a transcript including important non-speech cues. For silent demonstrations describe the action in accessible text. For spoken films plan integrated or separate descriptions of essential visuals, caption words and significant sounds, and avoid obscuring evidence. Match captions to the final performance. Check line breaks, reading time, speaker changes, platform controls and language versions. Distinguish embedded text from selectable tracks. Verify that both are not displayed together unintentionally.
+
+## Loudness and delivery
+
+- Start from the current destination or recipient requirements. Identify which version, channels and programme length they cover. Separate a delivery specification from a playback normalisation setting. Check programme loudness, short passages, dynamics and true peak where relevant. LUFS or LKFS describe loudness, while true peak estimates the highest reconstructed level. A single number cannot establish speech clarity. Never force every stem, effect or platform to one target.
+- Keep a suitable high-quality master and encode delivery files from it. Check the decoded result for changed peaks, missing or doubled tracks, channel order, sample rate, start, tail, duration, loop seams and audible distortion. Listen quietly through the most demanding passage and compare with an appropriate reference. Distinguish listening, file inspection, device checks and platform playback.
+- Agree on a final mix, grouped stems, individual tracks or alternate mixes. Give reusable parts a common start, compatible length with tails and an explicit treatment of shared effects and master processing. Avoid counting a group and its individual tracks twice. Reassemble and compare when reconstruction is required. Shared nonlinear processing can change the sum. Document the difference or provide a reference mix.
+- Keep provenance proportional. Identify the source, version, excerpt, permission, credits, limits and covered destinations for music, recordings, performances, effects and generated assets. Check rights to both the composition and the recording where applicable. Revisit changed uses such as an advert, another service or a new language. A silent or clean alternative may unblock review. Leave unapproved publishing, spending and uploads untouched.
