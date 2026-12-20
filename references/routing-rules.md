@@ -56,7 +56,7 @@ Compare the scope of plausible entries in `references/routes.json` against the r
 | Editorial calendar, content mix, organic Instagram captions, Stories and Reel scripts, TikTok, Threads or multi-channel organic copy | 8.20 | 8.21 live publishing |
 | Organic publishing plan, account queues, scheduling, publication or status checks | 8.21 | 8.20 editorial calendar and drafting |
 | Content results, creative diagnosis, comparing hooks and what to test next | 8.9 | 8.16 audience research or 2.3 product retention |
-| Multi-platform paid media budget, audience, measurement | 8.19 | 8.21 organic publishing |
+| Paid social suitability, permission to boost existing creator content, paid placement, budget, audience or measurement | 8.19 | 8.3 creator concept, 8.9 content diagnosis, 8.21 organic publishing |
 | Marketing strategy, campaign execution plan, roadmap or shortlist of brand discovery opportunities | 8.18 | 8.10 one funnel or 8.20 finished social copy |
 | Conversion journey, audience intent, funnel stages and follow-up strategy | 8.10 | 8.18 whole programme or 8.13 one page |
 | Webinar outline, teaching sequence and presenter script | 8.11 | 11.2 producing the film |

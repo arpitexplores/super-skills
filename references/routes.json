@@ -305,7 +305,7 @@
     {
       "id": "8.3",
       "title": "UGC Ad Strategy, Concepts & Scripts Prompt",
-      "intent": "Develop UGC advertising strategy, distinct visual and spoken hooks, format choices, audience-relevant proof, memorable brand differentiation, scripts and creative tests linked to business outcomes. Works with human creators, synthetic presenters or hybrid production.",
+      "intent": "Use 8.19 for deciding whether to promote existing creator material. Develop UGC advertising strategy, distinct visual and spoken hooks, format choices, audience-relevant proof, memorable brand differentiation, scripts and creative tests linked to business outcomes. Works with human creators, synthetic presenters or hybrid production.",
       "file": "prompts/08-marketing-growth/8.3-ugc-ad-strategy-concepts-and-scripts.md",
       "git_blob_sha": "6ada8ae771de6f7f1fe9919e05771812e424e75a",
       "optional_external_sources": [
@@ -381,7 +381,7 @@
     {
       "id": "8.9",
       "title": "Content Performance Analysis & Optimisation Prompt",
-      "intent": "Analyse content results, compare creative and diagnose social performance. Check audience, reporting limits and business outcomes. Turn evidence into a specific revision and the next test.",
+      "intent": "Analyse content results, compare creative and diagnose social performance. Use 8.19 when the decision is whether to boost, advertise or spend. Check audience, reporting limits and business outcomes. Turn evidence into a specific revision and the next test.",
       "file": "prompts/08-marketing-growth/8.9-content-performance-analysis-and-optimisation.md",
       "git_blob_sha": "e654d97926ff18d85ac234aa39fb793047713249",
       "optional_external_sources": [
@@ -482,7 +482,7 @@
     {
       "id": "8.18",
       "title": "Complete Marketing Strategy, Go-to-Market Planning & Execution Roadmap Prompt",
-      "intent": "Plan a marketing campaign or go-to-market strategy across channels, offers, budgets, capacity, delivery, follow-up and measurement. Keep planning, publication and spend decisions separate.",
+      "intent": "Choose brand discovery opportunities by market. Plan a marketing campaign or go-to-market strategy across channels, offers, budgets, capacity, delivery, follow-up and measurement. Keep planning, publication and spend decisions separate.",
       "file": "prompts/08-marketing-growth/8.18-complete-marketing-strategy-go-to-market-planning-and-execution-roadmap.md",
       "git_blob_sha": "68b34c2c693eb3aa8d918d45ba0469badb9f248a",
       "optional_external_sources": [
@@ -494,7 +494,7 @@
     {
       "id": "8.19",
       "title": "Multi-Platform Paid Advertising Strategy, Operations & Measurement Prompt",
-      "intent": "Independently assess, audit, plan, implement when authorised and optimise Google, Meta, LinkedIn and other applicable paid campaigns. Verifies suitability, platform rules, consent, conversion quality, budgets and actual account evidence; Reddit specialist 8.2 remains separate.",
+      "intent": "Assess paid social concepts, creator permissions, boosting existing posts and lead quality. Independently assess, audit, plan, implement when authorised and optimise Google, Meta, LinkedIn and other applicable paid campaigns. Verifies suitability, platform rules, consent, conversion quality, budgets and actual account evidence; Reddit specialist 8.2 remains separate.",
       "file": "prompts/08-marketing-growth/8.19-multi-platform-paid-advertising-strategy-operations-and-measurement.md",
       "git_blob_sha": "d23bd791130f552d7cd8d9962ef7f6c8683aee44",
       "optional_external_sources": [
