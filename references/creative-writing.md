@@ -9,6 +9,12 @@ Use the relevant sections for a writing decision, after the owning workflow. Giv
 - If a timely reference matters, verify its original meaning, audience, market, age, rights and fit. Sample different treatments, including ordinary examples and failures where accessible. Separate ads from organic work. Borrow the technique without copying a distinctive line. A current trend can still be wrong for this project.
 - Select the opening that the asset can fulfil. A visual action, sound with a visible equivalent or direct fact can do the whole job. For a correction, closure, sensitive situation or urgent instruction, give the material fact and remedy promptly. Avoid forced suspense, outrage and generic attention commands.
 
+### Check the story against the source
+
+For factual work, compare the finished words, pictures and sound with what the user actually supplied. Watch for implied timing, places, feelings, causation and results. Keep a confirmed first-person account in its own voice. Allow invention for deliberate fiction. Do not let a fictional example become a product claim.
+
+If a clip shows a lamp moving and lettering appearing on a mug, “Slide the light sideways and the letters appear” is enough. “My favourite discovery in today’s class” adds a preference, a date and a setting. With a “crooked photo on the wall”, neutral wording may suffice. If the next shot depends on it, ask “Is the frame hanging crooked, or does the room look tilted in the photograph?” Continue with the parts either reading supports.
+
 ### Learn from references
 
 When the brief includes examples, check what you can actually see and hear. Compare the opening, order of discoveries, proof, pace, sound and payoff where relevant. Which choice serves this audience? Look for a counterexample or a reason it might fail here. Views alone cannot tell you what worked. If a clip is unavailable, state what the supplied notes establish and leave the rest open.
@@ -104,6 +110,8 @@ Decide what the person needs before choosing the format. Familiarity and intent 
 These choices can overlap. Verify the proposed combination in the current market, account and objective. A founder demo can be a Reel or a step-by-step carousel. Paid reuse needs its own creator, asset and music permissions. An organic post is not evidence of paid performance. For useful variants change the appeal or proof. For a fair test keep the objective, audience, offer, distribution and window comparable, and name the main change.
 
 If several pieces cover one offer, give each a distinct audience question. For a class, show what a beginner can make, demonstrate the hardest step for someone unsure of their skill, or give the confirmed fee and booking route to someone ready to attend. Use humour or a creator's explanation only if it fits. One image may be enough. No required sequence, ratio or discount.
+
+For a recurring repair series, keep the recognisable opening close-up. A beginner may need to see the first stitch. An experienced viewer may want to compare two seam finishes. Change the question, demonstration and takeaway where helpful while keeping the familiar cue. Skip predictable variations that add nothing.
 
 ## Give every surface a job
 

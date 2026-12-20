@@ -139,7 +139,7 @@
       "title": "Security & Authentication Engineering Prompt",
       "intent": "Assess authentication, password/reset/session security, admin and tenant access, secrets, storage and Git-history leaks. Review privacy and data governance, supplier use, consent, tracking, retention and individual rights requests including deletion. Verify controls and activity logs. Distinguish severity, exposure, evidence confidence and risk-based remediation.",
       "file": "prompts/04-engineering-ai-agents/4.2-security-and-authentication-engineering.md",
-      "git_blob_sha": "27eeaf0c831591a0e3f79fa17818aca29899c5e2",
+      "git_blob_sha": "3f9111aa1eb2ae40af637009dd481818f351bf71",
       "optional_external_sources": [
         "R005",
         "R028",
@@ -152,7 +152,7 @@
       "title": "Backend, Database & API Integration Engineering Prompt",
       "intent": "Implement and verify backend data, APIs, migrations, jobs and integrations, including server-side form validation, parameterised queries and safe file uploads. Diagnose slow requests using elapsed time by phase and database call counts. Scope traceable errors and attributable admin or business history as needed. Verify authoritative job status, cancellation and recovery without duplicate effects. Estimate paid retries across callers, workers and SDKs.",
       "file": "prompts/04-engineering-ai-agents/4.3-backend-database-and-api-integration-engineering.md",
-      "git_blob_sha": "c654ea4b54e7797a0748b4fde80add79d7b822be",
+      "git_blob_sha": "5698a82d013f2c3866cc49762b45382e6f01e1e5",
       "optional_external_sources": [
         "R003",
         "R028",
@@ -177,7 +177,7 @@
       "title": "Full-Stack Feature Development & Refactoring Prompt",
       "intent": "Own full-stack SaaS feature implementation and refactoring across application layers, contracts, migrations, UI state, integrated tests and acceptance. Verify authoritative job status, cancellation and recovery without duplicate effects. Review application code, diagnose bugs and assess technical debt and refactoring, including hidden consumers and compatibility.",
       "file": "prompts/04-engineering-ai-agents/4.5-full-stack-feature-development-and-refactoring.md",
-      "git_blob_sha": "1514a65a5f570998e7cd8eedaa5f4f5a37224a38",
+      "git_blob_sha": "f2864c7a9ff77c1cb10254ef79e478c8b57ffde8",
       "optional_external_sources": [
         "R003",
         "R028",
@@ -222,7 +222,7 @@
       "title": "Project Testing and Quality Assurance Prompt",
       "intent": "Plan and verify responsive and device testing across browsers, tablets, desktop, iOS, Android, hybrid and installed web apps. Test functionality, device transitions, upgrades, security, scalability and independent design or editorial acceptance. Verify routes/templates, navigation/footer links, buttons, forms, placeholder copy, mobile menus, overflow, imagery and asynchronous status/retry/cancellation effects. Report untested and failed mandatory criteria. Choose tests by risk, investigate intermittent failures and verify reduced test selection.",
       "file": "prompts/05-testing-quality-assurance/5.1-project-testing-and-quality-assurance.md",
-      "git_blob_sha": "ea336bf23f23ecadfbd0f6e0bf132e2c7f2225f2",
+      "git_blob_sha": "1e1df90b3767c88e666ad189c786d35ceb80225c",
       "optional_external_sources": [
         "R002",
         "R021",
@@ -320,7 +320,7 @@
       "title": "AI UGC Ad Production & Quality Control Prompt",
       "intent": "Produce and verify UGC video using genuine footage, AI or hybrid methods chosen for credibility, fidelity and overall production effort. Covers product and creator references, physical interactions, claim-critical shot reviews, final export accessibility, cost-aware repairs, rights and disclosures.",
       "file": "prompts/08-marketing-growth/8.4-ai-ugc-ad-production-and-quality-control.md",
-      "git_blob_sha": "7176c9c7aafeb579895454617d1d9cab0f6fa7f5",
+      "git_blob_sha": "3032a67eeeeb846d8dc4f742a0c459b2da9f1e4c",
       "optional_external_sources": [
         "R013",
         "R014",
@@ -506,7 +506,7 @@
       "title": "Cross-Platform Social Content & Repurposing Prompt",
       "intent": "Write organic Instagram captions, Stories, Reel scripts and cross-platform posts for TikTok, Facebook, X and YouTube Shorts. Adapt openings, style, content mix and calendars to the project. Preserve dedicated LinkedIn and Reddit ownership.",
       "file": "prompts/08-marketing-growth/8.20-cross-platform-social-content-and-repurposing.md",
-      "git_blob_sha": "cd0f22993619c1e0061e9b9a54a7b558a420031c",
+      "git_blob_sha": "6d683b1ffc3658442e73cb21d26ddd63d67b44f9",
       "optional_external_sources": [
         "R020",
         "R008"
@@ -595,7 +595,7 @@
       "title": "Ongoing Maintenance & Support Prompt",
       "intent": "Maintain applications through health checks, incidents, diagnostic history, security, dependency vulnerability and unused-package reviews, recovery, updates and costs. Assess potential data incidents, escalation, notification decisions and safe resumption. Check post-launch search, analytics and monitoring and verify authorised repairs.",
       "file": "prompts/10-operations-resource-efficiency/10.2-ongoing-maintenance-and-support.md",
-      "git_blob_sha": "7ccc4140b1203645267f565d8398322fac821b87",
+      "git_blob_sha": "6af6edb0a9300653d5d5ecf4481efde51ef86438",
       "optional_external_sources": [
         "R021",
         "R002",
@@ -623,7 +623,7 @@
       "title": "Video, Motion & Product Film Production Prompt",
       "intent": "Own non-UGC video, product demos, launch films and motion asset production, including treatment, storyboard, motion graphics, compositing, editing, sound, captions, exports and deliverable QA. Check music selection authority, timeline and exported playback. Transcribe videos and Reels, separate on-screen text from speech, direct shots and verify timing and sync.",
       "file": "prompts/11-creative-production/11.2-video-motion-and-product-film-production.md",
-      "git_blob_sha": "79b973322023c8027692cf294c450b965d29464b",
+      "git_blob_sha": "810dc216082f1e19089ee8313fbe084c694e4e10",
       "optional_external_sources": [
         "R013",
         "R014",
@@ -638,7 +638,7 @@
       "title": "Sound Design & Audio Production Prompt",
       "intent": "Design, record, transcribe, restore, edit, mix and verify standalone audio. Includes podcasts, interviews, narration, dubbing, voice-over, music, sonic branding, sound effects, app cues, loops, stems and mastering. Keep a finished film with its video owner.",
       "file": "prompts/11-creative-production/11.3-sound-design-and-audio-production.md",
-      "git_blob_sha": "2f3ccad15d7bf202350dfd3b834b20bb622c9c70",
+      "git_blob_sha": "9c1fb509a2895e0d758cfc7cdcb05b1aa83c090b",
       "optional_external_sources": [
         "R022"
       ]

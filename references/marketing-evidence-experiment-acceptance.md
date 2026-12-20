@@ -13,6 +13,8 @@ Example: one post reached 5,000 accounts and brought 10 qualified trials. Anothe
 
 ### Check the interpretation before changing the creative
 
+For example, a tutorial has a replay spike at the knot and repeated questions about which strand goes under. Keep the familiar opening. Try a longer close-up of that step, holding the audience, task and comparison window as steady as possible. Check whether learners can tie the knot and what remains unclear. Replays could fall as understanding improves. If viewers already succeed and return for practice, keep the original step.
+
 Inspect the actual point of confusion or loss where evidence allows. A spike can reflect replay to understand an unclear instruction. A quick exit after an answer can be success. Check whether someone could repeat the decisive step. Do not infer a timestamp from aggregate views. Separate organic from boosted exposure where possible. Mark mixed data explicitly.
 
 Define who could enter, where entry was allowed, the next expected step, time to respond and what counts as a qualified outcome. Someone seeking support may have no reason to buy. Compare 2 eligible enquiries from 24 forms with 4 from 9. The second produced more eligible enquiries and a higher observed proportion. Without comparable spend, lead maturity and sales outcomes, neither profitability nor incremental effect is established. Check the working destination and follow-up before rewriting the message or increasing spend.

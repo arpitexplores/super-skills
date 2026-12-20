@@ -81,6 +81,8 @@ Provide an equivalent still change with reduced motion. Preserve legibility in h
 
 ## Asynchronous journeys and interaction edge cases
 
+Review effects together on the actual journey. For example, a form may shimmer, pulse, tick and announce a save at once. Keep the entered values and one clear save status. Stop decorative movement with reduced motion. A field tick describes validation only. With the keyboard open, check the sticky action leaves the last field and error reachable. Try an offline retry followed by a late reply. Confirm one effective save, the latest state and no duplicate announcement. Separate observed screen reader behaviour from markup inspection.
+
 - For immediate feedback on reversible edits, make pending and failed states understandable without colour alone. Preserve other edits and focus. Test overlapping updates, stale replies, rejection and recovery after reopening. Keep consequential actions pending until confirmed. Record first visible feedback separately from confirmed completion.
 
 - Distinguish initial loading, background refresh and long-running jobs. Preserve usable content when safe, control labels, accessible names, focus and layout geometry. Prevent duplicate submissions without blocking unrelated work. Announce meaningful milestones via appropriate status semantics, not every token or percentage; a progressbar alone is not a live region ([WCAG ARIA25](https://www.w3.org/WAI/WCAG22/Techniques/aria/ARIA25)). Use a determinate value only for a measured total; otherwise show a truthful phase or indeterminate state. Do not fabricate completion or a percentage. Evaluate skeletons, spinners or progressive content against the actual journey rather than mandate one pattern.

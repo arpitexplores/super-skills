@@ -15,12 +15,22 @@ Use the relevant section after the primary workflow. Keep a transcription, a rep
 - Edit in context. Trim distractions without changing intent, cadence or speaker relationships. Use short fades to remove edit clicks, match room tone at joins and avoid cutting useful breaths. Compare the line before and after a quotation. Do not invent missing words, audience reactions or a new voice to fix an unavailable take.
 - For dubbing or synthesis confirm the specific performer, language, use, processing location, retention and allowed reuse. Check pronunciation and meaning against an approved reference. Listen through names, numbers, units and joined fragments. Time a new performance for each language. Review visible mouth movement and whether a translation reveals information too early. Keep unresolved pronunciations explicit.
 
+### One line in two languages
+
+Suppose the approved script reads “टिकट पचास रुपये का है। Lunch is not included.” If it matches the recording, a Roman-script reading aid could say “Ticket pachaas rupaye ka hai. Lunch is not included.” A natural English dub could say “The ticket costs fifty rupees. Lunch isn’t included.” This gives no basis to claim lunch is available for purchase. Preserve the distinction between an approved script and what was heard.
+
+Keep language switches and spelling preferences for a transcript. For a dub, rehearse the approved name and amount, pause after the price and stress the exclusion naturally. Check the whole negative phrase, including contractions, against the captions. Keep the condition visible long enough to read without obscuring the action. A pronunciation guide need not appear on screen. Choose the requested script or confirm it if the choice affects the audience.
+
 ## Music, effects and mixing
 
 - Choose one leading element at a time. Try the busiest passage with and without each competing layer. If a lyric masks speech, try an instrumental section or move the line. Smooth uneven clips before compression. Lower the bed only where needed and listen for abrupt changes, pumping, swallowed syllables and a distracting return after pauses.
 - For original music try a motif, pulse, harmonic direction and instrumental palette against the intended scene or listening experience. Shape sections, transitions and the final cadence. Compare the strongest alternative, including silence where appropriate. Avoid turning a reference into a copy. Keep a full performance intact where its dynamics are the point.
 - For effects consider distance, material, initial contact, body and tail. Synchronise performed effects to the visible contact or intended anticipation. Vary repeated footsteps or impacts when the scene calls for it. For seamless loops align the musical phrase and ambience, manage tails across the join and audition several repeats of the delivered format. Check repeated alerts for fatigue and confusion with other signals.
 - For mono compatibility listen to a fold-down. If an element vanishes, isolate duplicated or delayed paths, polarity, stereo widening and competing sounds. Compare a simpler centred signal before boosting volume. Test intended speakers, headphones or devices where available. A simulated small speaker is an approximation. Check spatial deliverables on a suitable system or report the limit.
+
+For the ticket example, try a conversational read with a light pulse under the opening. If a drum accent covers “not”, move it into the pause or try a quieter instrument. Compare with speech alone. Does the listener understand what the ticket covers? Does the voice still sound natural in the full scene? If the word is missing from the recording itself, use an authentic alternate take, request a pickup or flag the gap.
+
+For a hollow voice, compare each microphone alone before combining tracks. For an unnatural replacement, compare distance, room tone, emphasis and rhythm with the surrounding words. For music that feels detached, try a phrase boundary at the scene change or leave the transition quiet. Change one likely cause at a time and compare with the original.
 
 ## Sync drift and finishing
 
@@ -34,6 +44,8 @@ Check matching visible and audible events in the source, timeline and actual exp
 | Correct before upload | Check the delivered file, selected track, processing state and player. Do not alter the source or upload again based on one preview. |
 
 Confirm source resolution, orientation, cropping, intended colour space and frame pacing. Check whether low-resolution editing copies, temporary voices, watermarks or placeholder graphics remain. Review critical movement at normal speed and inspect risky frames around contacts, cuts, transitions and joins. After a change to picture timing, reconcile dependent audio edits, descriptions, translations and captions against the new cut.
+
+For example, a trim moves a latch closing from 4.0 to 3.5 seconds. A longer closing hold restores total duration. Compare the actual contact, click, caption and translated line on both cuts. Check the first unaffected event beyond the change. Shift only cues tied to the moved action. A continuous music bed may already be correct. Verify the cover and each affected crop against the revised frame, then play the delivered versions.
 
 ## Transcript and access
 

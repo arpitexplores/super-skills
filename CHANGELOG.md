@@ -7,6 +7,7 @@
 - Suggest optional interface feedback when useful, from a pressed control to a loading indicator or confirmed result. Preserve accessibility and respect reduced motion.
 - Adapt opening lines to the audience, connect discoveries within a story and learn from creative references without copying them.
 - Check API and database permissions, protect uploaded files through processing and delivery, and compare early website results with launch evidence.
+- Preserve mixed-language speech and factual detail, adapt the film to its purpose and check affected versions after an edit. Review combined interface feedback, delayed file replacements and missing enquiries.
 
 ## 3.3.0
 
