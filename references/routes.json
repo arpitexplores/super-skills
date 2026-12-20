@@ -650,7 +650,7 @@
     {
       "id": "11.3",
       "title": "Sound Design & Audio Production Prompt",
-      "intent": "Design, record, transcribe, restore, edit, mix and verify standalone audio. Includes podcasts, interviews, narration, dubbing, voice-over, music, sonic branding, sound effects, app cues, loops, stems and mastering. Keep a finished film with its video owner.",
+      "intent": "Design, record, transcribe, restore, edit, mix and verify standalone audio. Includes podcasts, interviews, narration, dubbing, voice-over, music, sonic branding, sound effects, app cues, loops, stems and mastering. Use for a film score or separate sound handoff. Keep a finished film with its video owner.",
       "file": "prompts/11-creative-production/11.3-sound-design-and-audio-production.md",
       "git_blob_sha": "a10182f2b1f99b72d8b8d20eb86dab7ebdf42484",
       "optional_external_sources": [
