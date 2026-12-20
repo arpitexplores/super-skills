@@ -71,6 +71,12 @@ class PackageTest(unittest.TestCase):
                 matches = guidance.search(ROOT, query, scope="references")
                 self.assertIn("references/" + expected, [hit["path"] for hit in matches])
 
+    def test_audio_has_one_owner_and_no_exclusion(self):
+        rules = (ROOT / "references/routing-rules.md").read_text(encoding="utf-8")
+        self.assertEqual(len(re.findall(r"^\|[^|]+\| 11\.3 \|", rules, re.M)), 1)
+        exclusions = rules.split("## Explicit non-owners", 1)[1].split("\n## ", 1)[0]
+        self.assertNotRegex(exclusions.lower(), r"\b(audio|sound|11\.3)\b")
+
     def test_audio_route_cannot_be_silently_retired(self):
         files = integrity.read_local(ROOT)
         path = "references/routes.json"

@@ -88,7 +88,7 @@
     "references/release-slo-gate-acceptance.md": "16910e1a4bd96951f9341859b641b25127dcf62c",
     "references/request-latency-diagnosis.md": "6b06d6a267bb8a47569c6f0699d1578df1e90fca",
     "references/routes.json": "8c403cb71024bd6ffb84eecd920e90163817f2a6",
-    "references/routing-rules.md": "4aa786bba4204fe0b4f069c116edb147f6772cb6",
+    "references/routing-rules.md": "9cdd23fc5b1f342a79c696a0500adb2df677daab",
     "references/seo-url-acceptance.md": "5274f223fc830705fb8acf047085545bf5e818e2",
     "references/sound-and-picture.md": "91d30b12be1911d600a19a4ad96a97ce521891e6",
     "references/specialist-policy.md": "fd4be00d8d4423869ab07e6d142f351161c3065c",
@@ -98,7 +98,7 @@
     "references/value-proposition-canvas.md": "18542e03da96d9bbebd609cb33f85bfebb577c1a",
     "references/website-content-strategy.md": "b285c5b8acd93454ca7a0c28a6ff01974c8d7f47",
     "scripts/search_super_skills_guidance.py": "a9c21351f3644467b24d3896edd38e5dcbfe9f45",
-    "scripts/test_update_super_skills.py": "ab0d0e1cd565bbe80ce6d97e7a18c870aa567f3a",
+    "scripts/test_update_super_skills.py": "a278d7ca110dbfe4edadcb4c364da6911a2b40b4",
     "scripts/update_super_skills.py": "5f66d4e891e5eb595ca5a6da876992a214d57529",
     "scripts/validate_super_skills.py": "9fcd3329e6e5c1c621569e1d6426b74c43b2b05a"
   }

@@ -137,7 +137,7 @@ For an unpublished campaign that combines advertising, landing-page copy, social
 
 ## Explicit non-owners
 
-Sound-only production and mobile App Store creative are deferred specialist areas. Do not reactivate them from the source research without approval. Use only the workflows actually listed in this package. Prompt availability is not proof of external tool access.
+Mobile App Store creative remains deferred as a specialist area. Do not reactivate it from the source research without approval. Use only the workflows actually listed in this package. Prompt availability is not proof of external tool access.
 
 Repository evaluation, skill maintenance, global skill installation and routing audits are **coordinator tasks** rather than separate business master prompts. A request to install a massive unreviewed catalogue is not approval to run arbitrary scripts or tools.
 
