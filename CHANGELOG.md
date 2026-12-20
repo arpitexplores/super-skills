@@ -5,6 +5,8 @@
 - Add standalone sound design and audio production for voice, interviews, podcasts, music, effects and loops. Both editions now include 55 workflows. Enhanced adds a dedicated audio shortcut and preserves all 20 existing shortcut names.
 - Time a read or action before detailed video work, direct shots and sound together, and check the exported mix, captions and picture. Distinguish recorded speech from on-screen text and post descriptions.
 - Suggest optional interface feedback when useful, from a pressed control to a loading indicator or confirmed result. Preserve accessibility and respect reduced motion.
+- Adapt opening lines to the audience, connect discoveries within a story and learn from creative references without copying them.
+- Check API and database permissions, protect uploaded files through processing and delivery, and compare early website results with launch evidence.
 
 ## 3.3.0
 

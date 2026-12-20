@@ -139,7 +139,7 @@
       "title": "Security & Authentication Engineering Prompt",
       "intent": "Assess authentication, password/reset/session security, admin and tenant access, secrets, storage and Git-history leaks. Review privacy and data governance, supplier use, consent, tracking, retention and individual rights requests including deletion. Verify controls and activity logs. Distinguish severity, exposure, evidence confidence and risk-based remediation.",
       "file": "prompts/04-engineering-ai-agents/4.2-security-and-authentication-engineering.md",
-      "git_blob_sha": "47934a73754aa3875698954490aa5cf35e69255f",
+      "git_blob_sha": "27eeaf0c831591a0e3f79fa17818aca29899c5e2",
       "optional_external_sources": [
         "R005",
         "R028",
@@ -152,7 +152,7 @@
       "title": "Backend, Database & API Integration Engineering Prompt",
       "intent": "Implement and verify backend data, APIs, migrations, jobs and integrations, including server-side form validation, parameterised queries and safe file uploads. Diagnose slow requests using elapsed time by phase and database call counts. Scope traceable errors and attributable admin or business history as needed. Verify authoritative job status, cancellation and recovery without duplicate effects. Estimate paid retries across callers, workers and SDKs.",
       "file": "prompts/04-engineering-ai-agents/4.3-backend-database-and-api-integration-engineering.md",
-      "git_blob_sha": "cda752eea762d305a20d26374ce44ac47d63c014",
+      "git_blob_sha": "c654ea4b54e7797a0748b4fde80add79d7b822be",
       "optional_external_sources": [
         "R003",
         "R028",
@@ -222,7 +222,7 @@
       "title": "Project Testing and Quality Assurance Prompt",
       "intent": "Plan and verify responsive and device testing across browsers, tablets, desktop, iOS, Android, hybrid and installed web apps. Test functionality, device transitions, upgrades, security, scalability and independent design or editorial acceptance. Verify routes/templates, navigation/footer links, buttons, forms, placeholder copy, mobile menus, overflow, imagery and asynchronous status/retry/cancellation effects. Report untested and failed mandatory criteria. Choose tests by risk, investigate intermittent failures and verify reduced test selection.",
       "file": "prompts/05-testing-quality-assurance/5.1-project-testing-and-quality-assurance.md",
-      "git_blob_sha": "9fd53e30e7f19b40f1db93c19ee3abe19b34753e",
+      "git_blob_sha": "ea336bf23f23ecadfbd0f6e0bf132e2c7f2225f2",
       "optional_external_sources": [
         "R002",
         "R021",
@@ -529,7 +529,7 @@
       "title": "Production Launch Readiness & Deployment Prompt",
       "intent": "Review release readiness across security, recovery, SEO, performance, integrations and monitoring. Before authorised website launches, verify metadata, favicon, copyright, placeholders, contact/footer links, buttons, responsive navigation, image optimisation, forms and recovery states. Deploy only with approval and verify actual live outcomes.",
       "file": "prompts/09-deployment-client-handover/9.1-production-launch-readiness-and-deployment.md",
-      "git_blob_sha": "6c533c8733af3cb53f2916a9578be4de7d9323a0",
+      "git_blob_sha": "104be30a2275f9dc19301ee9a0213b86e58da463",
       "optional_external_sources": [
         "R021",
         "R002",
@@ -595,7 +595,7 @@
       "title": "Ongoing Maintenance & Support Prompt",
       "intent": "Maintain applications through health checks, incidents, diagnostic history, security, dependency vulnerability and unused-package reviews, recovery, updates and costs. Assess potential data incidents, escalation, notification decisions and safe resumption. Check post-launch search, analytics and monitoring and verify authorised repairs.",
       "file": "prompts/10-operations-resource-efficiency/10.2-ongoing-maintenance-and-support.md",
-      "git_blob_sha": "9c5e335eed325178d33c7a4f5c26001eaf037512",
+      "git_blob_sha": "7ccc4140b1203645267f565d8398322fac821b87",
       "optional_external_sources": [
         "R021",
         "R002",

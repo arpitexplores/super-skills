@@ -9,6 +9,12 @@ Use the relevant sections for a writing decision, after the owning workflow. Giv
 - If a timely reference matters, verify its original meaning, audience, market, age, rights and fit. Sample different treatments, including ordinary examples and failures where accessible. Separate ads from organic work. Borrow the technique without copying a distinctive line. A current trend can still be wrong for this project.
 - Select the opening that the asset can fulfil. A visual action, sound with a visible equivalent or direct fact can do the whole job. For a correction, closure, sensitive situation or urgent instruction, give the material fact and remedy promptly. Avoid forced suspense, outrage and generic attention commands.
 
+### Learn from references
+
+When the brief includes examples, check what you can actually see and hear. Compare the opening, order of discoveries, proof, pace, sound and payoff where relevant. Which choice serves this audience? Look for a counterexample or a reason it might fail here. Views alone cannot tell you what worked. If a clip is unavailable, state what the supplied notes establish and leave the rest open.
+
+Borrow a technique, then build a fresh treatment from the user's facts, footage, language and preferences. Check for distinctive wording, sequences or visuals that still follow the original too closely. Leave out the creator's promotion unless the brief independently calls for a relevant, supported action. No fixed sample size or research tool is needed.
+
 ## Opening menu
 
 Choose by what the reader needs. When alternatives help, vary the underlying appeal or first shot. Three versions of the same question rarely test three ideas.
@@ -36,6 +42,25 @@ Choose by what the reader needs. When alternatives help, vary the underlying app
 | Participation | “Which stop on this map needs a bench?” | How to respond and what happens to suggestions |
 | Invitation | “Beginner workshop, six places in total, materials included.” | Date, price, real availability and working action |
 
+### Adapt a starting line
+
+If a template helps, connect a concrete action with a result the piece can show. In a story this might be a choice and what changed afterwards. The blanks can also be a number, clue, phrase or limitation. Use the audience's language, the actual product or experience and the speaker's voice. Skip the formula when a direct fact or first shot works better.
+
+| Possible starting point | Fictional example |
+| --- | --- |
+| Check [detail] before [commitment] | “Before ordering a sofa, measure the turn at the top of the stairs.” |
+| Fix [number] issues before [milestone] | “Two sound problems to fix before your first interview.” |
+| Explain what [visible clue] might mean | “See the light under the door? That could explain the draught.” |
+| Reconsider [label] for [experience] | “I called it writer’s block. I hadn’t decided who I was writing to.” |
+| When [idea or resource] runs short | “Nothing to film today? What did your last customer ask?” |
+| Show how [change] helped achieve [result] | “I moved one lamp and the lettering on the mug came into view.” |
+| Suggest [words] to encourage [response] | “For more specific feedback, try asking ‘Where did you lose interest?’” |
+| Make [result] with one [resource] | “Fold a phone stand from a single piece of card.” |
+| Weigh [expense] against [alternative] | “Need a drill for one shelf? Check your local tool library before buying.” |
+| Offer wording for [situation] | “What can you say when a client asks for a third revision?” |
+
+Give the promised checks, demonstration, trade-offs or usable words in the piece. Avoid invented experiences and guaranteed reactions. Return finished copy without placeholders unless asked for a template.
+
 ## Build the middle and ending
 
 Choose the shortest structure that pays off the opening. Use a real event for personal experience. If it is missing, request the turning point, offer an outline or clearly label fiction. Never invent a client result, memory, quotation, local presence or scarcity.
@@ -56,6 +81,8 @@ Choose the opening from a plausible audience need. Recognition can help someone 
 
 A curiosity gap is the missing piece someone wants to understand. An open loop deliberately delays the answer. Give enough context to judge relevance, show progress, and resolve the main promise in the piece. Let a sequel answer a new question. If the opening gives the result away, the method may be the reason to stay.
 
+One answer can raise the next useful question within the same piece. For example, a cake looks crooked in a photo. Show the level stand. Why do even the shelves slope? Reveal the slipped tripod leg and show the corrected shot. A clue can do the work of a spoken question. Cut empty teases and stop when the viewer has the answer.
+
 Edit for understanding. Remove repeated setup. Hold the decisive action long enough to follow. A pattern interrupt can switch from a claim to evidence, a wide shot to a detail or speech to a useful pause. Keep continuity and skip distracting changes. Check the result at normal speed with and without sound. Provide readable subtitles and a meaningful alternative for essential visual or audio information. Avoid a fixed cutting interval.
 
 For example, show two prints of the same drawing. “Why did the fine lines disappear?” Cut directly to a close-up of the paper texture and compare two papers under the same conditions. Let viewers inspect the lines. Only attribute the difference to paper if other factors were controlled. For a lesson, the caption could say “Print one small detail before committing to a full sheet.” For a booking brief, use a verified date and route. For an announcement, lead with the fact. A short viewing time after a useful answer can be success.
@@ -75,6 +102,8 @@ Decide what the person needs before choosing the format. Familiarity and intent 
 | Product selection | Catalogue, dynamic delivery | Check product data, eligibility, links, prices, stock and what changes automatically. |
 
 These choices can overlap. Verify the proposed combination in the current market, account and objective. A founder demo can be a Reel or a step-by-step carousel. Paid reuse needs its own creator, asset and music permissions. An organic post is not evidence of paid performance. For useful variants change the appeal or proof. For a fair test keep the objective, audience, offer, distribution and window comparable, and name the main change.
+
+If several pieces cover one offer, give each a distinct audience question. For a class, show what a beginner can make, demonstrate the hardest step for someone unsure of their skill, or give the confirmed fee and booking route to someone ready to attend. Use humour or a creator's explanation only if it fits. One image may be enough. No required sequence, ratio or discount.
 
 ## Give every surface a job
 
