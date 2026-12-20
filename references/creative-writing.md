@@ -17,6 +17,8 @@ If a clip shows a lamp moving and lettering appearing on a mug, “Slide the lig
 
 ### Learn from references
 
+When a reference supplies a neat ending, check that the speaker's own evidence supports it. A repaired instrument playing again establishes the sound returned. It cannot establish that the owner had nearly given up, paid nothing or made no other adjustments. A true story can end with the sound itself.
+
 When the brief includes examples, check what you can actually see and hear. Compare the opening, order of discoveries, proof, pace, sound and payoff where relevant. Which choice serves this audience? Look for a counterexample or a reason it might fail here. Views alone cannot tell you what worked. If a clip is unavailable, state what the supplied notes establish and leave the rest open.
 
 Borrow a technique, then build a fresh treatment from the user's facts, footage, language and preferences. Check for distinctive wording, sequences or visuals that still follow the original too closely. Leave out the creator's promotion unless the brief independently calls for a relevant, supported action. No fixed sample size or research tool is needed.

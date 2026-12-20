@@ -506,7 +506,7 @@
       "title": "Cross-Platform Social Content & Repurposing Prompt",
       "intent": "Write organic Instagram captions, Stories, Reel scripts and cross-platform posts for TikTok, Facebook, X and YouTube Shorts. Adapt openings, style, content mix and calendars to the project. Preserve dedicated LinkedIn and Reddit ownership.",
       "file": "prompts/08-marketing-growth/8.20-cross-platform-social-content-and-repurposing.md",
-      "git_blob_sha": "6d683b1ffc3658442e73cb21d26ddd63d67b44f9",
+      "git_blob_sha": "64b37994ca89b6136455750924d59e537808e814",
       "optional_external_sources": [
         "R020",
         "R008"
