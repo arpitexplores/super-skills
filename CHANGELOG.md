@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.3.0
+
+- Check that a fix preserves other valid behaviour, including earlier fixes affected by later edits. Derive tests from real journeys, dependencies and failure paths.
+- Choose affordable browser and device tests that can support the claim. Separate simulated results, actual hardware runs and untested paths.
+- Check project setup and required settings without imposing a file layout. Diagnose slow interactions and verify that rapid edits settle correctly.
+- Review applicable launch disclosures, complaints routes, fees, tracking choices and account deletion against actual behaviour.
+- Connect audience intent to the story, pacing, caption, ad format and destination. Recheck rights for paid use.
+- Research credible discovery channels for the actual market and distinguish search evidence from business outcomes. Both editions retain 54 workflows.
+
 ## 3.2.0
 
 - Plan and verify responsive websites, web platforms and installed apps across browsers, window sizes, assistive technology and devices. Distinguish simulation from hardware evidence and check upgrades, interruptions and recovery.

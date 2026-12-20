@@ -6,7 +6,7 @@
 
 Super Skills is an open-source **Agent Skill for OpenAI Codex, Claude Code and Google Antigravity**. Choose one folder or add task shortcuts without a plugin. Both options give you [54 reusable workflows across 12 categories](CATALOGUE.md), covering software development, design, testing, SEO, AI search visibility, product analytics, marketing, technology stack selection and business operations.
 
-Describe the result you want. For example, ask your agent to review a booking site before launch. Super Skills guides it through the relevant checks, separates verified results from open risks and flags anything that needs your approval. You can use the same skill to estimate the project, design the booking flow or write the website copy.
+Describe the result you want. For example, ask your agent to fix duplicate bookings while preserving valid repeat visits. Super Skills helps it plan regression tests, check the booking flow on relevant devices and explain what remains unverified. You can also review launch requirements, plan paid and organic content or research where customers discover your brand.
 
 [Get started](#get-started) · [Installation](#installation) · [Example requests](#example-requests) · [FAQs](#frequently-asked-questions) · [Compatibility](#compatibility-and-troubleshooting) · [Updates and rollback](#updates-and-rollback)
 

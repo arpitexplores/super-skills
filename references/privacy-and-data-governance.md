@@ -22,6 +22,15 @@ Check the actual service tier, regions, onward processors, access for support or
 3. For each affected copy, distinguish confirmed action, pending work, failure and justified retention. Record verification, permitted use, restriction, review or expiry and owner for exceptions. Where delayed removal is permitted, keep residual copies beyond ordinary use. Reapply changes before reimport, replay or restore can expose older data. Check affected journeys and processor responses.
 4. Distinguish receipt, a response due to the person and completion of downstream work. Use accurate wording for partial results, limitations and follow-up. Track remaining actions after responding. Keep the minimum protected evidence in the existing case system. Do not send a response without authority.
 
+## Launch checks for the actual market
+
+Use the existing release record. Screen the markets served, parties, product, ages, payment model, data flows and distribution channels at planning and when any changes. Check current official sources, effective dates and exceptions. Assign the decision and verification owner. Identify the smallest unresolved scope, consequence, options and next decision. Never assume a checkbox, dedicated page or public home address is universally needed.
+
+- **Public promises.** Verify the relevant legal entity, required address, support and complaints route, any designated grievance role, escalation and deadlines. Check approved terms, privacy and cookie information, delivery, cancellation and refund details where the user decides. Match actual prices and mandatory fees to the first offer, final charge and renewal.
+- **Data and choices.** Inspect forms, analytics, pixels, embeds, mobile SDKs, APIs, logs and onward transfers against notices and store disclosures. Check minimum data, appropriate age safeguards and parental permission before collection where required. Test refusal and withdrawal with clean and returning states. Declining optional marketing should leave the requested service available. Check unsubscribe through queued messages and later imports.
+- **Exit.** Test accessible rights requests. Separate closing an account, erasing data and cancelling billing. Check current store-specific requirements for in-app initiation and external web routes, then verify downstream effects and any justified retention. Use synthetic accounts in an authorised environment.
+- **Access and rights.** Exercise the complete path including refusal, errors and recovery with keyboard, focus, contrast and appropriate image alternatives. Check licences for the actual images and fonts, including commercial use, attribution and web versus app embedding. Identify missing evidence. Passing a few automated checks cannot establish full compliance.
+
 ## Assess an incident in parallel with recovery
 
 Involve the responsible incident and privacy leads promptly when personal information may have been exposed, lost, altered or unavailable. Preserve the first signal, when each party became aware, later determinations, time zones, affected people and data, possible harm, containment and uncertainty. Protect the evidence.

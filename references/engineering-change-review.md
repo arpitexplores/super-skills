@@ -16,6 +16,30 @@ Separate the observed symptom from the proposed cause. Pick the smallest observa
 
 Keep the original failure. Compare the same input, revision and conditions while varying the suspected factor, such as ordering, time, concurrency or shared state. For a live incident prioritise authorised containment. If direct reproduction would repeat a harmful effect, use existing evidence, an isolated replay or an independent invariant. State what the evidence supports and what would change the conclusion. A simulated failure cannot establish a live cause on its own.
 
+## Design scenarios from actual use
+
+1. Start with the decision and what the request permits. A plan gives cases. For authorised testing, check prerequisites and run the available safe tests. Confirm the correct build, accounts and isolated stores before writes. Do not repair during verification alone.
+2. Trace both directions. Match promised outcomes and support reports to entry points, state transitions, shared components, storage, background triggers and external services. Look for paths missing from the documentation and promises with no working path. Keep conflicting rules open while testing independent behaviour.
+3. For each critical rule name the actor, starting state, trigger, expected visible and durable outcome, later effects, and what must never happen. Get the expectation from a requirement, approved example or independent rule. A test that copies the implementation may repeat its error.
+4. Select cases by failure mechanism. Explicitly include rare high-impact combinations. Sample ordinary variations that exercise equivalent behaviour. Give exploratory testing a question and stopping point. Preserve a short reproducer for discoveries.
+
+| What might fail | Cases worth trying | Evidence to inspect |
+| --- | --- | --- |
+| Limit, eligibility or permission | Either side of a boundary, exact limit, revoked role during the task | Allowed result, useful refusal and absence of forbidden effects |
+| State or order | First, repeat, cancelled, interrupted and resumed action, later event arriving first | One valid transition, stored history and another user's view |
+| Shared capacity | Overlap two actors, reverse their order, retry after a lost reply | Capacity invariant, each actor's outcome and downstream effects |
+| Service handoff | Valid response, delay, malformed reply, partial completion and redelivery | Contract, persistent work, reconciliation and actual recipient outcome |
+| Shared interface | Empty and crowded states, alternate input, resizing or upgrade mid-task | Content, focus, saved work and recovery across consumers |
+
+Choose the cheapest check that can expose each fault. Combine focused logic tests with contracts and real integration boundaries where warranted. Trace a critical journey end to end. Skip irrelevant layers. Mark what a substitute cannot prove. When scale matters, add realistic peak, sustained and recovery conditions within agreed limits.
+
+## Change protection
+
+- Define the smallest intended difference and the behaviours to preserve. Include shared configuration, generated assets, saved data, flags, cached clients, delayed jobs and other roles where affected. Check the actual starting revision and pending work. Reuse current evidence, otherwise take a focused baseline when safe. Do not revert someone else's work to manufacture a baseline.
+- Pair the failing example with a valid neighbouring case. If repeat enrolment in the same class is forbidden, also try the same person in a different class. Check the right confirmation and stored effects for both. Where replay is unsafe, use an isolated substitute or trace and disclose the gap.
+- Compare equivalent conditions. Distinguish a pre-existing failure, new failure, intermittent result, missing test and changed requirement. Inspect assertions and skips. For a material rule try a known bad result in an isolated fixture. Preserve the original visual reference, review intentional changes against an independent expectation and compare again without update mode.
+- Recheck the cumulative change after later fixes, merges, dependency updates or configuration changes. Refresh affected earlier passes on the exact final build. If two changes pass alone but fail together, investigate the combination. Record the requested outcome and protected outcomes separately. Withhold only conclusions that lack evidence. For a narrow change keep this to a focused check.
+
 ## Choose and verify tests
 
 - Start with the smallest credible set covering the changed contract, its consumers and consequences. Expand for shared configuration, generated artefacts, schema changes, uncertain dependencies or conflicting results. Follow actual project requirements for broader checks.

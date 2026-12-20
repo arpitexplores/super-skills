@@ -11,6 +11,12 @@ Use the requested outcome to choose the measure. For awareness distinguish relev
 
 Example: one post reached 5,000 accounts and brought 10 qualified trials. Another reached 2,000 and brought 8. The first brought more trials, the second yielded 4 per thousand reached versus 2. If the second opens with a logo before the demonstration, try opening on the action. Keep the offer and audience comparable. Check both totals and rates after equal qualification time. An observational result cannot establish what caused the difference.
 
+### Check the interpretation before changing the creative
+
+Inspect the actual point of confusion or loss where evidence allows. A spike can reflect replay to understand an unclear instruction. A quick exit after an answer can be success. Check whether someone could repeat the decisive step. Do not infer a timestamp from aggregate views. Separate organic from boosted exposure where possible. Mark mixed data explicitly.
+
+Define who could enter, where entry was allowed, the next expected step, time to respond and what counts as a qualified outcome. Someone seeking support may have no reason to buy. Compare 2 eligible enquiries from 24 forms with 4 from 9. The second produced more eligible enquiries and a higher observed proportion. Without comparable spend, lead maturity and sales outcomes, neither profitability nor incremental effect is established. Check the working destination and follow-up before rewriting the message or increasing spend.
+
 ## Campaign evidence
 
 Read the **complete Master 8.18** first for business-wide marketing decisions. Use complete 2.2 for a substantive pricing/market validation task or complete 2.3 for product cohorts and retention where relevant. This reference supplies a narrow worked acceptance example, not another required framework or a tool.

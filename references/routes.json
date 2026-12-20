@@ -59,7 +59,7 @@
       "title": "AI Product Development Prompt",
       "intent": "Choose a technology stack for a new or existing product. Define product foundations, architecture, technical acceptance, security and safe releases. Audit six documentation functions across existing authoritative sources, check them against code and tests, and verify continuity for a fresh AI assistant session without requiring six separate files.",
       "file": "prompts/02-product-planning-architecture/2.1-ai-product-development.md",
-      "git_blob_sha": "d4b59c2b50656307bd7695fbcf5838b1b55a27ab",
+      "git_blob_sha": "2255b45a3c53a43ac4c2f49ae9840a5861e2f5a3",
       "optional_external_sources": [
         "R003",
         "R021",
@@ -152,7 +152,7 @@
       "title": "Backend, Database & API Integration Engineering Prompt",
       "intent": "Implement and verify backend data, APIs, migrations, jobs and integrations, including server-side form validation, parameterised queries and safe file uploads. Diagnose slow requests using elapsed time by phase and database call counts. Scope traceable errors and attributable admin or business history as needed. Verify authoritative job status, cancellation and recovery without duplicate effects. Estimate paid retries across callers, workers and SDKs.",
       "file": "prompts/04-engineering-ai-agents/4.3-backend-database-and-api-integration-engineering.md",
-      "git_blob_sha": "3d9a8bc1e64a46fa90c3fe05898d21c828e75345",
+      "git_blob_sha": "cda752eea762d305a20d26374ce44ac47d63c014",
       "optional_external_sources": [
         "R003",
         "R028",
@@ -166,7 +166,7 @@
       "title": "Payments, Subscription Billing & Digital Product Fulfilment Engineering Prompt",
       "intent": "Implement checkout, subscriptions, refunds, digital fulfilment and entitlements with verified provider events, recovery and attributable financial or access changes.",
       "file": "prompts/04-engineering-ai-agents/4.4-payments-subscription-billing-and-digital-product-fulfilment-engineering.md",
-      "git_blob_sha": "7eb58cfa740f4396fbb2a48a78e984df6b4f113f",
+      "git_blob_sha": "ba416779ea35dff4a3b5fd547b00979d458fe087",
       "optional_external_sources": [
         "R028",
         "R021"
@@ -177,7 +177,7 @@
       "title": "Full-Stack Feature Development & Refactoring Prompt",
       "intent": "Own full-stack SaaS feature implementation and refactoring across application layers, contracts, migrations, UI state, integrated tests and acceptance. Verify authoritative job status, cancellation and recovery without duplicate effects. Review application code, diagnose bugs and assess technical debt and refactoring, including hidden consumers and compatibility.",
       "file": "prompts/04-engineering-ai-agents/4.5-full-stack-feature-development-and-refactoring.md",
-      "git_blob_sha": "7322f80049dd821da5120d8daa5da96fe81b7a01",
+      "git_blob_sha": "1514a65a5f570998e7cd8eedaa5f4f5a37224a38",
       "optional_external_sources": [
         "R003",
         "R028",
@@ -222,7 +222,7 @@
       "title": "Project Testing and Quality Assurance Prompt",
       "intent": "Plan and verify responsive and device testing across browsers, tablets, desktop, iOS, Android, hybrid and installed web apps. Test functionality, device transitions, upgrades, security, scalability and independent design or editorial acceptance. Verify routes/templates, navigation/footer links, buttons, forms, placeholder copy, mobile menus, overflow, imagery and asynchronous status/retry/cancellation effects. Report untested and failed mandatory criteria. Choose tests by risk, investigate intermittent failures and verify reduced test selection.",
       "file": "prompts/05-testing-quality-assurance/5.1-project-testing-and-quality-assurance.md",
-      "git_blob_sha": "1953d1d2413e296a31045fe621df0f53127db5e3",
+      "git_blob_sha": "9fd53e30e7f19b40f1db93c19ee3abe19b34753e",
       "optional_external_sources": [
         "R002",
         "R021",
@@ -259,7 +259,7 @@
       "title": "SEO and AEO Audit Prompt",
       "intent": "Read-only multi-platform SEO/AEO audit, AI search visibility and missing recommendations, organic traffic diagnosis and search reporting. Assess mentions, citations and evidence. Required llms.txt, matching FAQs and numerical keyword checks for audits, including local and ecommerce sites.",
       "file": "prompts/07-seo-search-visibility/7.1-seo-and-aeo-audit.md",
-      "git_blob_sha": "0aae270f379c29c8f8b59fb62279fd5d8a0bc5d3",
+      "git_blob_sha": "d72b25b6d81d24f354fd7869aa692af2104b77db",
       "optional_external_sources": [
         "R029",
         "R002",
@@ -395,7 +395,7 @@
       "title": "Audience Journey & Sales Funnel Strategy Prompt",
       "intent": "Choose a credible conversion journey for the audience and offer, including pilot validation, direct or nurtured routes, buyer and participant roles, parallel delivery planning, and outcomes beyond lead volume.",
       "file": "prompts/08-marketing-growth/8.10-audience-journey-and-sales-funnel-strategy.md",
-      "git_blob_sha": "8305496114facc8eef8fd55f346dc34b1bfd2edb",
+      "git_blob_sha": "e81088d79da2e2cee3fec08dea408c4929fdf85d",
       "optional_external_sources": [
         "R008"
       ]
@@ -484,7 +484,7 @@
       "title": "Complete Marketing Strategy, Go-to-Market Planning & Execution Roadmap Prompt",
       "intent": "Plan a marketing campaign or go-to-market strategy across channels, offers, budgets, capacity, delivery, follow-up and measurement. Keep planning, publication and spend decisions separate.",
       "file": "prompts/08-marketing-growth/8.18-complete-marketing-strategy-go-to-market-planning-and-execution-roadmap.md",
-      "git_blob_sha": "1f58af8341cdaaaf0daa99c0a02eb84925753beb",
+      "git_blob_sha": "68b34c2c693eb3aa8d918d45ba0469badb9f248a",
       "optional_external_sources": [
         "R008",
         "R020",
@@ -496,7 +496,7 @@
       "title": "Multi-Platform Paid Advertising Strategy, Operations & Measurement Prompt",
       "intent": "Independently assess, audit, plan, implement when authorised and optimise Google, Meta, LinkedIn and other applicable paid campaigns. Verifies suitability, platform rules, consent, conversion quality, budgets and actual account evidence; Reddit specialist 8.2 remains separate.",
       "file": "prompts/08-marketing-growth/8.19-multi-platform-paid-advertising-strategy-operations-and-measurement.md",
-      "git_blob_sha": "0ee8ce1c728d429e150bf6b33884814259a04006",
+      "git_blob_sha": "d23bd791130f552d7cd8d9962ef7f6c8683aee44",
       "optional_external_sources": [
         "R008"
       ]
@@ -506,7 +506,7 @@
       "title": "Cross-Platform Social Content & Repurposing Prompt",
       "intent": "Write organic Instagram captions, Stories, Reel scripts and cross-platform posts for TikTok, Facebook, X and YouTube Shorts. Adapt openings, style, content mix and calendars to the project. Preserve dedicated LinkedIn and Reddit ownership.",
       "file": "prompts/08-marketing-growth/8.20-cross-platform-social-content-and-repurposing.md",
-      "git_blob_sha": "1770492988c6ba2e8c45bac1ee0d41dbb80e348c",
+      "git_blob_sha": "1f9db5bebb1ee6f3399823ecb56208e792732923",
       "optional_external_sources": [
         "R020",
         "R008"
@@ -529,7 +529,7 @@
       "title": "Production Launch Readiness & Deployment Prompt",
       "intent": "Review release readiness across security, recovery, SEO, performance, integrations and monitoring. Before authorised website launches, verify metadata, favicon, copyright, placeholders, contact/footer links, buttons, responsive navigation, image optimisation, forms and recovery states. Deploy only with approval and verify actual live outcomes.",
       "file": "prompts/09-deployment-client-handover/9.1-production-launch-readiness-and-deployment.md",
-      "git_blob_sha": "ef388e464156c2ebefeb335754a1bd43f342e953",
+      "git_blob_sha": "6c533c8733af3cb53f2916a9578be4de7d9323a0",
       "optional_external_sources": [
         "R021",
         "R002",

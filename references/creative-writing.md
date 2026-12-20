@@ -50,6 +50,32 @@ Choose the shortest structure that pays off the opening. Use a real event for pe
 - **Community story.** Ask, listen with permission, report patterns and show what changed. A voluntary poll represents respondents only.
 - **Series.** Use a recurring premise, a complete useful result in each part and an optional next question. Make each episode work for newcomers.
 
+## Sustain attention and resolve the question
+
+Choose the opening from a plausible audience need. Recognition can help someone with a familiar problem. A demonstration can answer doubt, a fair comparison can clarify a choice and a visible first success can offer reassurance. Use a direct answer for urgent help. Avoid manufacturing anxiety or delaying a fee, safety fact or essential condition for suspense.
+
+A curiosity gap is the missing piece someone wants to understand. An open loop deliberately delays the answer. Give enough context to judge relevance, show progress, and resolve the main promise in the piece. Let a sequel answer a new question. If the opening gives the result away, the method may be the reason to stay.
+
+Edit for understanding. Remove repeated setup. Hold the decisive action long enough to follow. A pattern interrupt can switch from a claim to evidence, a wide shot to a detail or speech to a useful pause. Keep continuity and skip distracting changes. Check the result at normal speed with and without sound. Provide readable subtitles and a meaningful alternative for essential visual or audio information. Avoid a fixed cutting interval.
+
+For example, show two prints of the same drawing. “Why did the fine lines disappear?” Cut directly to a close-up of the paper texture and compare two papers under the same conditions. Let viewers inspect the lines. Only attribute the difference to paper if other factors were controlled. For a lesson, the caption could say “Print one small detail before committing to a full sheet.” For a booking brief, use a verified date and route. For an announcement, lead with the fact. A short viewing time after a useful answer can be success.
+
+## Choose creative formats for organic and paid work
+
+Decide what the person needs before choosing the format. Familiarity and intent can differ. A newcomer asking about delivery today needs conditions and availability. A returning customer might only need a repair demonstration. Do not force every post towards a sale.
+
+| Decision | Options to combine when useful | Check |
+| --- | --- | --- |
+| Presentation | Image, video, carousel, collection | Is one view, movement, a sequence or a shoppable range helpful? |
+| Surface | Feed, Stories, Reels or another eligible placement | Check current format support, framing, audio rights, captions and accessible action. |
+| Voice and proof | Founder, user-generated content, testimonial, review | Verify experience, permission, commercial relationship and disclosure. Never invent a customer. |
+| Treatment | Before and after, meme, educational explanation, demo, unboxing | Match the evidence, audience, brand and applicable category restrictions. |
+| Timing | Offer, countdown | Verify terms, dates, time zone, availability and expiry. |
+| Response | Poll, lead form, direct destination or no request | Confirm what happens next, data use and follow-up capacity. |
+| Product selection | Catalogue, dynamic delivery | Check product data, eligibility, links, prices, stock and what changes automatically. |
+
+These choices can overlap. Verify the proposed combination in the current market, account and objective. A founder demo can be a Reel or a step-by-step carousel. Paid reuse needs its own creator, asset and music permissions. An organic post is not evidence of paid performance. For useful variants change the appeal or proof. For a fair test keep the objective, audience, offer, distribution and window comparable, and name the main change.
+
 ## Give every surface a job
 
 For a beginner denim class, imagine a verified £18 fee including materials, River Hall on 8 May, hand sewing, a profile booking link and instructions to bring clean torn jeans. These are illustrative details only.

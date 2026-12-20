@@ -57,8 +57,8 @@ Compare the scope of plausible entries in `references/routes.json` against the r
 | Organic publishing plan, account queues, scheduling, publication or status checks | 8.21 | 8.20 editorial calendar and drafting |
 | Content results, creative diagnosis, comparing hooks and what to test next | 8.9 | 8.16 audience research or 2.3 product retention |
 | Multi-platform paid media budget, audience, measurement | 8.19 | 8.21 organic publishing |
-| Marketing strategy, campaign execution plan and roadmap | 8.18 | 8.10 one funnel or 8.20 finished social copy |
-| Conversion journey, funnel stages and follow-up strategy | 8.10 | 8.18 whole programme or 8.13 one page |
+| Marketing strategy, campaign execution plan, roadmap or shortlist of brand discovery opportunities | 8.18 | 8.10 one funnel or 8.20 finished social copy |
+| Conversion journey, audience intent, funnel stages and follow-up strategy | 8.10 | 8.18 whole programme or 8.13 one page |
 | Webinar outline, teaching sequence and presenter script | 8.11 | 11.2 producing the film |
 | Lead magnet, gating and delivery strategy | 8.12 | 8.13 sign-up page or 6.2 email consent |
 | Competitive product review to inform product or pricing decisions | 2.2 | 8.6 positioning copy; 8.18 go-to-market strategy |
@@ -88,7 +88,7 @@ Compare the scope of plausible entries in `references/routes.json` against the r
 | Diagnose live incidents and ongoing support | 10.2 | 9.1 launch verification |
 | Application authentication, threat modelling, tenant isolation | 4.2 | 9.4 cloud provider configuration |
 | Privacy or data governance review, tracking permissions, supplier data use or individual rights requests | 4.2 | 1.3 contract terms, 6.2 email consent, 10.2 active incident |
-| Independent acceptance tests, device and responsive QA, browser and installed app coverage, test selection or intermittent failures | 5.1 | 3.1 design and repair, 9.4 pipeline implementation |
+| Independent acceptance tests, scenario design, regression testing, device and responsive QA, browser and installed app coverage, test selection or intermittent failures | 5.1 | 3.1 design and repair, 9.4 pipeline implementation |
 
 ## Conditional references
 
@@ -125,6 +125,8 @@ For material forecasts, profitability or choice of investment in a project, use 
 For a substantive competitive product review, read complete 2.2 and then complete `references/competitive-review-acceptance.md`. Reuse the evidence in later roadmap and go-to-market work without repeating the comparison.
 
 For one creative idea adapted across channels, preserve the verified promise and give each surface its own job. Use `references/creative-writing.md` with the selected owner for opening, story and script decisions. Preserve specialist responsibilities for creator ads (8.3), website copy (8.17), landing pages (8.13), webinars (8.11), email (6.2), graphics (11.1) and finished films (11.2). A caption or script does not require rendering. For organic Instagram choices use `references/instagram-organic.md` with 8.20, or with 8.9 for interpreting results. Route by the requested decision even if another shortcut suggested the topic. A performance review can include one concrete rewrite without starting a campaign.
+
+For a marketing shortlist use 8.18 and the discovery section of `references/seo-url-acceptance.md`. For an audit of actual search visibility use 7.1. Choose 8.10 for the customer journey, 8.19 for paid placement and 8.20 for organic copy. For creative choices use the relevant sections of `references/creative-writing.md`. Keep publishing separate.
 
 For business-wide marketing strategy, read **complete 8.18** first. When customer records are repeated, evidence conflicts, marketing outcomes are double-attributed or pilot traffic is too low for causal claims, consult `references/marketing-evidence-experiment-acceptance.md`. It gives an optional small synthetic acceptance example, not a mandatory framework or account access.
 
