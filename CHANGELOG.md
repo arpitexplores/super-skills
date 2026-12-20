@@ -2,6 +2,7 @@
 
 ## 3.4.0
 
+- Direct how characters move and share an object, match lighting and artwork to footage, and compare commercial openings against the same product evidence.
 - Rehearse a reveal with timed sketches, direct physical interactions, protect one-take product shots and check that a music change keeps the important sounds.
 - Preserve what works in creative revisions, check that the subject stays clear through movement and weigh gains against losses before choosing a version. Support a fresh direction when requested.
 - Compare story ideas, rehearse dialogue, stage reveals and direct movement around what viewers need to see. Check real reading time and separate a first impression from evidence of understanding.

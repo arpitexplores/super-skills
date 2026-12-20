@@ -43,6 +43,12 @@ For a sound that signals a result, anchor it to confirmation. Suppose the press 
 
 ### Worked comparisons for moving pictures
 
+**A tray nearly dropped.** The receiver looks away. The courier stops short, plants a foot and draws the tray back. The receiver turns and takes the weight before the courier lets go. Watch the tray rim through the exchange, including when a sleeve hides a hand. If the tray jumps, align both grips to the same path. Compare the silent gesture with a version that adds a glance. A rigid tray stays level unless the action calls for a tilt.
+
+**A rotating carton.** First compare a still front view with a move that reveals the opening tab. If only the front photograph exists, stay on it and request a side view if the tab matters. For footage, take a reference in the same light. Let a broad reflection describe the glossy cap without hiding the mark. Track printed artwork on the turning face until it disappears behind a finger. Keep price text independent. Check the moving edge and compare the exported whites and darks with the source on the intended display. If attachment slips, cut to an unobstructed view.
+
+**A bakery film.** With one photo use the real tart and a clear name. If the baker can record a cut, protect the full slice and reveal. Compare opening on the whole tart with opening on its centre. Return to the same sequence with the same music and closing card. Check whether viewers identify the filling and the bakery. Avoid implying the whole tart is sold for the slice price.
+
 **Attention during a pour.** Start with the empty cup. Let the pour lead while the wordmark stays still. Settle the label after the surface stops rising. Compare a restrained marker against the same action without it. Avoid a moving scale that implies measured quantities without evidence. If the pour is the only take, protect the unbroken view. Never add an invented sound to sell a texture.
 
 **A returning sound.** Establish a workshop with distant room sound, a small winding click and two notes. When the mechanism jams, leave the room audible and interrupt the phrase. Let the repaired mechanism finish it. Try the click without music and then a quieter passage. Distinguish a fictional effect from a genuine demonstration. Make the outcome visible when muted.
