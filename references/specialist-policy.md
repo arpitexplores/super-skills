@@ -47,7 +47,7 @@ Use with 11.2 for video, 8.4 for a creator advert and 11.3 for standalone audio.
 | Source material | Ask for an authorised original or export. For permitted retrieval from a supported source, consider [yt-dlp](https://github.com/yt-dlp/yt-dlp). | Use accessible playback. Never bypass restrictions or infer speech from a post. |
 | Batch checks or conversion | [ffprobe](https://ffmpeg.org/ffprobe.html) inspects streams. [FFmpeg](https://ffmpeg.org/ffmpeg.html) can convert files and measure audio. Consider the R040 helper only for repeated operations that need a consistent process. | Use editor properties, meters and playback. Avoid duplicate wrappers. Check the specific operation's stability and preserve the original. |
 | Timed multilingual speech | R039 OpenAI Whisper for local transcription when volume or confidentiality warrants it. | Transcribe audible excerpts manually. Label a caption extract separately. Check speech, language changes, names, amounts, conditions and gaps. |
-| Repeated motion templates | R041 HyperFrames for an existing HTML design or R042 Remotion for React components and data-driven variants. | Duplicate an approved timeline or supply an editable plan. Check rendering terms even when another skill calls the renderer. |
+| Short browser animation or repeated templates | Prefer R041 HyperFrames when it meets the brief. Consider R042 Remotion for a concrete advantage such as reusing React components in an interactive preview. Both can handle changing offers. | Duplicate an approved timeline or supply an editable plan. Check rendering terms even when another skill calls the renderer. |
 | A particular visual or sound effect | R043 Barty-Bart for timed supporting shots, subject separation or sound. R044 iart.ai for animated type or diagrams. | Try a native overlay or a clean cut. Use a relevant technique without installing a collection. For changing viewpoints consider a true 3D scene and a separate export path. |
 | Frequent presenter edits | R045 Ghost Editor only where the assistant, hardware, language and permitted setup fit. | Select takes and check reframing manually. Exclude publishing links and cloud checks unless separately authorised. |
 
@@ -80,7 +80,7 @@ Approval to inspect, recommend or use an already installed specialist is **not**
 | Selected marketing, CRO or copy methods | R008 MarketingSkills, R020 Social Media Skills |
 | Social account publication | R019 Upload Post API, only with approved connection and current platform support |
 | Graphic art direction | R018 World Class Graphic Director, **licence not cleared for copying** |
-| Video analysis and production | R013 Rea Video, R014 Brag, R023 Cinetic |
+| Video analysis and production | R013 Rea Video for shot evidence with uncertainty, R014 Brag for product storyboards, R023 Cinetic for direction and timing. Check the edition. Studio direction guides can inform the existing renderer. Earlier kits and optional utilities have different dependencies. |
 | Edited QA recordings or screen-based product demos | R037 Open Capture when existing recording tools cannot meet the deliverable efficiently |
 | Optional sound effects for audio or video | R022 Earshot, with separate audio rights checks |
 | Paid multi-model generation | R026 inference.sh, only after specific permission and cost assessment |

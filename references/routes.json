@@ -307,7 +307,7 @@
       "title": "UGC Ad Strategy, Concepts & Scripts Prompt",
       "intent": "Use 8.19 for deciding whether to promote existing creator material. Develop UGC advertising strategy, distinct visual and spoken hooks, format choices, audience-relevant proof, memorable brand differentiation, scripts and creative tests linked to business outcomes. Works with human creators, synthetic presenters or hybrid production.",
       "file": "prompts/08-marketing-growth/8.3-ugc-ad-strategy-concepts-and-scripts.md",
-      "git_blob_sha": "6ada8ae771de6f7f1fe9919e05771812e424e75a",
+      "git_blob_sha": "91d0dc59bca4d3b8d2dd102e55cd140c2cc7943a",
       "optional_external_sources": [
         "R008",
         "R018",
@@ -320,7 +320,7 @@
       "title": "AI UGC Ad Production & Quality Control Prompt",
       "intent": "Produce and verify UGC video using genuine footage, AI or hybrid methods chosen for credibility, fidelity and overall production effort. Covers product and creator references, physical interactions, claim-critical shot reviews, final export accessibility, cost-aware repairs, rights and disclosures.",
       "file": "prompts/08-marketing-growth/8.4-ai-ugc-ad-production-and-quality-control.md",
-      "git_blob_sha": "c2f5d5ec5b755152729ccb08e1ffb1817aa04a31",
+      "git_blob_sha": "b17de0c9e2e12987ee8987f8292e59c70fdf3b60",
       "optional_external_sources": [
         "R013",
         "R014",
@@ -390,7 +390,7 @@
       "title": "Content Performance Analysis & Optimisation Prompt",
       "intent": "Analyse content results, compare creative and diagnose social performance. Use 8.19 when the decision is whether to boost, advertise or spend. Check audience, reporting limits and business outcomes. Turn evidence into a specific revision and the next test.",
       "file": "prompts/08-marketing-growth/8.9-content-performance-analysis-and-optimisation.md",
-      "git_blob_sha": "e654d97926ff18d85ac234aa39fb793047713249",
+      "git_blob_sha": "aa45c8d54bf2711e47194a479f1789d40af79fdc",
       "optional_external_sources": [
         "R020",
         "R008",
@@ -513,7 +513,7 @@
       "title": "Cross-Platform Social Content & Repurposing Prompt",
       "intent": "Write organic Instagram captions, Stories, Reel scripts and cross-platform posts for TikTok, Facebook, X and YouTube Shorts. Adapt openings, style, content mix and calendars to the project. Preserve dedicated LinkedIn and Reddit ownership.",
       "file": "prompts/08-marketing-growth/8.20-cross-platform-social-content-and-repurposing.md",
-      "git_blob_sha": "64b37994ca89b6136455750924d59e537808e814",
+      "git_blob_sha": "63d590e656de334cdf097554e7917bfdef1ae8d9",
       "optional_external_sources": [
         "R020",
         "R008"
@@ -617,7 +617,7 @@
       "title": "Graphic Design, Brand Visuals & Editable Creative Assets Prompt",
       "intent": "Own graphic design, visual identity applications and editable social assets, including composition, typography, multi-slide consistency, exact text, print/export checks and delivery QA. Check full composition and placement crops separately.",
       "file": "prompts/11-creative-production/11.1-graphic-design-brand-visuals-and-editable-creative-assets.md",
-      "git_blob_sha": "5b9b7b2feb326a6ad5775217c2722b651f70f24d",
+      "git_blob_sha": "f7a02f9a71a344bdd12752ea4d960bdf6085b533",
       "optional_external_sources": [
         "R018",
         "R020",
@@ -630,7 +630,7 @@
       "title": "Video, Motion & Product Film Production Prompt",
       "intent": "Own non-UGC video, product demos, launch films and motion asset production, including treatment, storyboard, motion graphics, compositing, editing, sound, captions, exports and deliverable QA. Edit presenters, cut long recordings into short videos, reframe speakers and choose video tools. Check music selection authority, timeline and exported playback. Transcribe videos and Reels, separate on-screen text from speech, direct shots and verify timing and sync.",
       "file": "prompts/11-creative-production/11.2-video-motion-and-product-film-production.md",
-      "git_blob_sha": "00b2793fd9f2bed17f39890eec9251723b2bcf30",
+      "git_blob_sha": "b16eb53097d08b1e2d04fc5f0644dc111a2ef478",
       "optional_external_sources": [
         "R013",
         "R014",

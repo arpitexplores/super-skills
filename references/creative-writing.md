@@ -83,6 +83,14 @@ Choose the shortest structure that pays off the opening. Use a real event for pe
 - **Community story.** Ask, listen with permission, report patterns and show what changed. A voluntary poll represents respondents only.
 - **Series.** Use a recurring premise, a complete useful result in each part and an optional next question. Make each episode work for newcomers.
 
+### Rehearse dialogue and find the turning point
+
+Try the lines in the intended language at a natural pace. Mark a read as estimated unless actually timed. Ask what each speaker wants at this moment and what they avoid saying. Cut an explanation if a gesture already reveals it. Keep useful repetition, hesitation, captions and any important condition. A short direct announcement can stand on its own.
+
+In a fictional departure scene one friend wants the other to stay. Instead of explaining their feelings, try “The last bus is in five minutes.” The other puts a second cup on the table. “This one’s still warm.” Try holding on the untouched cup. If the brief needs a definite answer, show the traveller sitting down or picking up the bag.
+
+Test the hinge of the story by leaving it out. A potter keeps throwing away cracked bowls. A bird drinks from one in the yard. The potter places the next cracked bowl under the tap. Without the bird, the final choice is harder to understand. In a true account, use only a documented link. If the reason is unknown, preserve that uncertainty. An observation can end without a lesson.
+
 ## Sustain attention and resolve the question
 
 Choose the opening from a plausible audience need. Recognition can help someone with a familiar problem. A demonstration can answer doubt, a fair comparison can clarify a choice and a visible first success can offer reassurance. Use a direct answer for urgent help. Avoid manufacturing anxiety or delaying a fee, safety fact or essential condition for suspense.
