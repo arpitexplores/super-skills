@@ -78,7 +78,7 @@ These instructions cover local installations of Super Skills for Codex, Antigrav
 
 Use the [latest stable release](https://github.com/arpitexplores/super-skills/releases/latest). Choose one layout per installation.
 
-- **Enhanced** adds 20 task shortcuts alongside `super-skills`. These give the agent more chances to recognise a request and add more names to its skills list. All shortcuts use the same 55 workflows. Use this option if your client can read neighbouring folders.
+- **Enhanced** adds 21 task shortcuts alongside `super-skills`. These give the agent more chances to recognise a request and add more names to its skills list. All shortcuts use the same 55 workflows. Use this option if your client can read neighbouring folders.
 - **Standard** keeps just `super-skills`. Choose this for a shorter skills list, a Git installation or a client that restricts access between folders. Existing installations can stay on this layout.
 
 The table shows the main folder for both layouts.

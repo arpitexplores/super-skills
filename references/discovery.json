@@ -158,13 +158,12 @@
   },
   {
     "name": "create-graphics-and-video-briefs-super-skills",
-    "description": "Plan or produce brand graphics, editable artwork, generated images, motion, video, transcripts, sound design, voice, podcasts, music and audio mixes.",
+    "description": "Plan or produce brand graphics, editable artwork, generated images, motion, video and video transcripts.",
     "workflows": [
       "8.4",
       "8.5",
       "11.1",
-      "11.2",
-      "11.3"
+      "11.2"
     ]
   },
   {
@@ -172,6 +171,13 @@
     "description": "Automate recurring work across apps, sync spreadsheet rows to other tools, prevent duplicates and recover missed changes after retries.",
     "workflows": [
       "12.1"
+    ]
+  },
+  {
+    "name": "sound-design-and-audio-production-super-skills",
+    "description": "Edit recordings, restore podcasts, transcribe speech, direct narration and dubbing, design sound effects or mix music.",
+    "workflows": [
+      "11.3"
     ]
   }
 ]
