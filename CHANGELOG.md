@@ -2,6 +2,7 @@
 
 ## 3.4.0
 
+- Rehearse a reveal with timed sketches, direct physical interactions, protect one-take product shots and check that a music change keeps the important sounds.
 - Preserve what works in creative revisions, check that the subject stays clear through movement and weigh gains against losses before choosing a version. Support a fresh direction when requested.
 - Compare story ideas, rehearse dialogue, stage reveals and direct movement around what viewers need to see. Check real reading time and separate a first impression from evidence of understanding.
 - Turn longer recordings into self-contained clips, edit presenter takes, time graphics and effects to the action, and check the delivered file. Suggest optional production tools only where they help, with an existing-tool alternative and separate installation approval.

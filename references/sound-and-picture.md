@@ -41,6 +41,14 @@ For a hollow voice, compare each microphone alone before combining tracks. For a
 
 For a sound that signals a result, anchor it to confirmation. Suppose the press is at 1.0 seconds, a beat at 1.2 and the result at 1.6. A soft physical tap can acknowledge contact. Reserve the resolving note for 1.6 or omit it if it hides a spoken condition. Compare the plain and scored versions at a similar level. On a delayed, failed or repeated action check that no early or duplicate success is heard. Inspect the encoded onset and tail, then listen in context. Meter readings cannot tell you whether the listener heard the condition.
 
+### Worked comparisons for moving pictures
+
+**Attention during a pour.** Start with the empty cup. Let the pour lead while the wordmark stays still. Settle the label after the surface stops rising. Compare a restrained marker against the same action without it. Avoid a moving scale that implies measured quantities without evidence. If the pour is the only take, protect the unbroken view. Never add an invented sound to sell a texture.
+
+**A returning sound.** Establish a workshop with distant room sound, a small winding click and two notes. When the mechanism jams, leave the room audible and interrupt the phrase. Let the repaired mechanism finish it. Try the click without music and then a quieter passage. Distinguish a fictional effect from a genuine demonstration. Make the outcome visible when muted.
+
+**Replacing a guide score.** A skate lands two seconds in and rolls to a stop near the end. Keep the landing, roll and background separate from guide music when replacement is planned. Include the silence before contact and the full decay. On a copy, mute the guide and check that only the intended material remains. Listen for bleed or duplicated drums in effects and returns. Add the alternative once, then replay the opening, landing and tail in the decoded file at a realistic listening level. Check the sound still fits the action. Restore the approved selection on the intended version. If only a stereo master remains, request the original parts or agree a rebuild before promising a clean swap. Skip extra exports when a final mix is all that is needed.
+
 ## Sync drift and finishing
 
 Check matching visible and audible events in the source, timeline and actual export. Compare a second player when the symptom could be playback-specific.
