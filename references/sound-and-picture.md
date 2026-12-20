@@ -8,6 +8,13 @@ Use the relevant section after the primary workflow. Keep a transcription, a rep
 - Give playable direction. For instance, start close and conversational, pause after the question, let a latch click in the gap and stress the final instruction. A real latch demonstration needs its own sound if the click is evidence. For a fictional door, a performed click and a longer room reflection can suggest a large hall. A clean, quiet cut may work better than either.
 - For a team handoff use a common time origin and identify the cut. Match cue, entry, exit, leading layer, action or word, and what must be heard or read. Clarify whether time is elapsed seconds or frame timecode, including frame rate where applicable. Flag guide tracks for replacement. Confirm the cut before detailed finishing where revisions are costly.
 
+## Presenter edits and motion graphics
+
+- For a long interview, mark candidate in and out points against the recording. Listen before and after them. A clip starting with “It takes ten minutes” may need the earlier question about assembly and the later “after soaking overnight”. Keep the condition in the opening and cover as well. If another extract has a different point, give it its own opening. Skip a clip that only works by hiding context.
+- Prefer an accurate take with a restart over a polished overclaim. Cut the restart where the voice and gesture can join naturally. Retain enough air for a human delivery. A close-up of the step being described can bridge the cut. Avoid unrelated expressions or inserting a result from a different attempt. Follow both moving people and what they point to. Where a narrow crop loses the demonstration, switch views or keep the wide shot with a legible detail alongside.
+- For a narrated comparison, introduce each label when its subject appears and leave both visible for the decision. Use movement to direct attention once. For example, reveal a route name from behind a passing bus, then keep the destination still. Check edges around windows and wheels, captions and the smallest crop. Move the name onto clear space if the effect hides it. Never show a successful result just because a voice or beat anticipates it.
+- For a series, separate fixed design from changing footage, wording, price, dates, language and sound. Try the longest name, a short label, a missing required value and the busiest frame. Hold the incomplete variant. Match each export to its own approved inputs, including narration, and check for stale values from the previous version.
+
 ## Voice, capture and repair
 
 - Test the chosen distance with a loud phrase, quiet ending and difficult consonants. Check the actual recording for breath blasts, room reflections, wind, clothing noise, clipped peaks and channel problems. Move the mic or speaker and audition before relying on software. Capture clean room tone for joins. For multiple speakers keep isolated recordings and a common reference when feasible.
@@ -31,6 +38,8 @@ Keep language switches and spelling preferences for a transcript. For a dub, reh
 For the ticket example, try a conversational read with a light pulse under the opening. If a drum accent covers “not”, move it into the pause or try a quieter instrument. Compare with speech alone. Does the listener understand what the ticket covers? Does the voice still sound natural in the full scene? If the word is missing from the recording itself, use an authentic alternate take, request a pickup or flag the gap.
 
 For a hollow voice, compare each microphone alone before combining tracks. For an unnatural replacement, compare distance, room tone, emphasis and rhythm with the surrounding words. For music that feels detached, try a phrase boundary at the scene change or leave the transition quiet. Change one likely cause at a time and compare with the original.
+
+For a sound that signals a result, anchor it to confirmation. Suppose the press is at 1.0 seconds, a beat at 1.2 and the result at 1.6. A soft physical tap can acknowledge contact. Reserve the resolving note for 1.6 or omit it if it hides a spoken condition. Compare the plain and scored versions at a similar level. On a delayed, failed or repeated action check that no early or duplicate success is heard. Inspect the encoded onset and tail, then listen in context. Meter readings cannot tell you whether the listener heard the condition.
 
 ## Sync drift and finishing
 

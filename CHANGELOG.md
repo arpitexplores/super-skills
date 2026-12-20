@@ -2,6 +2,7 @@
 
 ## 3.4.0
 
+- Turn longer recordings into self-contained clips, edit presenter takes, time graphics and effects to the action, and check the delivered file. Suggest optional production tools only where they help, with an existing-tool alternative and separate installation approval.
 - Add standalone sound design and audio production for voice, interviews, podcasts, music, effects and loops. Both editions now include 55 workflows. Enhanced adds a dedicated audio shortcut and preserves all 20 existing shortcut names.
 - Time a read or action before detailed video work, direct shots and sound together, and check the exported mix, captions and picture. Distinguish recorded speech from on-screen text and post descriptions.
 - Suggest optional interface feedback when useful, from a pressed control to a loading indicator or confirmed result. Preserve accessibility and respect reduced motion.

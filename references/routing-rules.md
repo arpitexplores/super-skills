@@ -44,7 +44,7 @@ Compare the scope of plausible entries in `references/routes.json` against the r
 | Finished editable social carousel, posters, static advertising graphics | 11.1 | 8.20 captions and slide copy; 8.5 standalone image |
 | UGC hooks, concepts, scripts or storyboard, **no finished footage** | 8.3 | 8.4 UGC footage |
 | Actual talking-head or creator-style UGC clips, even if a script is provided | 8.4 | 8.3 concept creation |
-| Film, demo, motion graphic, video transcript, shot breakdown or picture and sound handoff | 11.2 | 8.4 creator ad production, 8.20 social script, 8.9 performance analysis |
+| Film, demo, motion graphic, video transcript, short clips from a recording, presenter edit, video tool choice, shot breakdown or picture and sound handoff | 11.2 | 8.4 creator ad production, 8.20 social script, 8.9 performance analysis |
 | Standalone audio recording, audio transcript, podcast, restoration, voice, music, sound effect, loop, mix or audio master | 11.3 | 11.2 or 8.4 for a finished film with sound, 3.1 for interface behaviour |
 | Value Proposition Canvas for a product, unmet needs, feature options or an Opportunity Solution Tree | 2.2 | 2.1 implementation planning |
 | Reusable writing, documentation and editorial review standards | 6.1 | 8.6 brand positioning or 2.1 project continuity |

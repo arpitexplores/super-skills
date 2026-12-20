@@ -320,13 +320,20 @@
       "title": "AI UGC Ad Production & Quality Control Prompt",
       "intent": "Produce and verify UGC video using genuine footage, AI or hybrid methods chosen for credibility, fidelity and overall production effort. Covers product and creator references, physical interactions, claim-critical shot reviews, final export accessibility, cost-aware repairs, rights and disclosures.",
       "file": "prompts/08-marketing-growth/8.4-ai-ugc-ad-production-and-quality-control.md",
-      "git_blob_sha": "3032a67eeeeb846d8dc4f742a0c459b2da9f1e4c",
+      "git_blob_sha": "c2f5d5ec5b755152729ccb08e1ffb1817aa04a31",
       "optional_external_sources": [
         "R013",
         "R014",
         "R023",
         "R022",
-        "R026"
+        "R026",
+        "R039",
+        "R040",
+        "R041",
+        "R042",
+        "R043",
+        "R044",
+        "R045"
       ]
     },
     {
@@ -621,16 +628,23 @@
     {
       "id": "11.2",
       "title": "Video, Motion & Product Film Production Prompt",
-      "intent": "Own non-UGC video, product demos, launch films and motion asset production, including treatment, storyboard, motion graphics, compositing, editing, sound, captions, exports and deliverable QA. Check music selection authority, timeline and exported playback. Transcribe videos and Reels, separate on-screen text from speech, direct shots and verify timing and sync.",
+      "intent": "Own non-UGC video, product demos, launch films and motion asset production, including treatment, storyboard, motion graphics, compositing, editing, sound, captions, exports and deliverable QA. Edit presenters, cut long recordings into short videos, reframe speakers and choose video tools. Check music selection authority, timeline and exported playback. Transcribe videos and Reels, separate on-screen text from speech, direct shots and verify timing and sync.",
       "file": "prompts/11-creative-production/11.2-video-motion-and-product-film-production.md",
-      "git_blob_sha": "810dc216082f1e19089ee8313fbe084c694e4e10",
+      "git_blob_sha": "00b2793fd9f2bed17f39890eec9251723b2bcf30",
       "optional_external_sources": [
         "R013",
         "R014",
         "R023",
         "R026",
         "R022",
-        "R037"
+        "R037",
+        "R039",
+        "R040",
+        "R041",
+        "R042",
+        "R043",
+        "R044",
+        "R045"
       ]
     },
     {
@@ -638,9 +652,12 @@
       "title": "Sound Design & Audio Production Prompt",
       "intent": "Design, record, transcribe, restore, edit, mix and verify standalone audio. Includes podcasts, interviews, narration, dubbing, voice-over, music, sonic branding, sound effects, app cues, loops, stems and mastering. Keep a finished film with its video owner.",
       "file": "prompts/11-creative-production/11.3-sound-design-and-audio-production.md",
-      "git_blob_sha": "9c1fb509a2895e0d758cfc7cdcb05b1aa83c090b",
+      "git_blob_sha": "be9c8f1afe77dba738bd86683c701ba2a1497f69",
       "optional_external_sources": [
-        "R022"
+        "R022",
+        "R039",
+        "R040",
+        "R043"
       ]
     },
     {
