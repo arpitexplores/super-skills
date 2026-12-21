@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.6.0
+
+- Plan around relevant local occasions. Protect approved greetings and trace date changes through copy, artwork and publishing queues.
+- Check which creative assets are available, approved and usable for a particular placement. Identify missing views and affected versions when a source changes.
+- Reuse approved images, make controlled edits and keep useful generation details privately for future work.
+
 ## 3.5.0
 
 - Install Super Skills with or without task shortcuts, find examples by task and request the right workflow directly. The optional offline search recognises more everyday phrases for media, templates and installation.

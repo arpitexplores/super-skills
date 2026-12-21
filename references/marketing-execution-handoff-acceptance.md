@@ -29,6 +29,12 @@ Use these checks independently of the campaign examples. For an isolated draft o
 - Preserve approval per component. A carousel approved as v2, v2, v3 must use those exact slides. A corrected caption needs review of the affected claim, presentation and queued copies. Unchanged imagery keeps its approval. A new paid destination may require new rights. Avoid accepting the newest filename by default.
 - For each destination link the intended version to the actual provider, stable job or post identity, mode, time zone, observed state and check time. If two providers show the same native post, count it once. Distinct jobs for the same slot need investigation. An unreachable queue leaves duplicate risk open. Do not schedule a second copy to test it.
 
+## When an occasion moves
+
+Keep the approved greeting, exclusions and unaffected commitments. Trace the changed fact through local calendars, relative words like “tonight”, artwork, captions, video, links, offers, partner copies, reminders and actual queues. Recheck affected approvals and clashes, including on neighbouring days. Treat a missing check as unknown. Report what is still due to run and the decision deadline. Only change a live job with authority, then verify the result and coverage again.
+
+For example, a fair moves from Sunday to Tuesday. Saturday’s “tomorrow” needs a new date or a new slot. Sunday’s poster still says Sunday even if moved. Preserve its approved illustration. Check Tuesday’s regular post before proposing a swap. Ask the organiser about the offer expiry rather than extending it automatically. A Tuesday reminder still needs a person.
+
 ## Synthetic campaign and URL integrity
 
 Use a fictional offer with one paid advert, matching landing-page hero and clear CTA, one native social post and one consent-gated email draft. Keep offer claims factual or marked for owner approval. The example destination `https://example.test/offer?ref=partner&utm_source=old&variant=A#details` must retain `ref=partner`, `variant=A` and `#details` while replacing, not appending a duplicate of, the intended `utm_source`, `utm_medium`, `utm_campaign` and optional `utm_content`. Use standard URL parsing, check encoding and destination behaviour, and do not invent live link receipts.

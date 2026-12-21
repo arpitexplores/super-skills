@@ -320,7 +320,7 @@
       "title": "AI UGC Ad Production & Quality Control Prompt",
       "intent": "Produce and verify UGC video using genuine footage, AI or hybrid methods chosen for credibility, fidelity and overall production effort. Covers product and creator references, physical interactions, claim-critical shot reviews, final export accessibility, cost-aware repairs, rights and disclosures.",
       "file": "prompts/08-marketing-growth/8.4-ai-ugc-ad-production-and-quality-control.md",
-      "git_blob_sha": "3bd45fb7d44266d24df716246ab294170c7237ae",
+      "git_blob_sha": "08bb05a396a9eaeaac8b6015c9c2c9897cd24d6b",
       "optional_external_sources": [
         "R013",
         "R014",
@@ -339,9 +339,9 @@
     {
       "id": "8.5",
       "title": "AI Brand Image Generation & Quality Control Prompt",
-      "intent": "Create and review reference-faithful brand images. Inspect actual composition, camera, anatomy, objects, text and crop, not metadata alone; ensure QA rejects plausible but visually wrong examples. Failed or unassessed mandatory criteria cannot pass. Includes a worked example. Check identity-critical attributes and retain useful clean masters.",
+      "intent": "Create and review reference-faithful brand images. Inspect actual composition, camera, anatomy, objects, text and crop, not metadata alone; ensure QA rejects plausible but visually wrong examples. Failed or unassessed mandatory criteria cannot pass. Check identity-critical attributes and retain useful clean masters. Plan exact reuse, controlled edits and private generation history.",
       "file": "prompts/08-marketing-growth/8.5-ai-brand-image-generation-and-quality-control.md",
-      "git_blob_sha": "b93d40bb7cbf84f10ae816247aa8d3e9c8911350",
+      "git_blob_sha": "c62d6db043661fc43431a5f3ce61b78644eacec6",
       "optional_external_sources": [
         "R018",
         "R026",
@@ -511,9 +511,9 @@
     {
       "id": "8.20",
       "title": "Cross-Platform Social Content & Repurposing Prompt",
-      "intent": "Write organic Instagram captions, Stories, Reel scripts and cross-platform posts for TikTok, Facebook, X and YouTube Shorts. Adapt openings, style, content mix and calendars to the project. Preserve dedicated LinkedIn and Reddit ownership.",
+      "intent": "Write organic Instagram captions, Stories, Reel scripts and cross-platform posts for TikTok, Facebook, X and YouTube Shorts. Adapt openings, style, content mix and calendars to the project. Discover relevant local occasions and preserve approved dates and greetings during revisions. Preserve dedicated LinkedIn and Reddit ownership.",
       "file": "prompts/08-marketing-growth/8.20-cross-platform-social-content-and-repurposing.md",
-      "git_blob_sha": "b31d271a1f26422ca365339bd03377c9765077f8",
+      "git_blob_sha": "b2446d6de8f8aede0f5045e87f209058366ebea3",
       "optional_external_sources": [
         "R020",
         "R008"
@@ -524,7 +524,7 @@
       "title": "Social Publishing & Distribution Operations Prompt",
       "intent": "Own approved cross-platform social publishing and distribution operations, including connected publishing queues, calendars, approval, post status, duplicate prevention and platform monitoring. Reconcile provider queues, reminders and the first uncovered slot per destination.",
       "file": "prompts/08-marketing-growth/8.21-social-publishing-and-distribution-operations.md",
-      "git_blob_sha": "2f6f41e911c4e885e23dbafad15c123ef7cdbbc1",
+      "git_blob_sha": "d8cd69d2627563e939cc50fc6971651b9571cdbe",
       "optional_external_sources": [
         "R019",
         "R020",
@@ -615,9 +615,9 @@
     {
       "id": "11.1",
       "title": "Graphic Design, Brand Visuals & Editable Creative Assets Prompt",
-      "intent": "Own graphic design, visual identity applications and editable social assets, including composition, typography, multi-slide consistency, exact text, print/export checks and delivery QA. Browse past designs, compare approved poster styles and organise project visual references, templates and style choices. Check full composition and placement crops separately.",
+      "intent": "Own graphic design, visual identity applications and editable social assets, including composition, typography, multi-slide consistency, exact text, print/export checks and delivery QA. Check reusable asset readiness, browse past designs, compare approved poster styles and organise project visual references, templates and style choices. Check full composition and placement crops separately.",
       "file": "prompts/11-creative-production/11.1-graphic-design-brand-visuals-and-editable-creative-assets.md",
-      "git_blob_sha": "a59a7d5b442079ffd0be34835e56493506bc21f9",
+      "git_blob_sha": "155d24d36ec86a007a1f2183021cea5130af5683",
       "optional_external_sources": [
         "R018",
         "R020",
@@ -630,7 +630,7 @@
       "title": "Video, Motion & Product Film Production Prompt",
       "intent": "Own non-UGC video, product demos, launch films and motion asset production, including treatment, storyboard, motion graphics, compositing, editing, sound, captions, exports and deliverable QA. Edit presenters, cut long recordings into short videos, reframe speakers and choose video tools. Check music selection authority, timeline and exported playback. Transcribe videos and Reels, separate on-screen text from speech, direct shots and verify timing and sync.",
       "file": "prompts/11-creative-production/11.2-video-motion-and-product-film-production.md",
-      "git_blob_sha": "4766c230c4d996abc2d98f3a2a923c790026f3e7",
+      "git_blob_sha": "e2b2bae7a664180efd7a7f40e6990a33c5dc0baf",
       "optional_external_sources": [
         "R013",
         "R014",

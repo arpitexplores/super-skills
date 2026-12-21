@@ -88,6 +88,7 @@ Ask which version and workflow the agent used. See [how to check](#compatibility
 ### Plan a campaign or write a post
 
 - Prepare a marketing launch plan with measurable goals.
+- Draft next month’s posts for both branches. Find relevant local occasions and keep our approved greetings.
 - Write three different openings for an Instagram Reel and turn the strongest one into a script in my brand voice.
 - Compare our posts by qualified enquiries. What should we change in the next one?
 - Plan a campaign we can deliver within our budget and available places. Keep it in draft.
@@ -95,6 +96,7 @@ Ask which version and workflow the agent used. See [how to check](#compatibility
 ### Create graphics, video and audio
 
 - Design the next poster in a different style. Keep the lettering from our first edition and the date layout from the second. See [working with creative references](references/creative-references.md).
+- Check which product views we can reuse. Keep the approved image for reprints and plan a new colour variation.
 - Brief a video editor using my footage and the narration I recorded. Show where the picture should change and where to leave space.
 - Help me clean up this interview and check the final podcast mix. Keep the recordings local.
 
