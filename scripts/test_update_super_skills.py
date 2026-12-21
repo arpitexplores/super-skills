@@ -124,6 +124,12 @@ class PackageTest(unittest.TestCase):
                 matches = guidance.search(ROOT, query, scope="references")
                 self.assertIn("references/" + expected, [hit["path"] for hit in matches])
 
+    def test_creative_reference_lookup(self):
+        for query in ("same template", "visual catalogue", "different style", "after retiming"):
+            with self.subTest(query=query):
+                hits = guidance.search(ROOT, query, scope="references")
+                self.assertIn("references/creative-references.md", [h["path"] for h in hits])
+
     def test_engineering_and_cost_lookup(self):
         for query, expected in [
             ("technical debt", "engineering-change-review.md"),

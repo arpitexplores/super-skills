@@ -341,7 +341,7 @@
       "title": "AI Brand Image Generation & Quality Control Prompt",
       "intent": "Create and review reference-faithful brand images. Inspect actual composition, camera, anatomy, objects, text and crop, not metadata alone; ensure QA rejects plausible but visually wrong examples. Failed or unassessed mandatory criteria cannot pass. Includes a worked example. Check identity-critical attributes and retain useful clean masters.",
       "file": "prompts/08-marketing-growth/8.5-ai-brand-image-generation-and-quality-control.md",
-      "git_blob_sha": "e39e28658d164006df80e87978d16db484ff8864",
+      "git_blob_sha": "b93d40bb7cbf84f10ae816247aa8d3e9c8911350",
       "optional_external_sources": [
         "R018",
         "R026",
@@ -513,7 +513,7 @@
       "title": "Cross-Platform Social Content & Repurposing Prompt",
       "intent": "Write organic Instagram captions, Stories, Reel scripts and cross-platform posts for TikTok, Facebook, X and YouTube Shorts. Adapt openings, style, content mix and calendars to the project. Preserve dedicated LinkedIn and Reddit ownership.",
       "file": "prompts/08-marketing-growth/8.20-cross-platform-social-content-and-repurposing.md",
-      "git_blob_sha": "2b1cbf4008464a08613eea27cf92e63605bb3095",
+      "git_blob_sha": "b31d271a1f26422ca365339bd03377c9765077f8",
       "optional_external_sources": [
         "R020",
         "R008"
@@ -615,9 +615,9 @@
     {
       "id": "11.1",
       "title": "Graphic Design, Brand Visuals & Editable Creative Assets Prompt",
-      "intent": "Own graphic design, visual identity applications and editable social assets, including composition, typography, multi-slide consistency, exact text, print/export checks and delivery QA. Check full composition and placement crops separately.",
+      "intent": "Own graphic design, visual identity applications and editable social assets, including composition, typography, multi-slide consistency, exact text, print/export checks and delivery QA. Manage project visual references, templates and style choices. Check full composition and placement crops separately.",
       "file": "prompts/11-creative-production/11.1-graphic-design-brand-visuals-and-editable-creative-assets.md",
-      "git_blob_sha": "216e458750b36afa36f523608389a42714e1555a",
+      "git_blob_sha": "a59a7d5b442079ffd0be34835e56493506bc21f9",
       "optional_external_sources": [
         "R018",
         "R020",
@@ -630,7 +630,7 @@
       "title": "Video, Motion & Product Film Production Prompt",
       "intent": "Own non-UGC video, product demos, launch films and motion asset production, including treatment, storyboard, motion graphics, compositing, editing, sound, captions, exports and deliverable QA. Edit presenters, cut long recordings into short videos, reframe speakers and choose video tools. Check music selection authority, timeline and exported playback. Transcribe videos and Reels, separate on-screen text from speech, direct shots and verify timing and sync.",
       "file": "prompts/11-creative-production/11.2-video-motion-and-product-film-production.md",
-      "git_blob_sha": "98033686d122db24f3b21c585e28620f2ec6910f",
+      "git_blob_sha": "4766c230c4d996abc2d98f3a2a923c790026f3e7",
       "optional_external_sources": [
         "R013",
         "R014",
@@ -652,7 +652,7 @@
       "title": "Sound Design & Audio Production Prompt",
       "intent": "Plan sound, transcribe, restore, edit, mix and check recordings. Includes interviews, podcasts, supplied narration, music, effects, app cues, loops and separate audio tracks. Keep a finished film with its video owner.",
       "file": "prompts/11-creative-production/11.3-sound-design-and-audio-production.md",
-      "git_blob_sha": "12062ca21b4d0ce23ed75ced9b6b8961ac1cc325",
+      "git_blob_sha": "6d2c1c053a3529b91901b5f72092884ba0beffa0",
       "optional_external_sources": [
         "R022",
         "R039",

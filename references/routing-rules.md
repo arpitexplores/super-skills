@@ -41,7 +41,7 @@ Compare the scope of plausible entries in `references/routes.json` against the r
 | UI screen, working website, accessible interactive carousel | 3.1 | 11.1 static graphic design or 8.13 a conversion landing page |
 | Visual preferences, reusable interface design tokens | 3.2 | 3.1 implementation |
 | Single generated brand image or edit | 8.5 | 11.1 composed graphic |
-| Finished editable social carousel, posters, static advertising graphics | 11.1 | 8.20 captions and slide copy; 8.5 standalone image |
+| Visual reference library, graphic template, finished editable social carousel, posters, static advertising graphics | 11.1 | 8.20 captions and slide copy; 8.5 standalone image |
 | UGC hooks, concepts, scripts or storyboard, **no finished footage** | 8.3 | 8.4 UGC footage |
 | Actual talking-head or creator-style UGC clips, even if a script is provided | 8.4 | 8.3 concept creation |
 | Film, demo, motion graphic, video transcript, short clips from a recording, presenter edit, video tool choice, shot breakdown or picture and sound handoff | 11.2 | 8.4 creator ad production, 8.20 social script, 8.9 performance analysis |

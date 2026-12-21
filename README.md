@@ -47,6 +47,7 @@ For a quick check, ask which copy, version and workflow the agent used. Where av
 - Our analytics show fewer purchases than the order system. Reconcile the counts and suggest the smallest test to explain the gap.
 - Audit my website's content and recommend improvements for search engines and AI answers.
 - Suggest two interaction improvements for a mobile form. Keep it usable with reduced motion and a slow connection.
+- Design the next poster in a different style. Keep the lettering from our first edition and the date layout from the second. See [working with creative references](references/creative-references.md).
 - Brief a video editor using my footage and the narration I recorded. Show where the picture should change and where to leave space.
 - Help me clean up this interview and check the final podcast mix. Keep the recordings local.
 - Create a reusable design system for my SaaS dashboard.

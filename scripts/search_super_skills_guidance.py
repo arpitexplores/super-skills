@@ -23,6 +23,7 @@ REFERENCE_FILES = (
     'references/automation-polling-reliability.md',
     'references/marketing-evidence-experiment-acceptance.md',
     'references/marketing-execution-handoff-acceptance.md',
+    'references/creative-references.md',
     'references/creative-writing.md',
     'references/sound-and-picture.md',
     'references/instagram-organic.md',

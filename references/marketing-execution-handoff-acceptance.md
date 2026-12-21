@@ -13,6 +13,8 @@ Use the smallest workable sequence. For each essential step connect the audience
 
 ## Versioned creative review
 
+For recurring designs, link the chosen example and applicable feedback to the brief. Use `references/creative-references.md` for template choices, variety and cross-format adaptations. Pass on what must survive the edit and what can change. Confirm the current content and clearance before reuse. An earlier approval covers only its stated scope.
+
 - Use the existing brief or content record when copy and rendered creative pass between contributors. Link the exact render and caption versions, approved brand references and evidence for material claims. Include applicable rights, open questions and who resolves them.
 - Where practical, have a reviewer who did not produce the work inspect the actual render at its intended size alongside the matching copy. Record the versions seen, the material corrections or missing evidence, and whether the package is ready for owner review. Recheck affected parts if the caption or creative changes. Record owner approval separately from review.
 

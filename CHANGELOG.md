@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.5.0
+
+- Reuse an approved template, adapt a familiar look or choose a different idea for a series. Carry specific feedback forward within its agreed scope.
+- Organise project examples, combine selected details from different sources and compare motion or sound at the same moment in the story after an edit.
+
 ## 3.4.0
 
 - Check generated images against real product evidence. Review requested edits and protected details separately. Verify poster layout at viewing size and check the exported dimensions.
