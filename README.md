@@ -101,6 +101,8 @@ Use the release asset `super-skills-enhanced.zip`. Follow the [verification, pre
 
 In a fresh chat, try “Can this release go live?” If the agent skips the skill, use the [direct command](#get-started). In Codex you can also choose a specific shortcut such as `$assess-launch-readiness-and-deployment-super-skills`. Automatic selection varies with the client and the request. For work where the checks matter, start with the direct command. For example, in Codex try `$super-skills Compare our current and proposed hosting bills. Show which charges would actually change.`
 
+For example, if a request about fingers slipping in an animation misses the video workflow, try `$super-skills Review the grip and release in this animation.` In Codex with Enhanced you can also use `$create-graphics-and-video-briefs-super-skills`. Check whether the agent saw the entry, read the video workflow and addressed the movement. A useful answer alone cannot confirm automatic selection.
+
 ### Install from ZIP
 
 These steps install the **standard** layout.

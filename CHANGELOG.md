@@ -2,6 +2,7 @@
 
 ## 3.4.0
 
+- Direct complete human stories, diagnose focus and material changes, check where moving artwork returns after a crossing and explain how to select the creative workflow directly.
 - Review real hands and choices, compare models with physical references, time graphics and sound to visible changes, and rebuild shorter edits while preserving brand identity.
 - Direct how characters move and share an object, match lighting and artwork to footage, and compare commercial openings against the same product evidence.
 - Rehearse a reveal with timed sketches, direct physical interactions, protect one-take product shots and check that a music change keeps the important sounds.

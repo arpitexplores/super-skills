@@ -43,6 +43,14 @@ For a sound that signals a result, anchor it to confirmation. Suppose the press 
 
 ### Worked comparisons for moving pictures
 
+**A repair in one minute or less.** A maker tries to close a satchel, sees a twisted strap, turns it over and fastens it. Start with the complete unadorned action. Keep the failed attempt and the successful pull visible. If a close-up hides what the maker saw, return to the wider take. A smile recorded elsewhere cannot prove satisfaction. Ask what went wrong and which moment made that clear before explaining the story.
+
+Keep the buckle edge and the twist in focus. With the camera still, move a broad light and check the metal against the stitching. Restore the light and move the camera. If the leather changes colour only after finishing, inspect that conversion first. A reflective streak is a poor place to attach a diagram.
+
+Try one short arrow beside the twist. For a design stitched into the strap, bend it with the cloth and hide it beneath the thumb. Mark one stitch for placement and a different stitch for checking. Compare the last and first visible frames at the crossing. Deliberately offset a review copy after the hand lifts. A check that only detects the gap will miss the error. Keep this faulty copy out of delivery.
+
+Compare the clean cut and the single addition with the same timing and sound. Check whether the twist is easier to understand at phone size. Drop the mark if it hides the repair or requires disproportionate manual correction for little benefit. For a simple cut, skip the effects study entirely.
+
 **A spring clip.** Watch the thumb squeeze and the jaws part. As the far finger disappears, a drawn arc attached to the hinge should pass behind the near finger. Compare with the clean shot. If the arc covers the gap, remove it. A closing sound may match contact. Only say the pages are secure if the released clip demonstrably holds them.
 
 **A lamp in two lengths.** The long cut can follow a reader choosing a setting, turning the dial and settling back. For the short cut start on the dial and keep the light change, product mark and any required condition legible. A smile from another shoot would invent satisfaction. If the lamp model differs, show separate designs or omit the second shot.

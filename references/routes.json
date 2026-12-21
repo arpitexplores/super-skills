@@ -617,7 +617,7 @@
       "title": "Graphic Design, Brand Visuals & Editable Creative Assets Prompt",
       "intent": "Own graphic design, visual identity applications and editable social assets, including composition, typography, multi-slide consistency, exact text, print/export checks and delivery QA. Check full composition and placement crops separately.",
       "file": "prompts/11-creative-production/11.1-graphic-design-brand-visuals-and-editable-creative-assets.md",
-      "git_blob_sha": "881c36c92db6c99f88cf9b2c0182a2cec210ee58",
+      "git_blob_sha": "72beaf1771deb49a22d7a549baefa6f6a3a26693",
       "optional_external_sources": [
         "R018",
         "R020",
@@ -630,7 +630,7 @@
       "title": "Video, Motion & Product Film Production Prompt",
       "intent": "Own non-UGC video, product demos, launch films and motion asset production, including treatment, storyboard, motion graphics, compositing, editing, sound, captions, exports and deliverable QA. Edit presenters, cut long recordings into short videos, reframe speakers and choose video tools. Check music selection authority, timeline and exported playback. Transcribe videos and Reels, separate on-screen text from speech, direct shots and verify timing and sync.",
       "file": "prompts/11-creative-production/11.2-video-motion-and-product-film-production.md",
-      "git_blob_sha": "d80dc15208b2fa332e862ab868a00a89634c0e7a",
+      "git_blob_sha": "ab903834d2b34fe496eabc5669332ceb9c3e1a41",
       "optional_external_sources": [
         "R013",
         "R014",
