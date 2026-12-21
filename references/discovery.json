@@ -175,7 +175,7 @@
   },
   {
     "name": "sound-design-and-audio-production-super-skills",
-    "description": "Edit recordings, restore podcasts, transcribe speech, direct narration and dubbing, design sound effects or mix music.",
+    "description": "Edit recordings, restore podcasts, transcribe speech, mix supplied narration and music, or design sound effects.",
     "workflows": [
       "11.3"
     ]

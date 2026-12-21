@@ -47,7 +47,7 @@ For a quick check, ask which copy, version and workflow the agent used. Where av
 - Our analytics show fewer purchases than the order system. Reconcile the counts and suggest the smallest test to explain the gap.
 - Audit my website's content and recommend improvements for search engines and AI answers.
 - Suggest two interaction improvements for a mobile form. Keep it usable with reduced motion and a slow connection.
-- Brief a video editor using my footage and a timed voice-over. Show where the picture should change and where to leave space.
+- Brief a video editor using my footage and the narration I recorded. Show where the picture should change and where to leave space.
 - Help me clean up this interview and check the final podcast mix. Keep the recordings local.
 - Create a reusable design system for my SaaS dashboard.
 - Plan a full-stack feature across the UI, API and database.

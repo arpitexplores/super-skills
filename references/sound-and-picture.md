@@ -55,7 +55,7 @@ Compare the clean cut and the single addition with the same timing and sound. Ch
 
 **A lamp in two lengths.** The long cut can follow a reader choosing a setting, turning the dial and settling back. For the short cut start on the dial and keep the light change, product mark and any required condition legible. A smile from another shoot would invent satisfaction. If the lamp model differs, show separate designs or omit the second shot.
 
-**A metal instrument.** Match the front view, then check a reserved side photograph. A thin rim that still looks thick after matching perspective needs a shape correction. If the shape holds but the rim looks painted, move a light and compare how its reflection spreads on brushed and polished parts. Recheck fine engraving in the delivered move.
+**A metal instrument.** Compare the rim in the recording with an approved view from the same angle. A highlight may hide the edge. If the rim still looks thick under plain light, check the product variant before adjusting the grade. Recheck fine engraving in the delivered move.
 
 **A tray nearly dropped.** The receiver looks away. The courier stops short, plants a foot and draws the tray back. The receiver turns and takes the weight before the courier lets go. Watch the tray rim through the exchange, including when a sleeve hides a hand. If the tray jumps, align both grips to the same path. Compare the silent gesture with a version that adds a glance. A rigid tray stays level unless the action calls for a tilt.
 

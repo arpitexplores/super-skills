@@ -2,19 +2,13 @@
 
 ## 3.4.0
 
-- Direct complete human stories, diagnose focus and material changes, check where moving artwork returns after a crossing and explain how to select the creative workflow directly.
-- Review real hands and choices, compare models with physical references, time graphics and sound to visible changes, and rebuild shorter edits while preserving brand identity.
-- Direct how characters move and share an object, match lighting and artwork to footage, and compare commercial openings against the same product evidence.
-- Rehearse a reveal with timed sketches, direct physical interactions, protect one-take product shots and check that a music change keeps the important sounds.
-- Preserve what works in creative revisions, check that the subject stays clear through movement and weigh gains against losses before choosing a version. Support a fresh direction when requested.
-- Compare story ideas, rehearse dialogue, stage reveals and direct movement around what viewers need to see. Check real reading time and separate a first impression from evidence of understanding.
-- Turn longer recordings into self-contained clips, edit presenter takes, time graphics and effects to the action, and check the delivered file. Suggest optional production tools only where they help, with an existing-tool alternative and separate installation approval.
-- Add standalone sound design and audio production for voice, interviews, podcasts, music, effects and loops. Both editions now include 55 workflows. Enhanced adds a dedicated audio shortcut and preserves all 20 existing shortcut names.
-- Time a read or action before detailed video work, direct shots and sound together, and check the exported mix, captions and picture. Distinguish recorded speech from on-screen text and post descriptions.
-- Suggest optional interface feedback when useful, from a pressed control to a loading indicator or confirmed result. Preserve accessibility and respect reduced motion.
-- Adapt opening lines to the audience, connect discoveries within a story and learn from creative references without copying them.
-- Check API and database permissions, protect uploaded files through processing and delivery, and compare early website results with launch evidence.
-- Preserve mixed-language speech and factual detail, adapt the film to its purpose and check affected versions after an edit. Review combined interface feedback, delayed file replacements and missing enquiries.
+- Check generated images against real product evidence. Review requested edits and protected details separately. Verify poster layout at viewing size and check the exported dimensions.
+- Direct illustrated stories and edits of existing footage. Compare the clean cut with graphics, check action, material detail and timing, and preserve what works when revising or shortening a film.
+- Plan shots and sound together, turn recordings into self-contained clips and check captions, picture and mix in the export. Suggest optional tools only where useful and obtain approval before installing.
+- Add a sound design and audio workflow for editing recordings, checking transcripts, mixing supplied narration, music and effects, and handing over separate tracks. Both editions include 55 workflows. Enhanced keeps its existing 20 shortcuts and adds one for audio.
+- Adapt openings and scripts to the audience, preserve mixed-language meaning and commercial conditions, and compare creative alternatives against the same evidence.
+- Suggest optional interface feedback, including loading and confirmation states, with attention to accessibility and reduced motion.
+- Check API and database permissions, file handling and delayed replacements. Compare early website results and missing enquiries with launch evidence.
 
 ## 3.3.0
 

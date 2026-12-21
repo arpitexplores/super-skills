@@ -341,7 +341,7 @@
       "title": "AI Brand Image Generation & Quality Control Prompt",
       "intent": "Create and review reference-faithful brand images. Inspect actual composition, camera, anatomy, objects, text and crop, not metadata alone; ensure QA rejects plausible but visually wrong examples. Failed or unassessed mandatory criteria cannot pass. Includes a worked example. Check identity-critical attributes and retain useful clean masters.",
       "file": "prompts/08-marketing-growth/8.5-ai-brand-image-generation-and-quality-control.md",
-      "git_blob_sha": "cc7a3f48c64bc7278168b02e445bf1ecdc3fd648",
+      "git_blob_sha": "e39e28658d164006df80e87978d16db484ff8864",
       "optional_external_sources": [
         "R018",
         "R026",
@@ -617,7 +617,7 @@
       "title": "Graphic Design, Brand Visuals & Editable Creative Assets Prompt",
       "intent": "Own graphic design, visual identity applications and editable social assets, including composition, typography, multi-slide consistency, exact text, print/export checks and delivery QA. Check full composition and placement crops separately.",
       "file": "prompts/11-creative-production/11.1-graphic-design-brand-visuals-and-editable-creative-assets.md",
-      "git_blob_sha": "72beaf1771deb49a22d7a549baefa6f6a3a26693",
+      "git_blob_sha": "216e458750b36afa36f523608389a42714e1555a",
       "optional_external_sources": [
         "R018",
         "R020",
@@ -630,7 +630,7 @@
       "title": "Video, Motion & Product Film Production Prompt",
       "intent": "Own non-UGC video, product demos, launch films and motion asset production, including treatment, storyboard, motion graphics, compositing, editing, sound, captions, exports and deliverable QA. Edit presenters, cut long recordings into short videos, reframe speakers and choose video tools. Check music selection authority, timeline and exported playback. Transcribe videos and Reels, separate on-screen text from speech, direct shots and verify timing and sync.",
       "file": "prompts/11-creative-production/11.2-video-motion-and-product-film-production.md",
-      "git_blob_sha": "ab903834d2b34fe496eabc5669332ceb9c3e1a41",
+      "git_blob_sha": "98033686d122db24f3b21c585e28620f2ec6910f",
       "optional_external_sources": [
         "R013",
         "R014",
@@ -650,9 +650,9 @@
     {
       "id": "11.3",
       "title": "Sound Design & Audio Production Prompt",
-      "intent": "Design, record, transcribe, restore, edit, mix and verify standalone audio. Includes podcasts, interviews, narration, dubbing, voice-over, music, sonic branding, sound effects, app cues, loops, stems and mastering. Use for a film score or separate sound handoff. Keep a finished film with its video owner.",
+      "intent": "Plan sound, transcribe, restore, edit, mix and check recordings. Includes interviews, podcasts, supplied narration, music, effects, app cues, loops and separate audio tracks. Keep a finished film with its video owner.",
       "file": "prompts/11-creative-production/11.3-sound-design-and-audio-production.md",
-      "git_blob_sha": "a10182f2b1f99b72d8b8d20eb86dab7ebdf42484",
+      "git_blob_sha": "12062ca21b4d0ce23ed75ced9b6b8961ac1cc325",
       "optional_external_sources": [
         "R022",
         "R039",
