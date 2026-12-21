@@ -43,6 +43,12 @@ For a sound that signals a result, anchor it to confirmation. Suppose the press 
 
 ### Worked comparisons for moving pictures
 
+**A spring clip.** Watch the thumb squeeze and the jaws part. As the far finger disappears, a drawn arc attached to the hinge should pass behind the near finger. Compare with the clean shot. If the arc covers the gap, remove it. A closing sound may match contact. Only say the pages are secure if the released clip demonstrably holds them.
+
+**A lamp in two lengths.** The long cut can follow a reader choosing a setting, turning the dial and settling back. For the short cut start on the dial and keep the light change, product mark and any required condition legible. A smile from another shoot would invent satisfaction. If the lamp model differs, show separate designs or omit the second shot.
+
+**A metal instrument.** Match the front view, then check a reserved side photograph. A thin rim that still looks thick after matching perspective needs a shape correction. If the shape holds but the rim looks painted, move a light and compare how its reflection spreads on brushed and polished parts. Recheck fine engraving in the delivered move.
+
 **A tray nearly dropped.** The receiver looks away. The courier stops short, plants a foot and draws the tray back. The receiver turns and takes the weight before the courier lets go. Watch the tray rim through the exchange, including when a sleeve hides a hand. If the tray jumps, align both grips to the same path. Compare the silent gesture with a version that adds a glance. A rigid tray stays level unless the action calls for a tilt.
 
 **A rotating carton.** First compare a still front view with a move that reveals the opening tab. If only the front photograph exists, stay on it and request a side view if the tab matters. For footage, take a reference in the same light. Let a broad reflection describe the glossy cap without hiding the mark. Track printed artwork on the turning face until it disappears behind a finger. Keep price text independent. Check the moving edge and compare the exported whites and darks with the source on the intended display. If attachment slips, cut to an unobstructed view.
