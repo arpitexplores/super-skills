@@ -615,7 +615,7 @@
     {
       "id": "11.1",
       "title": "Graphic Design, Brand Visuals & Editable Creative Assets Prompt",
-      "intent": "Own graphic design, visual identity applications and editable social assets, including composition, typography, multi-slide consistency, exact text, print/export checks and delivery QA. Manage project visual references, templates and style choices. Check full composition and placement crops separately.",
+      "intent": "Own graphic design, visual identity applications and editable social assets, including composition, typography, multi-slide consistency, exact text, print/export checks and delivery QA. Browse past designs, compare approved poster styles and organise project visual references, templates and style choices. Check full composition and placement crops separately.",
       "file": "prompts/11-creative-production/11.1-graphic-design-brand-visuals-and-editable-creative-assets.md",
       "git_blob_sha": "a59a7d5b442079ffd0be34835e56493506bc21f9",
       "optional_external_sources": [

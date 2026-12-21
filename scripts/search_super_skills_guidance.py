@@ -46,6 +46,27 @@ WORD = re.compile(r'[\w]+', re.UNICODE)
 STOPWORDS = frozenset('a an and are as at be by for from how in into is it of on or our the to using with'.split())
 
 
+# Expand only short, complete queries. A qualifier such as "contract" or
+# "app" changes the intent. Keep literal hits and the caller's source scope.
+PHRASES = (
+    (r'(?:audio editing|edit(?:ing)? audio|edit (?:an )?interview)', 'audio editor'),
+    (r'(?:video editing|edit(?:ing)? video)', 'video and motion production director'),
+    (r'(?:show|browse|find|compare) (?:past|previous|old) (?:designs|posters|graphics|styles)', 'visual catalogue'),
+    (r'(?:reusable|poster|graphic|design) templates?', 'creative references, templates'),
+    (r'(?:install|installation|set up)(?: (?:super )?skills)?', 'for a first installation'),
+    (r'(?:update|upgrade|roll ?back) (?:super )?skills', 'user-requested updates and rollback'),
+    (r'(?:client contracts?|contract templates?)', 'commercial contract drafting'),
+    (r'(?:reusable )?design systems?', 'visual preference discovery and design system'),
+)
+
+
+def related_phrase(query: str) -> str:
+    words = ' '.join(WORD.findall(query.casefold()))
+    words = re.sub(r'^(?:please |how (?:to |(?:do|can) i ))', '', words)
+    words = re.sub(r'\b(?:me|my|our|the) ', '', words)
+    return next((phrase for pattern, phrase in PHRASES if re.fullmatch(pattern, words)), '')
+
+
 def load_sources(root: Path, scope: str) -> list[Path]:
     """Load approved sources only, not arbitrary filesystem paths or external code."""
     root = root.resolve()
@@ -80,16 +101,22 @@ def search(root: Path, query: str, scope: str = 'all', limit: int = 8) -> list[d
     if not terms:
         return []
     phrase = ' '.join(query.casefold().split())
+    related = related_phrase(query)
     ranked: list[dict] = []
     for path in load_sources(root, scope):
         lines = path.read_text(encoding='utf-8').splitlines()
         matches = []
         for idx, line in enumerate(lines, 1):
             lowered = line.casefold()
-            present = [term for term in terms if term in WORD.findall(lowered)]
-            if not present and phrase not in lowered:
+            words = set(WORD.findall(lowered))
+            present = [term for term in terms if term in words]
+            expanded = bool(related) and related in lowered
+            if not present and phrase not in lowered and not expanded:
                 continue
             score = 3 * len(present) + (7 if len(present) == len(terms) else 0)
+            if expanded:
+                # Outrank incidental matches, including exact text in examples.
+                score += 21 + 3 * len(terms)
             if phrase in lowered:
                 score += 12
             if line.lstrip().startswith('#'):

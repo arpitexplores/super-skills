@@ -2,6 +2,7 @@
 
 ## 3.5.0
 
+- Choose an edition, find examples by task and request the right workflow directly. The optional offline search recognises more everyday phrases for media, templates and installation.
 - Reuse an approved template, adapt a familiar look or choose a different idea for a series. Carry specific feedback forward within its agreed scope.
 - Organise project examples, combine selected details from different sources and compare motion or sound at the same moment in the story after an edit.
 

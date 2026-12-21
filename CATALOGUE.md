@@ -6,6 +6,8 @@ Browse complete workflows by the outcome you want to achieve. Each workflow can 
 
 ## 01 Client engagement and commercial
 
+Use 1.1 to settle the scope, 1.2 for a quote and 1.3 for contract wording. For a change to agreed work, start with 1.5.
+
 * **1.1 Client Discovery & Project Scoping Prompt** [Workflow](prompts/01-client-engagement-commercial/1.1-client-discovery-and-project-scoping.md)
 * **1.2 Project Proposal, Estimation & Statement of Work Prompt** [Workflow](prompts/01-client-engagement-commercial/1.2-project-proposal-estimation-and-statement-of-work.md)
 * **1.3 Client Contract & Agreement Drafting Prompt** [Workflow](prompts/01-client-engagement-commercial/1.3-client-contract-and-agreement-drafting.md)
@@ -14,7 +16,7 @@ Browse complete workflows by the outcome you want to achieve. Each workflow can 
 
 ## 02 Product planning and architecture
 
-Use 2.1 to choose a technology stack, 9.4 to plan hosting and setup, or 10.1 to compare current service prices. For a paid product, connect those costs to customer pricing in 2.2 and profitability in 2.4.
+Use 2.1 to choose a technology stack, 9.4 to plan hosting and setup, or 10.1 to compare current service prices. For a paid product, test demand and pricing in 2.2 and use those costs to forecast profitability in 2.4.
 
 Use 2.3 to trace a conversion across a website, app and booking provider, or to check whether a performance improvement helped users complete a task.
 
@@ -24,6 +26,8 @@ Use 2.3 to trace a conversion across a website, app and booking provider, or to 
 * **2.4 Business Financial Modelling & Decision Support Prompt** [Workflow](prompts/02-product-planning-architecture/2.4-business-financial-modelling-and-decision-support.md)
 
 ## 03 UI, UX and design
+
+Use 3.1 for a screen or working interface and 3.2 for preferences shared across screens. For independent checks use 5.1.
 
 * **3.1 UI, UX & Design Engineering Prompt** [Workflow](prompts/03-ui-ux-design/3.1-ui-ux-and-design-engineering.md)
 * **3.2 Visual Preference Discovery & Design System Creation Prompt** [Workflow](prompts/03-ui-ux-design/3.2-visual-preference-discovery-and-design-system-creation.md)
@@ -87,6 +91,8 @@ Use 8.20 for organic Instagram copy, 8.9 to learn from past posts and 8.18 to pl
 
 ## 09 Deployment and client handover
 
+Use 9.1 for a launch decision, 9.2 for handing over the project and 10.2 for recovering from an incident.
+
 * **9.1 Production Launch Readiness & Deployment Prompt** [Workflow](prompts/09-deployment-client-handover/9.1-production-launch-readiness-and-deployment.md)
 * **9.2 Client Handover & Operational Readiness Prompt** [Workflow](prompts/09-deployment-client-handover/9.2-client-handover-and-operational-readiness.md)
 * **9.3 Website Domain, DNS & Email Architecture Strategy Prompt** [Workflow](prompts/09-deployment-client-handover/9.3-website-domain-dns-and-email-architecture-strategy.md)
@@ -100,6 +106,18 @@ Use 10.1 to estimate recurring spend before building a feature or compare whole 
 * **10.2 Ongoing Maintenance & Support Prompt** [Workflow](prompts/10-operations-resource-efficiency/10.2-ongoing-maintenance-and-support.md)
 
 ## 11 Creative production
+
+Choose by the result you need. You can [ask directly](README.md#try-a-request) without remembering a number.
+
+| I want to… | Start with |
+| --- | --- |
+| Generate or edit one brand image | [8.5](#08-marketing-and-growth) |
+| Browse past designs, reuse a poster template or create a finished graphic | 11.1 and [creative references](references/creative-references.md) |
+| Write an organic Reel script or caption | [8.20](#08-marketing-and-growth) |
+| Produce a finished Reel with sound or transcribe a video | 11.2 |
+| Edit audio, transcribe a recording or deliver separate sound effects for a film | 11.3 |
+| Plan a creator ad or produce the finished ad | [8.3 for the script, 8.4 for production](#08-marketing-and-growth) |
+| Turn visual preferences into a reusable interface design system | [3.2](#03-ui-ux-and-design) |
 
 * **11.1 Graphic Design, Brand Visuals & Editable Creative Assets Prompt** [Workflow](prompts/11-creative-production/11.1-graphic-design-brand-visuals-and-editable-creative-assets.md)
 * **11.2 Video, Motion & Product Film Production Prompt** [Workflow](prompts/11-creative-production/11.2-video-motion-and-product-film-production.md)

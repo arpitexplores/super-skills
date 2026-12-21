@@ -4,11 +4,38 @@
 
 [![Latest release](https://img.shields.io/github/v/release/arpitexplores/super-skills?label=release&color=1677a0)](https://github.com/arpitexplores/super-skills/releases/latest) [![55 workflows](https://img.shields.io/badge/workflows-55-087e8b)](CATALOGUE.md) [![MIT licence](https://img.shields.io/badge/licence-MIT-985609)](LICENSE)
 
-Super Skills is an open-source **Agent Skill for OpenAI Codex, Claude Code and Google Antigravity**. Choose one folder or add task shortcuts without a plugin. Both options give you [55 reusable workflows across 12 categories](CATALOGUE.md), covering software development, design, testing, SEO, AI search visibility, product analytics, marketing, video, sound design, audio production, technology stack selection and business operations.
+Super Skills is an open-source Agent Skill that gives **OpenAI Codex, Claude Code and Google Antigravity** [55 workflows across 12 categories](CATALOGUE.md). Tell your agent what you want, what matters and where to stop. You can ask for a plan, a finished piece of work or a check of the result.
 
-Describe the result you want. For example, ask your agent to fix duplicate bookings while preserving valid repeat visits. Super Skills helps it plan regression tests, check the booking flow on relevant devices and explain what remains unverified. You can also review launch requirements, plan paid and organic content or research where customers discover your brand.
+> Check why customers can book twice. Keep valid repeat visits working. Explain the fix and how to test it before changing any code.
 
 [Get started](#get-started) · [Installation](#installation) · [Example requests](#example-requests) · [FAQs](#frequently-asked-questions) · [Compatibility](#compatibility-and-troubleshooting) · [Updates and rollback](#updates-and-rollback)
+
+## Get started
+
+Already installed? [Try a request](#try-a-request) in a fresh chat.
+
+Both editions include the same workflows. Choose **Standard** for one folder and a short skills list. Choose **Enhanced** for 21 task shortcuts if your agent can read neighbouring folders and you already have Python 3.9 or later. Standard works without Python or Git.
+
+**To install**, paste this into your agent. Replace the edition preference if you want Standard.
+
+> Install Super Skills from https://github.com/arpitexplores/super-skills using the latest stable release. Check for existing or shared copies first. Verify the official tag, commit and package before running any scripts. Follow the release's installation guide. Prefer Enhanced if compatible. Show me the location and ask before installing or switching layouts. Verify the result and tell me how to try it in a fresh chat. Leave other skills and settings alone. Do not install extra tools.
+
+The included guidance needs no extra skills, subscriptions or connected accounts. Optional integrations depend on your tools and permissions.
+
+### Try a request
+
+Open a fresh chat. Ask in your own words. If the agent misses the workflow, start the request with the skill name. You can use this in either edition without changing settings.
+
+| Client | Example |
+| --- | --- |
+| Codex | `$super-skills Review our launch evidence. Advice only.` |
+| Claude Code or Antigravity App | `/super-skills Review our launch evidence. Advice only.` |
+
+For example, a request to browse past designs may go unrecognised. In Codex try this directly.
+
+> $super-skills Show me the visual styles we’ve used for past posters in this project. Exclude rejected drafts. Keep it local.
+
+Ask which version and workflow the agent used. See [how to check](#compatibility-and-troubleshooting).
 
 ## What you can do
 
@@ -23,55 +50,57 @@ Describe the result you want. For example, ask your agent to fix duplicate booki
 
 [Browse all workflows](CATALOGUE.md) · [Release history](CHANGELOG.md)
 
-## Get started
-
-**Paste this into your agent** to install without editing configuration files.
-
-> Install Super Skills from https://github.com/arpitexplores/super-skills using the latest stable release. Check for existing or shared copies first. Verify the official tag, commit and package before running any scripts. Follow the release's installation guide. Prefer the enhanced option if compatible. Show me the location and ask before installing or switching layouts. Verify the result and tell me how to try it in a fresh chat. Leave other skills and settings alone. Do not install extra tools.
-
-The included guidance needs no extra skills, subscriptions or connected accounts. Optional integrations depend on your tools and permissions. The standard option works without Python or Git. The enhanced installer needs Python 3.9 or later.
-
-After installation, open a fresh session. You can describe the task in your own words. **To select the skill directly**, use the example for your client.
-
-| Client | Example |
-| --- | --- |
-| Codex | `$super-skills Review our launch evidence. Advice only.` |
-| Claude Code or Antigravity App | `/super-skills Review our launch evidence. Advice only.` |
-
-For a quick check, ask which copy, version and workflow the agent used. Where available, inspect its file reads for the selected `SKILL.md`, the matching `VERSION` and the complete workflow. The [troubleshooting checks](#compatibility-and-troubleshooting) distinguish automatic selection from a direct request.
-
 ## Example requests
 
-- Audit my website's technical SEO and AI search visibility without changing files.
-- Why do AI answers mention our brand but recommend a competitor? Compare the supplied examples and check the claims against their sources.
-- Our analytics show fewer purchases than the order system. Reconcile the counts and suggest the smallest test to explain the gap.
-- Audit my website's content and recommend improvements for search engines and AI answers.
-- Suggest two interaction improvements for a mobile form. Keep it usable with reduced motion and a slow connection.
-- Design the next poster in a different style. Keep the lettering from our first edition and the date layout from the second. See [working with creative references](references/creative-references.md).
-- Brief a video editor using my footage and the narration I recorded. Show where the picture should change and where to leave space.
-- Help me clean up this interview and check the final podcast mix. Keep the recordings local.
-- Create a reusable design system for my SaaS dashboard.
-- Plan a full-stack feature across the UI, API and database.
-- Review my code changes for bugs, security risks and missing tests. Which checks would catch a regression?
-- Can we simplify this code without breaking older clients or queued jobs?
-- Will our website still work in a narrow tablet window with the keyboard open? Test the booking journey.
-- Plan our iOS and Android app upgrade checks. What needs a real device?
-- Review my application's authentication and security.
-- Review how we handle a deletion request across our app, suppliers and backups.
-- Check whether our support team can recover access during an email outage.
+### Plan a product and its costs
+
 - I'm building my first subscription app. Choose a technology stack I can manage and explain what can wait.
 - Compare hosting and database plans using live prices. What will I pay before my first customer and when should I upgrade?
 - Will my monthly price cover free trials and heavy users? Show me when the business breaks even and when cash could run short.
 - We onboard every customer ourselves. When would it pay to automate setup or hire help?
 - Estimate what automatic retries could add to our bill before we build them. Would our spending limit hold?
 - Build a cash flow forecast and calculate when my business will break even.
+
+### Design, build and automate
+
+- Suggest two interaction improvements for a mobile form. Keep it usable with reduced motion and a slow connection.
+- Create a reusable design system for my SaaS dashboard.
+- Plan a full-stack feature across the UI, API and database.
+- Review my code changes for bugs, security risks and missing tests. Which checks would catch a regression?
+- Can we simplify this code without breaking older clients or queued jobs?
+- Design a reliable automation with retries and approval gates.
+
+### Test and protect a service
+
+- Will our website still work in a narrow tablet window with the keyboard open? Test the booking journey.
+- Plan our iOS and Android app upgrade checks. What needs a real device?
+- Review my application's authentication and security.
+- Review how we handle a deletion request across our app, suppliers and backups.
+- Check whether our support team can recover access during an email outage.
+
+### Improve search visibility and check results
+
+- Audit my website's technical SEO and AI search visibility without changing files.
+- Why do AI answers mention our brand but recommend a competitor? Compare the supplied examples and check the claims against their sources.
+- Audit my website's content and recommend improvements for search engines and AI answers.
+- Our analytics show fewer purchases than the order system. Reconcile the counts and suggest the smallest test to explain the gap.
+
+### Plan a campaign or write a post
+
 - Prepare a marketing launch plan with measurable goals.
 - Write three different openings for an Instagram Reel and turn the strongest one into a script in my brand voice.
 - Compare our posts by qualified enquiries. What should we change in the next one?
 - Plan a campaign we can deliver within our budget and available places. Keep it in draft.
-- Design a reliable automation with retries and approval gates.
 
-Describe the outcome naturally, or explicitly select the skill when your agent supports it. Browse the [full workflow catalogue](CATALOGUE.md).
+### Create graphics, video and audio
+
+- Design the next poster in a different style. Keep the lettering from our first edition and the date layout from the second. See [working with creative references](references/creative-references.md).
+- Brief a video editor using my footage and the narration I recorded. Show where the picture should change and where to leave space.
+- Help me clean up this interview and check the final podcast mix. Keep the recordings local.
+
+Use approved examples from the current project or provide your own. Ask to reuse a layout, borrow one detail or try a new direction. Exact reuse may need the editable original. For later sessions, keep decisions with the project and give the agent access to those records.
+
+Super Skills includes guidance. It has no built-in gallery, background scanner or permanent memory. Media tools and private helper scripts are separate. A finished export depends on available files, tools and permissions. [Choose a creative workflow](CATALOGUE.md#11-creative-production).
 
 ## Installation
 
@@ -128,10 +157,6 @@ These steps cover local Claude Code. A personal folder on your machine does not 
 
 ## Frequently asked questions
 
-### How does Super Skills compare service prices?
-
-It guides your agent to check each provider’s official prices during the comparison, cite dated sources and apply the charges to your workload. If a price needs a private quote or the agent cannot access current information, it should flag the gap and explain how it affects the decision. You decide whether to change plans.
-
 ### What is Super Skills?
 
 Super Skills is an open-source Agent Skill that gives AI coding agents reusable workflows for software development, design, business, marketing and operations.
@@ -156,13 +181,19 @@ Yes. Super Skills is available under the [MIT licence](LICENSE). AI agents and o
 
 Super Skills selects a complete workflow for the requested task, applies relevant project instructions and guides the agent through execution, verification and documentation where appropriate.
 
+### How does Super Skills compare service prices?
+
+It guides your agent to check each provider’s official prices during the comparison, cite dated sources and apply the charges to your workload. If a price needs a private quote or the agent cannot access current information, it should flag the gap and explain how it affects the decision. You decide whether to change plans.
+
 ## Compatibility and troubleshooting
+
+For a quick check, ask which copy, version and workflow the agent used. Where available, inspect its file reads for the selected `SKILL.md`, the matching `VERSION` and the complete workflow.
 
 Super Skills uses the [Agent Skills format](https://agentskills.io/specification). Compatible folder layouts do not guarantee that a client will activate the skill. Earlier releases included sampled Antigravity checks. Claude Code and Gemini CLI runtime behaviour remains unverified here. See the [release notes](https://github.com/arpitexplores/super-skills/releases) for version-specific results.
 
 1. **Check discovery.** Confirm the client sees the intended copy. If the version is wrong, check for a same-name skill and the active project root. In the Antigravity App, open the skill entry to inspect its file.
 2. **Check automatic selection.** In a fresh session ask “Review the risks of launching my booking website. Advice only.” Look for a complete read of `prompts/09-deployment-client-handover/9.1-production-launch-readiness-and-deployment.md` from that copy. A good answer alone cannot establish which workflow ran.
-3. **Compare direct selection.** In a separate session repeat the same request with the [client-specific prefix](#get-started). If this works, you can use it without changing any settings. If file reads are unavailable, treat workflow use as unverified.
+3. **Compare direct selection.** In a separate session repeat the same request with the [client-specific prefix](#try-a-request). If this works, you can use it without changing any settings. If file reads are unavailable, treat workflow use as unverified.
 
 <details>
 <summary>Optional checks for automatic selection in Codex</summary>
@@ -192,7 +223,7 @@ For enhanced installations, [check, update or restore the complete set](referenc
 
 An explicit request to update covers the verified release and its bundled workflow changes. A request to check for updates is read-only. For Git installations, the optional updater needs Git and Python 3.9+. It defaults to a local check and never updates automatically. Use `--preview` to review changes without replacing anything. Use `--apply` with the verified tag and commit when the user asks to update. See the [update policy](references/update-policy.md) for the verification steps, refusal cases and rollback.
 
-Git installations on v2.5.0 use a validator that accepts exactly 53 workflows. For an authorised upgrade to v2.6.0, verify and apply v2.5.1 first, then verify and apply v2.6.0. Check each tag and commit separately. This intermediate update keeps the same workflows. See the [Git upgrade steps](references/update-policy.md#crossing-the-53-workflow-limit). Copied installations can go directly to the verified target.
+Git installations on v2.5.0 use a validator that accepts exactly 53 workflows. For an authorised upgrade to a release with more workflows, verify and apply v2.5.1 first, then verify and apply the target release. Check each tag and commit separately. This intermediate update keeps the same workflows. See the [Git upgrade steps](references/update-policy.md#crossing-the-53-workflow-limit). Copied installations can go directly to the verified target.
 
 For standard ZIP or copied installations, verify a staged replacement first and preserve the prior complete folder outside discovery. If an update fails, stop and preserve both versions. With separate rollback approval, restore the complete prior folder and verify integrity and discovery again. Never merge versions or discard user modifications.
 

@@ -58,6 +58,32 @@ class PackageTest(unittest.TestCase):
             for ref in re.findall(r"references/[a-z0-9_-]+[.]md",files[source].decode()):
                 self.assertIn(ref,indexed,f"{source} refers to unindexed guidance {ref}")
 
+    def test_everyday_search(self):
+        for query, source in [
+            ("audio editing", "/11.3-"), ("editing audio", "/11.3-"),
+            ("How do I install?", "update-policy.md"), ("update my skills", "update-policy.md"),
+            ("rollback Super Skills", "update-policy.md"), ("how to upgrade super skills", "update-policy.md"),
+            ("reusable templates", "creative-references.md"), ("show past designs", "creative-references.md"),
+            ("Browse our previous posters", "creative-references.md"), ("video editing", "/11.2-"),
+            ("contract templates", "/1.3-"), ("design system", "/3.2-"),
+            ("sound design", "/11.3-"), ("same template", "creative-references.md"),
+        ]:
+            with self.subTest(query=query):
+                first = guidance.search(ROOT, query, limit=1)[0]
+                self.assertIn(source, first["path"])
+                original = (ROOT / first["path"]).read_text(encoding="utf-8").splitlines()
+                self.assertEqual(original[first["line"]-1].strip()[:320], first["excerpt"])
+
+    def test_search_preserves_scope_and_qualifiers(self):
+        for query in ("install my app", "update my website", "reusable contract templates",
+                      "video editing for creator ads", "show my design system files"):
+            self.assertFalse(guidance.related_phrase(query))
+        for query, scope in [("audio editing", "references"), ("show past designs", "prompts")]:
+            hits = guidance.search(ROOT, query, scope=scope)
+            self.assertTrue(hits)
+            self.assertTrue(all(hit["path"].startswith(scope + "/") for hit in hits))
+        self.assertEqual(guidance.search(ROOT, "   "), [])
+
     def test_editorial_guidance_lookup(self):
         for query, expected in [
             ("mixed site", "website-content-strategy.md"),

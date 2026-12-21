@@ -1,5 +1,7 @@
 # User-requested updates and rollback
 
+For a first installation, follow the [installation guide](../README.md#installation). For an existing copy, review the [update and rollback instructions](../README.md#updates-and-rollback). A check or preview leaves the installation unchanged.
+
 Only the direct official public repository `arpitexplores/super-skills` on GitHub is trusted by this Git updater. The existing installation must be an ordinary clean Git checkout on local `main`, from the approved origin. It must already have the current `super-skills` identity. This is not a migration tool for old standalone skills or another coordinator.
 
 ## Enhanced installation and recovery
@@ -42,7 +44,7 @@ An explicit request to update Super Skills authorises replacing the in-scope ins
 
 ## Crossing the 53-workflow limit
 
-For a Git installation with the old 53-workflow validator, a direct preview or update to v2.6.0 will fail. Do not disable validation. For a requested upgrade verify the official stable v2.5.1 tag and commit as well as the intended target. Check that both releases are available, ordered on public main and compatible with the installation. If either is missing, stop. For a preview only, compare in an isolated checkout without moving the installation.
+For a Git installation with the old 53-workflow validator, a direct preview or update to a release with more workflows (v2.6.0 onwards) will fail. Do not disable validation. For a requested upgrade verify the official stable v2.5.1 tag and commit as well as the intended target. Check that both releases are available, ordered on public main and compatible with the installation. If either is missing, stop. For a preview only, compare in an isolated checkout without moving the installation.
 
 Apply v2.5.1 first with the installed updater. Verify its local check and version, then invoke its updater in a new process for the target. Verify and report both steps. Stop on any failure. Each step records its immediate predecessor. A rollback after the second step returns to v2.5.1 with the previous 53 workflows, not directly to v2.5.0. Do not assume this path covers old standalone skills or other incompatible packages.
 
