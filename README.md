@@ -18,7 +18,7 @@ Both editions include the same workflows. Choose **Standard** for one folder and
 
 **To install**, paste this into your agent. Replace the edition preference if you want Standard.
 
-> Install Super Skills from https://github.com/arpitexplores/super-skills using the latest stable release. Check for existing or shared copies first. Verify the official tag, commit and package before running any scripts. Follow the release's installation guide. Prefer Enhanced if compatible. Show me the location and ask before installing or switching layouts. Verify the result and tell me how to try it in a fresh chat. Leave other skills and settings alone. Do not install extra tools.
+> Install Super Skills from https://github.com/arpitexplores/super-skills using the latest stable release. Check for existing or shared copies first. Verify the official tag and commit. For Enhanced, check the ZIP against the published SHA-256 before extracting it. Verify the package before running any scripts. Follow the release's installation guide. Prefer Enhanced if compatible. Show me the location and ask before installing or switching layouts. Verify the result and tell me how to try it in a fresh chat. Leave other skills and settings alone. Do not install extra tools.
 
 The included guidance needs no extra skills, subscriptions or connected accounts. Optional integrations depend on your tools and permissions.
 
@@ -127,9 +127,11 @@ The Google entry above is for Antigravity. [Gemini CLI](https://geminicli.com/do
 
 ### Enhanced installation
 
-Use the release asset `super-skills-enhanced.zip`. Follow the [verification, preview and installation instructions](references/update-policy.md#enhanced-installation-and-recovery) from a separate staging folder. The installer creates the main folder and matching shortcuts in the same skills directory. Keep the recovery folder outside that directory. Never merge a ZIP into your skills directory.
+Download `super-skills-enhanced.zip` from the verified release. **Before extracting it**, compare the file’s SHA-256 (its digital fingerprint) with the one in the release notes. Stop if it is missing or different. Check the archive entries for unsafe paths and links. Extract only into a new, empty staging folder outside your skills directory.
 
-In a fresh chat, try “Can this release go live?” If the agent skips the skill, use the [direct command](#get-started). In Codex you can also choose a specific shortcut such as `$assess-launch-readiness-and-deployment-super-skills`. Automatic selection varies with the client and the request. For work where the checks matter, start with the direct command. For example, in Codex try `$super-skills Compare our current and proposed hosting bills. Show which charges would actually change.`
+Follow the [verification, preview and installation instructions](references/update-policy.md#enhanced-installation-and-recovery) from that folder. The installer creates the main folder and matching shortcuts in the same skills directory. Keep the recovery folder outside that directory. Never merge a ZIP into your skills directory.
+
+In a fresh chat, try “Can this release go live?” If the agent skips the skill, use the [direct command](#try-a-request). In Codex you can also choose a specific shortcut such as `$assess-launch-readiness-and-deployment-super-skills`. Automatic selection varies with the client and the request. For work where the checks matter, start with the direct command. For example, in Codex try `$super-skills Compare our current and proposed hosting bills. Show which charges would actually change.`
 
 For example, if a request about fingers slipping in an animation misses the video workflow, try `$super-skills Review the grip and release in this animation.` In Codex with Enhanced you can also use `$create-graphics-and-video-briefs-super-skills`. Check whether the agent saw the entry, read the video workflow and addressed the movement. A useful answer alone cannot confirm automatic selection.
 
