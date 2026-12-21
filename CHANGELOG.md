@@ -2,7 +2,7 @@
 
 ## 3.5.0
 
-- Choose an edition, find examples by task and request the right workflow directly. The optional offline search recognises more everyday phrases for media, templates and installation.
+- Install Super Skills with or without task shortcuts, find examples by task and request the right workflow directly. The optional offline search recognises more everyday phrases for media, templates and installation.
 - Reuse an approved template, adapt a familiar look or choose a different idea for a series. Carry specific feedback forward within its agreed scope.
 - Organise project examples, combine selected details from different sources and compare motion or sound at the same moment in the story after an edit.
 
@@ -11,7 +11,7 @@
 - Check generated images against real product evidence. Review requested edits and protected details separately. Verify poster layout at viewing size and check the exported dimensions.
 - Direct illustrated stories and edits of existing footage. Compare the clean cut with graphics, check action, material detail and timing, and preserve what works when revising or shortening a film.
 - Plan shots and sound together, turn recordings into self-contained clips and check captions, picture and mix in the export. Suggest optional tools only where useful and obtain approval before installing.
-- Add a sound design and audio workflow for editing recordings, checking transcripts, mixing supplied narration, music and effects, and handing over separate tracks. Both editions include 55 workflows. Enhanced keeps its existing 20 shortcuts and adds one for audio.
+- Add a sound design and audio workflow for editing recordings, checking transcripts, mixing supplied narration, music and effects, and handing over separate tracks. Super Skills includes 55 workflows. The 20 existing shortcuts remain available alongside a new audio shortcut.
 - Adapt openings and scripts to the audience, preserve mixed-language meaning and commercial conditions, and compare creative alternatives against the same evidence.
 - Suggest optional interface feedback, including loading and confirmation states, with attention to accessibility and reduced motion.
 - Check API and database permissions, file handling and delayed replacements. Compare early website results and missing enquiries with launch evidence.
@@ -23,7 +23,7 @@
 - Check project setup and required settings without imposing a file layout. Diagnose slow interactions and verify that rapid edits settle correctly.
 - Review applicable launch disclosures, complaints routes, fees, tracking choices and account deletion against actual behaviour.
 - Connect audience intent to the story, pacing, caption, ad format and destination. Recheck rights for paid use.
-- Research credible discovery channels for the actual market and distinguish search evidence from business outcomes. Both editions retain 54 workflows.
+- Research credible discovery channels for the actual market and distinguish search evidence from business outcomes. Super Skills retains 54 workflows.
 
 ## 3.2.0
 
@@ -44,7 +44,7 @@
 
 ## 3.0.0
 
-- Choose the standard single folder or an enhanced installation with 20 task shortcuts. Both use the same 54 workflows. No plugin or personal instructions are required. Automatic selection depends on the client.
+- Install Super Skills in one folder or add 20 task shortcuts. Both downloads include the same 54 workflows. No plugin or personal instructions are required. Automatic selection depends on the client.
 - Find shortcuts for project quotes, hosting bills and recurring spreadsheet syncs. The coordinator now specifies when to check the supporting guidance for these tasks and for financial forecasts.
 - Preview, check, update and restore a copied bundle as one installation. Keep one previous version and recover interrupted changes. Existing Git installations keep their update path.
 - Use the new installation and update requests in the README. No workflow text changed.
