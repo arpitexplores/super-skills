@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.7.0
+
+- Clarify when to use each task shortcut, including file checks, subscription forecasts, previous designs and interrupted app workflows.
+- Use the requested decision to interpret short questions. Carry corrections and approvals through revisions and check uncertain results before repeating work.
+
 ## 3.6.0
 
 - Check final documents, spreadsheets and presentations. Connect subscription pricing to actual collections and catch conflicting data before revising reports.

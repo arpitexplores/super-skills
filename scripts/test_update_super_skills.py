@@ -234,6 +234,30 @@ class BundleTest(unittest.TestCase):
         set_version(self.source, "90.0.1")
         manifest(self.source)
 
+    def test_shortcuts_export_the_reviewed_metadata(self):
+        entries = integrity.discovery_entries(self.files)
+        for row in json.loads(self.files[integrity.DISCOVERY]):
+            with self.subTest(name=row["name"]):
+                text = entries[row["name"]].decode()
+                front = text.split("---\n", 2)[1]
+                description = json.loads(re.search(r"^description: (.+)$", front, re.M)[1])
+                self.assertTrue(description.startswith(row["description"]))
+                self.assertIn("Skip unrelated requests", description)
+                self.assertIn(", ".join(row["workflows"]), text)
+                self.assertIn("../super-skills/SKILL.md", text)
+
+    def test_cross_group_collision_and_missing_owner(self):
+        for duplicate in (True, False):
+            rows = json.loads(self.files[integrity.DISCOVERY])
+            group = next(row for row in rows if len(row["workflows"]) > 1)
+            other = next(row for row in rows if row is not group)
+            if duplicate:
+                other["workflows"].append(group["workflows"][0])
+            else:
+                group["workflows"].pop()
+            with self.assertRaisesRegex(ValueError, "exactly once"):
+                integrity.discovery_entries({**self.files, integrity.DISCOVERY: json.dumps(rows).encode()})
+
     def test_invalid_discovery(self):
         for key, bad in (("name", "../bad-super-skills"), ("name", "a"*60+"-super-skills"),
                          ("workflows", ["1.1", "1.1"]), ("workflows", ["42.1"]),

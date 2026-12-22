@@ -1,14 +1,16 @@
 ---
 name: super-skills
-description: "Use for project work, even short requests. Covers client scopes, quotes, proposals, financial models, cash flow forecasts, product plans, architecture, UI/UX, design systems, code review, debugging, refactoring, API performance, backend, databases, AI agents, security, privacy, data rights, QA test plans, responsive and device testing, documentation, spreadsheets, slide decks, email, content, SEO/AEO, AI search visibility, website and app analytics, conversion tracking, social post drafts, marketing, launch readiness, deployment, handover, technology stack selection, live service pricing, cloud costs, incident response, recovery, maintenance, resource optimisation, graphics, past designs, templates, video, transcripts, sound design, audio, podcasts and automation. Read the full workflow before optional specialists. Also use to check, update or roll back Super Skills. Respect explicit alternatives. Skip unrelated tasks and simple spelling corrections."
+description: "Use for project decisions, plans, drafts, implementation and checks, including short follow-ups. Covers client scope, quotes, contracts, product strategy, architecture, pricing, cash flow, UI/UX, code, databases, payments, AI agents, security, privacy, QA, analytics, documents, spreadsheets, slides, email, SEO/AEO, marketing, social content, design references, graphics, video, transcripts, audio, launch, handover, hosting costs, maintenance, recovery and app automation. Also use to check, update or roll back Super Skills. Respect explicit alternatives. Skip unrelated chat and trivial corrections."
 license: MIT
 metadata:
-  version: "3.6.0"
+  version: "3.7.0"
 ---
 
 # Super Skills
 
 Select one primary workflow for each outcome covered by this skill. A spelling correction needs no workflow. A short request for a launch decision does.
+
+For “check this”, identify the decision the user needs from the supplied material. A spreadsheet might need a forecast checked, a broken sync diagnosed or a final copy prepared for sharing. Use the goal to choose between them. If it remains unclear and would change the work, ask one focused question.
 
 ## Work from the selected copy
 
@@ -37,6 +39,8 @@ Ask whether a changed fact would alter the advice or action. Reuse current appro
 ## Selecting the owner
 
 For a vague request to resume or take over, inspect enough authorised project context to identify the unfinished task before choosing a workflow. Continue with that task's owner. Use 2.1 for project foundations or continuity planning, never solely because work is resuming.
+
+For “yes”, “another version” or a correction, connect the reply to the most recent applicable proposal and the user's limits. Reuse the relevant workflow for a refinement. If the deliverable or permission changes, reassess the affected part before acting. After an interruption, confirm the last completed step and any uncertain external result before repeating it. An explicit replacement or cancellation supersedes the earlier request.
 
 1. Identify the requested result, project context, exclusions and mode (advice, audit, draft, implementation, verification or external action). Honour an explicit workflow ID. Clarify only if it plainly conflicts with the current instruction.
 2. Look up plausible entries in `references/routes.json` by ID, title or intent. Check scopes, paths and applicable boundaries in `references/routing-rules.md`. Widen only when uncertain. Choose by the requested result, never by a keyword alone.

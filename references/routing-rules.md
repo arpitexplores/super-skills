@@ -13,6 +13,15 @@ Compare the scope of plausible entries in `references/routes.json` against the r
 - If even the final deliverable cannot be identified, ask one targeted question. Do not load many complete prompts just to compensate for ambiguity.
 - If the request is outside the catalogue, use available ordinary capabilities without pretending a matching master exists.
 
+### When the same words imply different work
+
+| Request in context | First decision |
+| --- | --- |
+| “These figures don't match.” | Check whether the dispute concerns pricing assumptions and collections (2.4), competing event records (4.7), conversion definitions (2.3) or inconsistent client copies (6.1). Ask which figure is in doubt if the context cannot resolve it. |
+| “The customer paid. Where's the order?” | For an active service failure contain the impact first (10.2). Use 4.4 for payment state, 12.1 for recovery between apps, or 4.3 for an internal job. Establish the last confirmed effect before suggesting a retry. |
+| “Try another look.” | Preserve the approved details. Browse authorised artwork or design a poster (11.1), create a standalone image (8.5), explore interface preferences (3.2) or refine the edit of a film (11.2). A reference video alone does not determine the output. |
+| “Looks good. What's next?” | Explain the next step within the current scope. Creative acceptance, technical readiness and authority to send, publish or deploy are distinct. Honour explicit permission already given for the exact action. |
+
 ## Supporting the primary workflow
 
 1. **Identify the gap.** State internally which decision depends on it. Check that prior evidence applies to the relevant version, environment, audience or scope. Preserve settled decisions unless the user reopens them or material new evidence conflicts. Distinguish missing analysis from missing facts, live proof, access or approval.

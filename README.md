@@ -37,6 +37,8 @@ For example, a request to browse past designs may go unrecognised. In Codex try 
 
 Ask which version and workflow the agent used. See [how to check](#compatibility-and-troubleshooting).
 
+For an informal request, a few words about the result can help. “Can we afford to hire?” and “Can I share this with the client?” need different checks even with the same spreadsheet. On follow-ups, say what changed and what to keep. For example, “Try another style, keep the approved price and leave it unpublished.”
+
 ## What you can do
 
 | Task | Examples |
@@ -203,6 +205,8 @@ Super Skills uses the [Agent Skills format](https://agentskills.io/specification
 
 <details>
 <summary>Optional checks for automatic selection in Codex</summary>
+
+Compare the same task in fresh sessions. Check an unrelated request and a similar task that needs a different workflow too. A client can shorten descriptions or leave out entries when space is tight. Check what was visible before changing settings. A one-off success may vary on the next attempt.
 
 [Codex CLI](https://developers.openai.com/codex/skills/) omits descriptions from the initial list by default starting in 0.176.0. The name alone may provide too little context for automatic selection. Run `codex features list` in the project directory. If `omit_skill_descriptions` exists and is enabled, try `codex --disable omit_skill_descriptions` for one session. Repeat the same natural request. This leaves saved settings unchanged.
 

@@ -1,7 +1,7 @@
 [
   {
     "name": "prepare-fixed-price-quotes-and-proposals-super-skills",
-    "description": "Prepare client quotes, fixed prices, project estimates and proposals, define scope and exclusions, or handle contracts, onboarding and changes.",
+    "description": "Scope client work, prepare a quote or fixed-price proposal, review contract terms, start a project or assess extra requests.",
     "workflows": [
       "1.1",
       "1.2",
@@ -12,7 +12,7 @@
   },
   {
     "name": "product-planning-and-market-research-super-skills",
-    "description": "Choose a technology stack, plan a product or architecture, validate demand, compare competitors and assess pricing.",
+    "description": "Decide what to build, validate demand, compare competitors and plan the product, architecture or technology stack.",
     "workflows": [
       "2.1",
       "2.2"
@@ -20,21 +20,21 @@
   },
   {
     "name": "analyse-checkout-drop-off-and-conversions-super-skills",
-    "description": "Reconcile website, app and provider totals, investigate drop-off or measure retention and outcomes.",
+    "description": "Find where customers drop out, reconcile conversion counts and measure sign-ups, purchases and retention.",
     "workflows": [
       "2.3"
     ]
   },
   {
     "name": "forecast-cash-flow-and-funding-super-skills",
-    "description": "Forecast cash balances, funding gaps or break-even, compare package profitability, assess hiring or self-service costs and audit financial models.",
+    "description": "Check pricing, hiring or profitability. Forecast cash, renewals, funding and break-even or review a financial model.",
     "workflows": [
       "2.4"
     ]
   },
   {
     "name": "design-mobile-and-web-interfaces-super-skills",
-    "description": "Plan user flows, interfaces, microinteractions, accessible feedback, visual preferences and design systems.",
+    "description": "Review or design a website, app or interface. Explore visual preferences, design systems, accessibility and interaction.",
     "workflows": [
       "3.1",
       "3.2"
@@ -42,7 +42,7 @@
   },
   {
     "name": "ai-agents-and-model-evaluation-super-skills",
-    "description": "Design AI agents, retrieval and model integrations or evaluate AI quality and operations.",
+    "description": "Build an AI agent or retrieval application, compare models, test prompts and diagnose regressions in AI answers.",
     "workflows": [
       "4.1",
       "4.6",
@@ -51,14 +51,14 @@
   },
   {
     "name": "review-security-privacy-and-data-deletion-super-skills",
-    "description": "Review authentication, permissions, privacy, data deletion or security controls.",
+    "description": "Review authentication, permissions, privacy and data rights. Check who can see, change, export or delete information.",
     "workflows": [
       "4.2"
     ]
   },
   {
     "name": "backend-apis-databases-and-payments-super-skills",
-    "description": "Design or debug APIs, databases, billing, data pipelines and integrations.",
+    "description": "Fix APIs and slow backend operations, design databases, handle payments and reconcile conflicting data pipelines.",
     "workflows": [
       "4.3",
       "4.4",
@@ -67,21 +67,21 @@
   },
   {
     "name": "code-review-and-development-super-skills",
-    "description": "Build, review or refactor application code and trace bugs across the stack.",
+    "description": "Review code, diagnose bugs, build features and refactor safely across the interface, server and data layer.",
     "workflows": [
       "4.5"
     ]
   },
   {
     "name": "review-test-coverage-and-plan-qa-super-skills",
-    "description": "Plan tests, challenge coverage and verify whether a fix prevents regressions.",
+    "description": "Check what could break, plan QA, review test coverage and verify fixes across devices, browsers and upgrades.",
     "workflows": [
       "5.1"
     ]
   },
   {
     "name": "resolve-documentation-conflicts-and-plan-email-super-skills",
-    "description": "Resolve conflicting documentation, check documents, spreadsheets or slide decks for handover, govern content or plan transactional and marketing emails.",
+    "description": "Check documents, PDFs, spreadsheets or slides before sharing. Resolve conflicting guidance or plan customer emails.",
     "workflows": [
       "6.1",
       "6.2"
@@ -89,7 +89,7 @@
   },
   {
     "name": "seo-and-ai-search-super-skills",
-    "description": "Audit or improve SEO, local discovery and AI recommendations, citations and search visibility.",
+    "description": "Audit search visibility, diagnose SEO and AI search issues, interpret reports or implement approved fixes.",
     "workflows": [
       "7.1",
       "7.2"
@@ -97,7 +97,7 @@
   },
   {
     "name": "social-media-content-super-skills",
-    "description": "Plan social calendars, write posts, repurpose content or prepare approved publishing and distribution.",
+    "description": "Plan a social calendar, write posts and Reel scripts, repurpose content or check scheduling. Keep publication separate.",
     "workflows": [
       "8.1",
       "8.3",
@@ -111,7 +111,7 @@
   },
   {
     "name": "marketing-campaigns-and-advertising-super-skills",
-    "description": "Plan growth, sales funnels, webinars, advertising and experiments or evaluate campaign results.",
+    "description": "Plan ads, campaigns, lead magnets or webinars. Review what worked, decide what to promote and test alternatives.",
     "workflows": [
       "8.2",
       "8.9",
@@ -124,7 +124,7 @@
   },
   {
     "name": "write-and-improve-website-copy-super-skills",
-    "description": "Write or revise websites, landing pages, blogs and articles for the intended audience.",
+    "description": "Write or improve website copy, a landing page, a blog post or a Medium article for its audience and purpose.",
     "workflows": [
       "8.13",
       "8.14",
@@ -134,7 +134,7 @@
   },
   {
     "name": "assess-launch-readiness-and-deployment-super-skills",
-    "description": "Assess whether a release can go live, plan deployment or rollback, or verify handover and domain setup.",
+    "description": "Decide whether to launch, deploy with approval, check domain and email setup or hand a service over to a client.",
     "workflows": [
       "9.1",
       "9.2",
@@ -143,7 +143,7 @@
   },
   {
     "name": "calculate-server-and-hosting-bills-super-skills",
-    "description": "Compare live service prices, work out monthly hosting bills, shared allowances, overages and real savings from changing usage, or plan cloud infrastructure.",
+    "description": "Estimate hosting bills, compare providers, cut resource costs or plan servers, scaling and deployment infrastructure.",
     "workflows": [
       "9.4",
       "10.1"
@@ -151,14 +151,14 @@
   },
   {
     "name": "incident-recovery-and-maintenance-super-skills",
-    "description": "Investigate incidents, restore service or plan ongoing maintenance and support.",
+    "description": "Investigate a live failure, restore service, check what was affected and plan maintenance to prevent a repeat.",
     "workflows": [
       "10.2"
     ]
   },
   {
     "name": "create-graphics-and-video-briefs-super-skills",
-    "description": "Plan or produce brand graphics, poster templates, creative reference libraries, editable artwork, generated images, motion, video and video transcripts.",
+    "description": "Browse past designs, create graphics or images, plan and edit video, produce creator ads or transcribe speech from a video.",
     "workflows": [
       "8.4",
       "8.5",
@@ -168,14 +168,14 @@
   },
   {
     "name": "automate-spreadsheet-sync-and-app-workflows-super-skills",
-    "description": "Automate recurring work across apps, sync spreadsheet rows to other tools, prevent duplicates and recover missed changes after retries.",
+    "description": "Connect apps, sync records and prevent duplicates. Recover missed changes or a lost confirmation before retrying.",
     "workflows": [
       "12.1"
     ]
   },
   {
     "name": "sound-design-and-audio-production-super-skills",
-    "description": "Edit recordings, restore podcasts, transcribe speech, mix supplied narration and music, or design sound effects.",
+    "description": "Edit recordings or podcasts, transcribe audio, restore speech, design sound effects or mix music and narration.",
     "workflows": [
       "11.3"
     ]
