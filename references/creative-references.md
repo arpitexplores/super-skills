@@ -44,6 +44,38 @@ For a poster with type around a wheel, let the rim draw the eye to the title, st
 
 Compare like with like. Keep the original, identify both versions and inspect full frames and critical details. Compare on a shared clock for matching edits. After retiming, compare the same action at its own time in each version, then check the new cue and reading time in real playback. A click following a latch should move with the latch. A deliberate pause may be essential.
 
+## Production planning for mixed media and AI video
+
+Start with the agreed result, audience, available material and stopping point. Before investing in extra planning, suggest the smallest useful approach. Say what it adds, what can be skipped and how much assistant work or generation it involves. Reuse existing decisions. An explicit request for a script is enough to write it. Agree any additional boards, reference images, variants or substantial analysis before doing them. Offer one combined decision when practical.
+
+- **One action.** An approved image, a short movement description and a clear finish may suffice. Keep the camera still if the hand or product tells the story. Skip a character sheet for a single anonymous gesture.
+- **A sequence.** Write the visible change and ending first. Work backwards to what the viewer needs to see. Pair each beat with the available picture, exact words if any, timing and sound. Mark missing coverage. Use existing stills or written panels to test a difficult transition. Offer a timed rough cut when pace could change the plan.
+- **Returning subjects.** A small character sheet or product reference can save repeated corrections. Identify the approved view for appearance, another for scale or pose only if needed, and which details may change. A style reference gives no permission to copy a likeness or upload a photograph.
+
+For example, “I can plan this from your two photos and repair clip. A three-panel written storyboard would help decide where to reveal the result. It uses some assistant allowance. No new images or paid video are needed. Shall I include it and stop at the plan?”
+
+### Match the script to the material
+
+Give each shot a job. Mark the source version and usable interval, whether it shows a fact or illustrates an idea, and what still needs approval or recording. Keep exact words, prices and branding editable. Never invent an outcome to bridge a gap.
+
+| Beat in a twelve-second workshop film | Source and check |
+| --- | --- |
+| 0–2 s · Where is the split? | Hold a clear photograph. Leave the damaged edge visible. |
+| 2–9 s · The repair | Stay with the recorded action through contact and release. Use a wider cut if the tool leaves the portrait crop. |
+| 9–12 s · The result | Show a verified matching detail and allow reading time. If the repair is unproved, end on the observed step and change the promise. |
+
+For unrelated material use separate chapters or a montage. A continuous score can link places. A sound effect across a cut can falsely suggest the same machine or event. Try a clean cut first. Preserve approved movement, including deliberate stillness.
+
+### Direct and check a generated shot
+
+Choose text for an open exploration, an approved start frame for fixed composition, or supported references for recurring subjects. Label each input by role. A sheet for the reviewer may need separate, uncluttered views for the model. Only specify an end frame when it matters and the tool supports it. Check the starting frame before asking for movement.
+
+Describe what starts where, what moves relative to the camera and what must stay fixed. For example, “The gloved hand turns the brass knob once. The pointer stops at the white mark. The grip releases and the hand leaves to the right. Hold the dial still.” Check grip, resistance, reflections, occlusion and the settled end. Generated motion can illustrate this idea but cannot prove a real mechanism works.
+
+Across a cutaway, compare the last reliable state with the return. A courier exits right carrying a green bag on the left shoulder. At the next doorway check travel direction, shoulder, strap, load, light and expression. A deliberate change needs a visible cause or a clear break in time. Check the surrounding shots again after replacing one.
+
+For any external generation follow [video service approvals and recovery](specialist-policy.md#video-service-approvals-and-recovery). For mixed formats, changed timing or flawed takes use [mixed footage and generated takes](sound-and-picture.md#mixed-footage-and-generated-takes).
+
 ## Optional production checks
 
 Use available, authorised tools only when they reduce work. Inspect selected local media against the brief, make labelled previews or compare versions. Preserve originals, write derivatives separately and check that previews match the current sources. Keep paths, links and embedded text within the agreed scope. Avoid remote processing without approval. If a tool or source is unavailable, use the accessible material and name any unchecked result. Silence, held frames and repeated layouts can be intentional. Separate measured properties, creative review and owner approval.

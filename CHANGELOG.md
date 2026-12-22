@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.9.0
+
+- Plan a film around available photographs, recordings and graphics. Agree how much preparation is useful and what each shot needs to show.
+- Keep people, products and settings consistent across scenes. Check the full action and preserve usable footage before commissioning another take.
+- Separate planning, upload and generation decisions. Check costs, recover interrupted jobs and offer a way to continue without connecting a service.
+
 ## 3.8.0
 
 - Resume projects from existing evidence, keep completed and cancelled work closed and carry approved exceptions across deliverables.

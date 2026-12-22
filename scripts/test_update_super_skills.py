@@ -67,6 +67,12 @@ class PackageTest(unittest.TestCase):
             ("Browse our previous posters", "creative-references.md"), ("video editing", "/11.2-"),
             ("contract templates", "/1.3-"), ("design system", "/3.2-"),
             ("sound design", "/11.3-"), ("same template", "creative-references.md"),
+            ("Combine photos and footage", "creative-references.md"),
+            ("How do I plan a Reel?", "creative-references.md"),
+            ("Character sheet", "creative-references.md"),
+            ("AI video budget", "specialist-policy.md"),
+            ("Video job recovery", "specialist-policy.md"),
+            ("Mixed footage", "sound-and-picture.md"),
         ]:
             with self.subTest(query=query):
                 first = guidance.search(ROOT, query, limit=1)[0]
@@ -76,7 +82,8 @@ class PackageTest(unittest.TestCase):
 
     def test_search_preserves_scope_and_qualifiers(self):
         for query in ("install my app", "update my website", "reusable contract templates",
-                      "video editing for creator ads", "show my design system files"):
+                      "video editing for creator ads", "show my design system files",
+                      "storyboard for a creator ad", "AI video budget for a website"):
             self.assertFalse(guidance.related_phrase(query))
         for query, scope in [("audio editing", "references"), ("show past designs", "prompts")]:
             hits = guidance.search(ROOT, query, scope=scope)

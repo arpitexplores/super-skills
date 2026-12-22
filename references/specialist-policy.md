@@ -59,6 +59,27 @@ The register records source reviews only. A directory, popularity or example ren
 
 Explain the benefit and trade-off in the user's terms. For example, “Your editor can export each language by hand. A template could reuse the layout, but we would need to check the renderer and font licences first. I can prepare the timing sheet now.” If setup is permitted for consideration, follow the installation checks above. Keep unverified options conditional and continue the supported work.
 
+## Video service approvals and recovery
+
+Start with the user's preferred editor and existing access. For a missing shot, offer an available recording, a simpler edit or a prompt and settings the user can take away. If generation would help, recommend a suitable route and explain why. A short comparison is useful when cost, control or privacy differs.
+
+| Route | Check before relying on it |
+| --- | --- |
+| User-run website or authorised browser control, for example Google Flow | Confirm the active account, model, reference controls, outputs per click, data settings and quoted credits. Respect manual sign-in. A website plan may not cover API use. |
+| Direct connector such as Higgsfield or Runway | Check the actual assistant tools for estimates, upload, generation, status and file retrieval. A listing or developer connector may lack generation. Check whether web allowances carry over. |
+| Multi-model service or API such as fal | Verify the exact model, allowed media, billing unit, retention, result expiry and automatic retries. Check any difference between the connector and the API. |
+| Local generation | Check hardware, storage, model terms and whether any step sends data away. Obtain permission before installing or downloading. |
+
+**Agree a limit.** Separate assistant usage for planning and review from image allowances, video credits, subscription charges and extras such as audio or enlargement. State what is included and what is uncertain. Do not promise exact token use or convert credits to money without a reliable rate. Check the current quote for the actual settings. Include all outputs and chargeable retries. Muting later does not reduce the generation charge.
+
+**Separate the decisions.** Confirm the permitted source, recipient, account and purpose before upload, even for a quote. Check whether passing a local path sends the file automatically. Use only a verified non-generating estimate. Keep connection, upload, identity training, generation and publication permissions distinct. Respect an existing scoped allowance without repeated questions. Never infer it from creative approval, a plugin permission or an available balance.
+
+For example, “One five-second take using the approved still, up to 12 credits, no retries or extras. I’ll stop at the preview.” Start with the riskiest approved shot. If the quote changes outside the agreement, the price is unknown or a required ceiling cannot be enforced, pause that operation and offer the local alternative. A manual handoff still needs to flag uncertain costs.
+
+**Track attempts.** Record the approved settings, take, request ID and amount reserved in the existing production notes. Count pending charges against the limit. After a lost reply, look up the original request or account history before considering another submission. If its state remains unknown, hold the retry. A cancellation request does not establish cancellation or a refund. Reconcile late results once, even after a restart. Never replace a newer approved edit with a late take.
+
+Retrieve the authorised original before expiry, verify it opens and record actual charges or unresolved amounts. Keep links containing access tokens private. Compare total spend including rejected takes with usable source seconds before retiming, when useful. If none survived, report the spend and reason. Ask before expanding the agreed scope.
+
 ## Approved specialist installation destination
 
 **Default to shared, user-level installation** for a trusted reusable skill after the owner explicitly approves installing that particular specialist. For supported local Codex installations, target `~/.agents/skills/<skill-name>/`. Reuse an existing healthy installation if present, and never create duplicate user-level registrations merely because older skills are under `~/.codex/skills/`.

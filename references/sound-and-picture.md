@@ -69,6 +69,16 @@ Compare the clean cut and the single addition with the same timing and sound. Ch
 
 **Replacing a guide score.** A skate lands two seconds in and rolls to a stop near the end. Keep the landing, roll and background separate from guide music when replacement is planned. Include the silence before contact and the full decay. On a copy, mute the guide and check that only the intended material remains. Listen for bleed or duplicated drums in effects and returns. Add the alternative once, then replay the opening, landing and tail in the decoded file at a realistic listening level. Check the sound still fits the action. Restore the approved selection on the intended version. If only a stereo master remains, request the original parts or agree a rebuild before promising a clean swap. Skip extra exports when a final mix is all that is needed.
 
+## Mixed footage and generated takes
+
+Check the source against the delivery frame before styling. A portrait photo, a landscape clip and a screen recording may differ in rotation, colour range, cadence and audio start. Choose the output clock deliberately. Preserve real elapsed time when matching frame rates unless a speed change is intended. Inspect highlights, skin, edges and transparent graphics on the actual export. Check the last frame of each source against the promised hold. A preview can freeze where the export goes black.
+
+Review the whole movement at normal speed, then inspect the approach, contact, release, occlusion and tail closely. Check in particular for added fingers, changing labels, sliding support, repeated liquid, displaced shadows and invented sounds. After interpolation check every risky crossing again. Compare the action clean and with text, muted and with the mix.
+
+Preserve the original and mark the usable interval. If a hand doubles only after the action resolves, trim the tail or hold a clean frame. If contact itself fails, use another verified take, show a separate illustration or revise the claim. Never hide missing proof behind a cut. Recheck adjoining frames, music cues and reading time before proposing another paid take.
+
+Keep generation, recorded footage and graphic effects identifiable in the handoff. Check relevant disclosure requirements before delivery. Describe which frames, movement, sound and destination previews were actually reviewed. Distinguish a mixed edit, a simulated job and a verified generation.
+
 ## Sync drift and finishing
 
 Check matching visible and audible events in the source, timeline and actual export. Compare a second player when the symptom could be playback-specific.

@@ -58,6 +58,8 @@ PHRASES = (
     (r'(?:missed webhooks?|duplicate webhooks?|webhook retr(?:y|ies)|integration recovery)', 'recovering a provider integration'),
     (r'(?:audio editing|edit(?:ing)? audio|edit (?:an )?interview)', 'audio editor'),
     (r'(?:video editing|edit(?:ing)? video)', 'video and motion production director'),
+    (r'(?:(?:combine|mix) (?:photos|stills|photographs) and (?:video|footage)|plan (?:a )?(?:reel|video)|(?:video )?storyboards?)', 'production planning for mixed media'),
+    (r'(?:(?:ai )?video (?:budget|credits|job recovery|generation costs?))', 'video service approvals and recovery'),
     (r'(?:show|browse|find|compare) (?:past|previous|old) (?:designs|posters|graphics|styles)', 'visual catalogue'),
     (r'(?:reusable|poster|graphic|design) templates?', 'creative references, templates'),
     (r'(?:install|installation|set up)(?: (?:super )?skills)?', 'for a first installation'),
