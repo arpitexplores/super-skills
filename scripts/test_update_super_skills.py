@@ -173,6 +173,19 @@ class PackageTest(unittest.TestCase):
                 matches = guidance.search(ROOT, query, scope="references")
                 self.assertIn("references/" + expected, [hit["path"] for hit in matches])
 
+    def test_continuity_lookup(self):
+        for query in ("resume project", "pick up where we left off", "fresh chat",
+                      "conflicting records", "changed requirements", "late receipt"):
+            with self.subTest(query=query):
+                hits = guidance.search(ROOT, query, scope="references")
+                self.assertEqual(hits[0]["path"], "references/project-continuity-and-review.md")
+
+    def test_continuity_lookup_keeps_qualifiers(self):
+        for query in ("resume project budget", "late receipt tax", "fresh chat widget"):
+            self.assertEqual(guidance.related_phrase(query), "")
+        self.assertTrue(all(hit["path"].startswith("prompts/") for hit in
+                            guidance.search(ROOT, "resume project", scope="prompts")))
+
     def test_privacy_and_recovery_lookup(self):
         for query, expected in [
             ("rights request", "privacy-and-data-governance.md"),

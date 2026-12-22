@@ -13,6 +13,12 @@ Compare the scope of plausible entries in `references/routes.json` against the r
 - If even the final deliverable cannot be identified, ask one targeted question. Do not load many complete prompts just to compensate for ambiguity.
 - If the request is outside the catalogue, use available ordinary capabilities without pretending a matching master exists.
 
+### Work that crosses stages
+
+For a multi-part request, identify what the user will actually receive. A recommendation may depend on several checks but still need only one answer. A revised document and a customer message each need their own review. A supporting calculation can serve both. Do not start every possible phase of a project.
+
+When one input changes, follow it through the outputs and check any remaining exceptions. If a workshop moves, check the registration page, calendar, reminder and any dependent event. A queue may require separate authority. Keep the unrelated event's date and flag a broken sequence. Before closing, reconcile what was requested, completed, held or withdrawn. Keep this check internal when a direct answer suffices.
+
 ### When the same words imply different work
 
 | Request in context | First decision |

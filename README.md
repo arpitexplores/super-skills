@@ -54,6 +54,13 @@ For an informal request, a few words about the result can help. “Can we afford
 
 ## Example requests
 
+### Continue a project
+
+- Pick up from our project notes. Check what was actually completed, keep cancelled work closed and finish the outstanding draft. Do not send it.
+- The start date changed for new customers only. Update the proposal and draft an email. Tell me which other items need attention before launch.
+
+See [project continuity and review](references/project-continuity-and-review.md) for examples of conflicting records and interrupted work.
+
 ### Plan a product and its costs
 
 - I'm building my first subscription app. Choose a technology stack I can manage and explain what can wait.

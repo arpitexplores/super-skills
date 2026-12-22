@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.8.0
+
+- Resume projects from existing evidence, keep completed and cancelled work closed and carry approved exceptions across deliverables.
+- Resolve conflicting sources, check late confirmations and explain which actions still need a decision. Keep unsupported claims out of short drafts.
+- Find continuity guidance with everyday phrases in the optional offline search.
+
 ## 3.7.0
 
 - Clarify when to use each task shortcut, including file checks, subscription forecasts, previous designs and interrupted app workflows.

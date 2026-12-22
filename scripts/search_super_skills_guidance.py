@@ -51,6 +51,9 @@ STOPWORDS = frozenset('a an and are as at be by for from how in into is it of on
 # Expand only short, complete queries. A qualifier such as "contract" or
 # "app" changes the intent. Keep literal hits and the caller's source scope.
 PHRASES = (
+    (r'(?:resume (?:a )?project|fresh (?:chat|thread)|pick up where we left off|continue (?:a )?project)', 'resume from evidence'),
+    (r'(?:conflicting (?:records|documents)|changed requirements)', 'conflicting records and changing requirements'),
+    (r'(?:late receipts?|cancelled work)', 'late receipts and cancelled work'),
     (r'(?:check |review )?(?:spreadsheets?|slide decks?|presentations?|file handover|workbooks?)', 'final checks for documents'),
     (r'(?:missed webhooks?|duplicate webhooks?|webhook retr(?:y|ies)|integration recovery)', 'recovering a provider integration'),
     (r'(?:audio editing|edit(?:ing)? audio|edit (?:an )?interview)', 'audio editor'),

@@ -32,6 +32,8 @@ Test the nearest exception or boundary. Suppose orders placed before noon qualif
 
 Check the explanation as closely as the proposed wording. When an outcome is uncertain, ask whether both outcomes remain possible under each sentence. Say what someone can do and what remains undecided in separate sentences. “We cannot guarantee delivery today” leaves delivery possible. “We guarantee no delivery today” rules it out. Avoid compressing the distinction into a list of clauses.
 
+A fee schedule saying “delivery costs extra” establishes a price condition. It does not confirm delivery to a particular postcode. If the area is unknown, avoid promising service there. Give the verified terms and a useful next step. Preserve that qualification in headlines, translated copy and later variants.
+
 ## Reader checks
 
 Use a realistic situation and an expected answer derived independently of the draft. Where only the assistant is available, simulate a first reading and state the limit when reporting it. An AI prediction is not an observation of readers. For actual testing, use authorised participants and ask them to find, explain, choose or do something without giving away the solution. Check correctness separately from confidence.

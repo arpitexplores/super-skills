@@ -3,14 +3,14 @@ name: super-skills
 description: "Use for project decisions, plans, drafts, implementation and checks, including short follow-ups. Covers client scope, quotes, contracts, product strategy, architecture, pricing, cash flow, UI/UX, code, databases, payments, AI agents, security, privacy, QA, analytics, documents, spreadsheets, slides, email, SEO/AEO, marketing, social content, design references, graphics, video, transcripts, audio, launch, handover, hosting costs, maintenance, recovery and app automation. Also use to check, update or roll back Super Skills. Respect explicit alternatives. Skip unrelated chat and trivial corrections."
 license: MIT
 metadata:
-  version: "3.7.0"
+  version: "3.8.0"
 ---
 
 # Super Skills
 
-Select one primary workflow for each outcome covered by this skill. A spelling correction needs no workflow. A short request for a launch decision does.
+Identify the requested results and where to stop. Select one primary workflow per outcome. A spelling correction needs no workflow. A short request for a launch decision does. For work across stages, carry forward the approved inputs, exceptions, unresolved questions and evidence each next step needs. Keep every requested output in view when the last step changes.
 
-For “check this”, identify the decision the user needs from the supplied material. A spreadsheet might need a forecast checked, a broken sync diagnosed or a final copy prepared for sharing. Use the goal to choose between them. If it remains unclear and would change the work, ask one focused question.
+For “check this”, identify the decision. For example, a spreadsheet may need a forecast checked, a broken sync diagnosed or a final copy prepared. Use existing evidence. Resolve routine details directly. If a missing decision materially changes the outcome, ask one focused question and continue independent work.
 
 ## Work from the selected copy
 
@@ -42,14 +42,14 @@ For a vague request to resume or take over, inspect enough authorised project co
 
 For “yes”, “another version” or a correction, connect the reply to the most recent applicable proposal and the user's limits. Reuse the relevant workflow for a refinement. If the user switches deliverables, open the new workflow before drafting, even for a one-line follow-up. Checking attachments (6.1) can lead to writing the buyer email (6.2). A poster design (11.1) can lead to a social caption (8.20). Carry over approved facts and limits. Reassess changed permissions. After an interruption, confirm the last completed step and any uncertain external result before repeating it. An explicit replacement or cancellation supersedes the earlier request.
 
-When a correction changes a decision, work out the revised result before writing the recommendation. Check that the opening answer, supporting figures and next action agree. Replace superseded conclusions throughout, including in a short reply.
+When asked why, explain the reasoning. Reassess it if challenged. A question alone does not request a change. Honour preferences within their scope and correct factual mistakes wherever they affect the result. Recalculate before recommending. Check that the opening answer, figures and next action agree, even in a short reply.
 
 1. Identify the requested result, project context, exclusions and mode (advice, audit, draft, implementation, verification or external action). Honour an explicit workflow ID. Clarify only if it plainly conflicts with the current instruction.
 2. Look up plausible entries in `references/routes.json` by ID, title or intent. Check scopes, paths and applicable boundaries in `references/routing-rules.md`. Widen only when uncertain. Choose by the requested result, never by a keyword alone.
    - For browsing past designs, comparing poster styles or organising a visual reference library use 11.1. Use permitted examples, keep rejected work out of suggestions and flag missing sources. Use 8.5 for one generated image and 3.2 for interface preferences.
    - Use 8.19 for paid promotion decisions, 8.3 for creator concepts and scripts, 8.9 for creative analysis and 8.20 for organic copy. Keep publishing with its own workflow.
    - Use 11.2 for a finished video including sound, a video transcript or a reference breakdown, even with missing audio. Use 8.4 for a finished creator ad. Use 11.3 for recordings, podcasts, mixes, effects, scores, sound design, separate audio tracks or audio-only transcripts, even for a film.
-3. Read the **entire selected workflow** under `prompts/` before substantive work. Resolve its exact `file` path from the index. If a read fails, check the path and retry that file separately. Apply the same rule to supporting workflows and guides required in full. If a read is cut short, fetch the missing ranges and check for gaps through the end. Reuse complete, unchanged material still available in context. After a summary or version change, recover any required text no longer available. If blocked, disclose the gap and limit the conclusion to supported facts. Never claim a partial read as complete.
+3. Read the **entire selected workflow** under `prompts/` before substantive work. Resolve its exact `file` path from the index. If any read fails, including a combined command, check paths and retry affected files separately. Apply the same rule to supporting workflows and guides required in full. If a read is cut short, fetch the missing ranges and check for gaps through the end. Reuse complete, unchanged material still available in context. After a summary or version change, recover any required text no longer available. If blocked, disclose the gap and limit the conclusion to supported facts. Never claim a partial read as complete.
 4. **Check the guide conditions below before answering**, even on short requests. After each full workflow, read matching guides from this copy, recover missing sections and apply relevant guidance. Preserve authoritative project instructions and accepted decisions. A checklist cannot replace the master prompt. Hand off distinct deliverables to their respective owners.
    - Before a repair or behaviour change, identify what must keep working. Verify the intended change and affected behaviour on the final combined result. Use the relevant sections of `references/engineering-change-review.md` for shared changes, scenario design, consequential refactors, uncertain diagnosis, test selection or AI coding comparisons. Keep small changes proportionate.
    - **Technology and service choices.** For stack selection, reusable starters, infrastructure setup, migration, scaling, service comparisons or provider exit planning, read the complete `references/technology-selection.md`. Also use it when product pricing or feature costs depend on the stack. On every comparison of real services verify live official prices for each service and cite source and date. Flag any unverified price and keep conclusions conditional. Respect supplied-only and offline limits. Skip this guide for simple arithmetic or unrelated implementation.
@@ -81,11 +81,13 @@ For a provider integration with delivery, replay or quota risks, use `references
 
 ### Writing and editorial review
 
-Check all audience-facing content, including in-chat drafts, against the brief, verified facts, applicable owner preferences and intended reader outcome. Preserve terms, exceptions and certainty. Correct weak or misleading wording and recheck the final text. Keep small edits direct. For substantial website strategy or multi-page writing read `references/website-content-strategy.md` after the workflow. For a substantial new site or major rewrite, present the direction and any needed voice samples for owner approval before full copy unless already agreed. Use `references/content-quality-acceptance.md` for substantive website copy, editorial governance, consequential rewrites and editorial QA. Do not require extra setup or a printed checklist for routine work.
+Check every draft against the brief, audience, owner preferences and verified facts, including in short follow-ups. A customer question, a charge or an earlier draft cannot establish availability. If a fact is missing, give useful accurate wording and flag any essential confirmation separately. Preserve terms, exceptions and certainty. Correct weak or misleading wording and recheck the final text. Keep small edits direct. For substantial website strategy or multi-page writing read `references/website-content-strategy.md` after the workflow. For a substantial new site or major rewrite, present the direction and any needed voice samples for owner approval before full copy unless already agreed. Use `references/content-quality-acceptance.md` for substantive website copy, editorial governance, consequential rewrites and editorial QA. Do not require extra setup or a printed checklist for routine work.
 
 ### Project continuity and critical review
 
-Keep earlier decisions and limits unless the user changes them. Apply a revision only to the affected part. For substantial resumptions, handovers, conflicting records, decision reviews or consequential recommendations and changes, read `references/project-continuity-and-review.md` after the workflow. Reuse the review across related tasks. Skip extra process for routine edits.
+Preserve earlier decisions and limits. Apply revisions only where they change the work. For a project restart, handover, conflicting records, decision review or consequential change or recommendation, read `references/project-continuity-and-review.md` after the workflow. Reuse complete, current guidance still in context. Refresh it after loss or revision. Avoid redoing settled work. Skip extra process for routine edits.
+
+Before finishing, check each requested result against the latest brief. Tell the intended reader what changed, what remains uncertain and whether they need to act. Lead with the practical consequence. Keep decisive limits even in a short answer. If asked only for finished copy, give the copy.
 
 ### Missing inputs in any workflow
 
