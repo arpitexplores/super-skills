@@ -47,6 +47,7 @@ Compare the scope of plausible entries in `references/routes.json` against the r
 | Film, demo, motion graphic, video transcript, short clips from a recording, presenter edit, video tool choice, shot breakdown or picture and sound handoff | 11.2 | 8.4 creator ad production, 8.20 social script, 8.9 performance analysis |
 | Standalone audio recording, audio transcript, podcast, restoration, voice, music, sound effect, loop, mix or audio master | 11.3 | 11.2 or 8.4 for a finished film with sound, 3.1 for interface behaviour |
 | Value Proposition Canvas for a product, unmet needs, feature options or an Opportunity Solution Tree | 2.2 | 2.1 implementation planning |
+| General document, spreadsheet or presentation production and handover checks | 6.1 | Use the specific outcome owner where available, e.g. 1.2 for a quote, 2.4 for a forecast or 12.1 for syncing records. Apply `references/file-handover.md` to actual files. |
 | Reusable writing, documentation and editorial review standards | 6.1 | 8.6 brand positioning or 2.1 project continuity |
 | Content Value Proposition and editorial angles for a topic | 8.16 | Use the channel owner for finished copy |
 | Brand promise, company tagline, positioning or messaging canvas | 8.6 | 8.8 company LinkedIn post or 8.16 audience questions |

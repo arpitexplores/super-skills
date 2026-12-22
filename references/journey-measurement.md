@@ -20,6 +20,14 @@ Start with the user's objective and the outcome they can verify. A successful ap
 - Keep initial confirmations, later cancellations, full and partial refunds, chargebacks and net value distinct. Use a stated cut-off. Recompute combined rates from eligible totals. Separate provider credit, self-reported discovery, unattributed outcomes and incremental effect. A conversion cannot be credited to every channel and then summed. Use agreed costs and value for any return estimate.
 - When tracking falls but confirmed outcomes hold, check measurement first. If both fall, compare demand and eligibility, friction, accessibility, terms and service failures on equivalent segments. Look for changed source mix, release timing or reporting configuration before blaming a design or channel.
 
+### Correct a published total
+
+Define what one row represents. Scope the identifier to its source, account, event type and revision where appropriate. Compare relevant fields such as currency and amount after normalising units. Separate delivery metadata from meaning. A second payment with its own reference is valid even when the amounts match.
+
+Suppose one shop reports sale A twice for £40 and later reports A for £55. Another shop also uses A for £20. Count the exact retry once. Keep the second shop separate. Neither arrival time nor the larger amount proves a correction. Flag the disputed sale, retain the last verified report with a warning and check the authorised transaction history. If £55 replaces £40 the combined gross changes from £60 to £75. A separate refund needs its own reference, sign and period under the reporting policy.
+
+Preserve the source and reason, rebuild only affected periods and dependent totals, then replay the correction to check it has no second effect. Reconcile old and new figures including any cohort or rate denominator. Identify who needs a corrected copy. Obtain authority before republishing.
+
 ## Compare actual performance
 
 | Evidence | Compare | Watch for |

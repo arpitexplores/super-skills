@@ -69,6 +69,8 @@ Ask which version and workflow the agent used. See [how to check](#compatibility
 - Review my code changes for bugs, security risks and missing tests. Which checks would catch a regression?
 - Can we simplify this code without breaking older clients or queued jobs?
 - Design a reliable automation with retries and approval gates.
+- Check the client proposal, spreadsheet and slides together. Confirm the price, links and visible notes in the final files.
+- A cancelled order arrived before its creation notice. How do we recover without sending another parcel?
 
 ### Test and protect a service
 

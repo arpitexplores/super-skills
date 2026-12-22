@@ -71,7 +71,7 @@
       "title": "Product Discovery, Market Validation & Monetisation Strategy Prompt",
       "intent": "Assess new or existing SaaS and digital product opportunities through customer evidence, competitive product reviews, small validation tests, willingness to pay, comparable pricing, packaging and unit economics. Check pricing against feature costs and customer usage by segment. Recommend whether to proceed, refine, test or stop. Use the Value Proposition Canvas for product fit and the Opportunity Solution Tree for feature discovery.",
       "file": "prompts/02-product-planning-architecture/2.2-product-discovery-market-validation-and-monetisation-strategy.md",
-      "git_blob_sha": "1a59ef381671bd85d7080fc4914cad93ca5e1c61",
+      "git_blob_sha": "b87cc389715fd496e46eb175bb684886de89673d",
       "optional_external_sources": [
         "R008"
       ]
@@ -92,7 +92,7 @@
       "title": "Business Financial Modelling & Decision Support Prompt",
       "intent": "Build or audit standalone business forecasts and financial models. Compare cash flow, margins, reserve shortfalls, unit economics, break-even, build versus buy and sensitivity to demand, timing or AI costs. Assess package profitability, payment proceeds, founder capacity, hiring and self-service economics. Keep product validation with 2.2 and client quotes with 1.2.",
       "file": "prompts/02-product-planning-architecture/2.4-business-financial-modelling-and-decision-support.md",
-      "git_blob_sha": "8de452b4f751052b22585ef78e43045fa5052385",
+      "git_blob_sha": "9a34dbc04b5333beacb41971b104b961c5a566ec",
       "optional_external_sources": []
     },
     {
@@ -100,7 +100,7 @@
       "title": "UI, UX & Design Engineering Prompt",
       "intent": "Design and implement consistent, accessible website and app interfaces with reusable components. Verify responsive menus, logo-home and phone/email links, truthful progress, accessible feedback, stable loading and recovery, visual alignment and real journeys against approved designs. Suggest optional microinteractions, loading indicators and reduced-motion alternatives when useful.",
       "file": "prompts/03-ui-ux-design/3.1-ui-ux-and-design-engineering.md",
-      "git_blob_sha": "22236691dc0c3fb0e7d3ad10418f7c1e84d8d4f3",
+      "git_blob_sha": "6efd0ef2fc61a5d37278d61eb63a318ce631bfa1",
       "optional_external_sources": [
         "R001",
         "R025",
@@ -139,7 +139,7 @@
       "title": "Security & Authentication Engineering Prompt",
       "intent": "Assess authentication, password/reset/session security, admin and tenant access, secrets, storage and Git-history leaks. Review privacy and data governance, supplier use, consent, tracking, retention and individual rights requests including deletion. Verify controls and activity logs. Distinguish severity, exposure, evidence confidence and risk-based remediation.",
       "file": "prompts/04-engineering-ai-agents/4.2-security-and-authentication-engineering.md",
-      "git_blob_sha": "3f9111aa1eb2ae40af637009dd481818f351bf71",
+      "git_blob_sha": "342cca1608d331fbcf30ad98c824d6688961bdc4",
       "optional_external_sources": [
         "R005",
         "R028",
@@ -152,7 +152,7 @@
       "title": "Backend, Database & API Integration Engineering Prompt",
       "intent": "Implement and verify backend data, APIs, migrations, jobs and integrations, including server-side form validation, parameterised queries and safe file uploads. Diagnose slow requests using elapsed time by phase and database call counts. Scope traceable errors and attributable admin or business history as needed. Verify authoritative job status, cancellation and recovery without duplicate effects. Estimate paid retries across callers, workers and SDKs.",
       "file": "prompts/04-engineering-ai-agents/4.3-backend-database-and-api-integration-engineering.md",
-      "git_blob_sha": "5698a82d013f2c3866cc49762b45382e6f01e1e5",
+      "git_blob_sha": "62fbffdb89d5deac043a5f219063f1ba717d2510",
       "optional_external_sources": [
         "R003",
         "R028",
@@ -177,7 +177,7 @@
       "title": "Full-Stack Feature Development & Refactoring Prompt",
       "intent": "Own full-stack SaaS feature implementation and refactoring across application layers, contracts, migrations, UI state, integrated tests and acceptance. Verify authoritative job status, cancellation and recovery without duplicate effects. Review application code, diagnose bugs and assess technical debt and refactoring, including hidden consumers and compatibility.",
       "file": "prompts/04-engineering-ai-agents/4.5-full-stack-feature-development-and-refactoring.md",
-      "git_blob_sha": "f2864c7a9ff77c1cb10254ef79e478c8b57ffde8",
+      "git_blob_sha": "ae287181c7c905c62e0a80441e374154bc638d24",
       "optional_external_sources": [
         "R003",
         "R028",
@@ -200,7 +200,7 @@
       "title": "Data Engineering, Analytics Pipelines & BI Prompt",
       "intent": "Own data engineering and analytics pipelines, including source ingestion, ETL/ELT, warehouse models, data quality, reproducible analysis, BI and statistical engineering.",
       "file": "prompts/04-engineering-ai-agents/4.7-data-engineering-analytics-pipelines-and-bi.md",
-      "git_blob_sha": "712490e4bfaf28e5ed67f90a63b197747f340370",
+      "git_blob_sha": "4403219fb7a7d49199c1e143c6474ced93339d38",
       "optional_external_sources": [
         "R028",
         "R031"
@@ -211,7 +211,7 @@
       "title": "LLM Evaluation, Quality & AI Operations Prompt",
       "intent": "Own independent model and LLM evaluation and AI/ML operations: held-out quality, authorised retrieval and claim-level citations, agent effects/delegation/recovery/memory tests, business validity, monitoring and drift diagnosis, controlled promotion, rollback and non-vacuous gates.",
       "file": "prompts/04-engineering-ai-agents/4.8-llm-evaluation-quality-and-ai-operations.md",
-      "git_blob_sha": "0eea96a79aea9697ab377a645da4ee20fa036db8",
+      "git_blob_sha": "dc7cc04afb2566baa81cb0c2256936e0ea9b16f4",
       "optional_external_sources": [
         "R021",
         "R028"
@@ -235,9 +235,9 @@
     {
       "id": "6.1",
       "title": "Content and Documentation Governance Prompt",
-      "intent": "Establish reusable writing standards, voice, documentation, content governance and editorial checks. Review drafts against independent criteria and preserve meaning across edits. External validators remain optional.",
+      "intent": "Establish reusable writing standards, voice, documentation, content governance and editorial checks. Preserve meaning across edits. Prepare and check general documents, spreadsheets or presentations for handover. Keep specific business decisions with their own workflows. External validators remain optional.",
       "file": "prompts/06-content-documentation/6.1-content-and-documentation-governance.md",
-      "git_blob_sha": "aaac65c3d5193d54e8dce6dd8a7e46cab65b6c32",
+      "git_blob_sha": "7417f39eb59454616126ce5606bee0fb8974145c",
       "optional_external_sources": [
         "R008",
         "R020"
@@ -665,7 +665,7 @@
       "title": "Workflow Automation & Cross-App Orchestration Prompt",
       "intent": "Own persistent cross-application workflow automation and integration operations, including triggers, multi-app authorisation, mapping, idempotent retries, schedules, alerts and operational handover.",
       "file": "prompts/12-automation-connected-workflows/12.1-workflow-automation-and-cross-app-orchestration.md",
-      "git_blob_sha": "8c1d3fe0258e9407b1cebd068bd7f4554e7baf06",
+      "git_blob_sha": "27e649af86c1c439c859eb19df8383b45a751930",
       "optional_external_sources": [
         "R031",
         "R028",

@@ -14,6 +14,12 @@ Read this entire file after the complete primary master prompt whenever the requ
 4. Under a strict no-write instruction, do not create screenshots, traces, recordings, test reports, temporary fixtures, caches, browser profiles, generated assets, build outputs or logs. Check the tools' **launch mechanisms as well as test actions** for default side effects before invoking them. On some shells, here-documents or browser launch wrappers can create transient files before the sandbox or test runner starts. Choose a demonstrated no-write stdin/process approach or skip and disclose; a clean final Git tree does not erase earlier temporary writes. Use in-memory fixtures and intercepted external destinations only where those operations are authorised and genuinely no-write; otherwise skip and disclose.
 5. Keep source/live/fixture conditions explicit. Controlled feeds, broken images, fallback fonts, simulated devices and intercepted links do not establish production pricing, actual messaging, screen-reader speech or physical-device outcomes.
 
+## Compare the reference with the implementation
+
+Match the approved version, viewport, content, fonts, theme and state. Name what must survive (for example the order of image, amount and action) and what may adapt (such as column count). Compare side by side at the same scale. Align common anchors before using an overlay. A design export or component validator cannot demonstrate that the interaction works.
+
+Try a long name beside the price, slow data, an empty result and retry by keyboard. Reserve space during loading. Keep the price readable and the control reachable as columns reflow. If a compact layout clips the amount, adjust wrapping or placement first. Check focus and the still version with reduced motion. Compare again against the unchanged reference and explain any deliberate differences. Do not alter the source design to make a comparison pass.
+
 ## Visual and responsive matrix
 
 For device selection, responsive transitions, installed products and hardware evidence apply the relevant checks in `references/device-and-responsive-testing.md`. Reuse the same observations for visual and functional review.

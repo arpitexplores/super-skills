@@ -53,6 +53,8 @@ Use 5.1 to plan or verify [device and responsive coverage](references/device-and
 
 ## 06 Content and documentation
 
+Use 6.1 for general documents, spreadsheets, slide decks and handover checks. Keep a quote with 1.2 and a financial model with 2.4. Check the [finished file](references/file-handover.md) in the format the recipient will use.
+
 * **6.1 Content and Documentation Governance Prompt** [Workflow](prompts/06-content-documentation/6.1-content-and-documentation-governance.md)
 * **6.2 Transactional & Marketing Email Communications, Compliance & Lifecycle Engineering Prompt** [Workflow](prompts/06-content-documentation/6.2-transactional-and-marketing-email-communications-compliance-and-lifecycle-engineering.md)
 

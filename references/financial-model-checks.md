@@ -12,6 +12,14 @@ Use the parts that can change the answer. These are checks on the requested work
 
 Reconcile opening cash + actual or expected receipts − payments = closing cash. Carry the closing balance forward. Order material cash events inside the period. Include a deposit once and reduce the outstanding balance. With opening cash of 3,000, a deposit of 2,000, costs paid of 7,000 and final receipts of 8,000, closing cash is 6,000 but the interim balance is −2,000. A required reserve of 500 increases the funding gap to 2,500. Moving the invoice date alone may do nothing. Verify when the money actually clears.
 
+## Follow a subscription through renewal
+
+Test willingness to pay against purchases and retention. Keep the trial, first term and renewal price separate. Confirm billing dates, discounts, collection delays, grace, cancellations and refund rules. Distinguish the monthly equivalent of active contracts from cash received, revenue earned and profit.
+
+Suppose ten customers pay £1,200 annually with 10% off the first term. Ignoring taxes and fees, £10,800 arrives upfront. The monthly equivalent is £900, with no further receipts during that term. At full-price renewal eight pay, one cancels and one payment fails. Cash received is £9,600 and the eight paid plans represent £800 a month. If the ninth remains active in grace the active measure may be £900. State the policy and keep the £1,200 outstanding separate from cash. A later collection adds cash once without creating a new sale.
+
+Compare incremental collections with delivery, support, acquisition and refund costs before recommending a price. Stress lower retention and delayed receipts. State what cannot be decided without costs or evidence of demand.
+
 ## Can the offer sustain the business?
 
 Apply only the checks that could change the decision. Reuse settled choices and ask about material gaps.

@@ -81,7 +81,7 @@
   },
   {
     "name": "resolve-documentation-conflicts-and-plan-email-super-skills",
-    "description": "Resolve conflicting documentation, govern content or plan transactional and marketing emails.",
+    "description": "Resolve conflicting documentation, check documents, spreadsheets or slide decks for handover, govern content or plan transactional and marketing emails.",
     "workflows": [
       "6.1",
       "6.2"

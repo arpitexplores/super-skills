@@ -13,6 +13,8 @@ import re
 from pathlib import Path
 
 REFERENCE_FILES = (
+    'references/file-handover.md',
+    'references/integration-recovery.md',
     'references/design-quality-acceptance.md',
     'references/device-and-responsive-testing.md',
     'references/routing-rules.md',
@@ -49,6 +51,8 @@ STOPWORDS = frozenset('a an and are as at be by for from how in into is it of on
 # Expand only short, complete queries. A qualifier such as "contract" or
 # "app" changes the intent. Keep literal hits and the caller's source scope.
 PHRASES = (
+    (r'(?:check |review )?(?:spreadsheets?|slide decks?|presentations?|file handover|workbooks?)', 'final checks for documents'),
+    (r'(?:missed webhooks?|duplicate webhooks?|webhook retr(?:y|ies)|integration recovery)', 'recovering a provider integration'),
     (r'(?:audio editing|edit(?:ing)? audio|edit (?:an )?interview)', 'audio editor'),
     (r'(?:video editing|edit(?:ing)? video)', 'video and motion production director'),
     (r'(?:show|browse|find|compare) (?:past|previous|old) (?:designs|posters|graphics|styles)', 'visual catalogue'),

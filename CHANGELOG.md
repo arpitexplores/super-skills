@@ -2,6 +2,10 @@
 
 ## 3.6.0
 
+- Check final documents, spreadsheets and presentations. Connect subscription pricing to actual collections and catch conflicting data before revising reports.
+- Recover interrupted integrations, compare interfaces with approved designs and check React loading, access and durable saves.
+- Look for missed AI regressions, separate sensitive decisions from routine assistance and weigh simpler alternatives before suggesting another tool.
+
 - Plan around relevant local occasions. Protect approved greetings and trace date changes through copy, artwork and publishing queues.
 - Check which creative assets are available, approved and usable for a particular placement. Identify missing views and affected versions when a source changes.
 - Reuse approved images, make controlled edits and keep useful generation details privately for future work.

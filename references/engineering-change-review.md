@@ -2,6 +2,17 @@
 
 Use the relevant section for a consequential change or disputed result. A private rename may need only a caller check, the diff and the usual focused tests. Keep approved project checks in force.
 
+## React and Next.js performance checks
+
+Apply only when the project uses the relevant framework. Verify the installed version, router, rendering mode and host limits. Trace one slow journey from navigation to useful content, interaction and durable completion. Compare the same data and conditions cold and warm. Check request order, client bytes, execution and repeated renders before choosing a change.
+
+- Start independent reads together after their access checks. Keep dependent work ordered. For example, verify team membership before loading private totals. A slow optional chart can have its own loading and failure boundary while the order list stays usable. Check the framework actually supports the selected loading mechanism.
+- Distinguish reuse within a request from a shared cache. Cache public data separately. For private results verify authorisation at read time, identity and scope, invalidation and expiry, or leave them uncached. Try two users on the same URL, repeated navigation and revoked access. Check both initial HTML and later responses.
+- Split a costly optional component only if the loading and interaction measurements justify it. Avoid moving the delay to the first click. Check keyboard use, stale responses and error recovery after the change.
+- A deferred callback may suit expendable diagnostics. For a critical write persist the operation or durable work item before confirming acceptance. Show completion only when verified. Test interruption and retry without a duplicate effect.
+
+Check current [React boundaries](https://react.dev/reference/react/Suspense), [Next.js data fetching](https://nextjs.org/docs/app/getting-started/fetching-data) and [deferred execution](https://nextjs.org/docs/app/api-reference/functions/after) when relevant.
+
 ## Decide whether to refactor
 
 Identify the actual cost of the technical debt. Look for repeated defects, changes that must stay in step, slow delivery, unsupported components or operational risk. A rarely changed component can still carry a serious risk. Explain what improves for the next change and what becomes harder to maintain. Compare with doing nothing or fixing the affected boundary. Agree a reason to revisit deferred work.

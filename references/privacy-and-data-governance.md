@@ -2,6 +2,14 @@
 
 Apply the relevant sections after the selected workflow when personal data materially affects the decision. Use existing evidence and ask only about gaps that change what can proceed. For a narrow task, a short answer may suffice. A review grants no permission to collect, transfer, erase, publish or contact anyone.
 
+## Sensitive decisions and operational limits
+
+Separate a summary, a recommendation and authority to act. Identify the applicable jurisdiction, purpose, evidence, affected person, accountable reviewer and route to correct mistakes. Minimise data and keep access tied to its original purpose. Where a consequential decision needs professional judgement, preserve uncertainty and require qualified review before action.
+
+- In recruitment, separate accommodation requests from assessment. Do not repurpose interview support notes as ranking signals. Use relevant criteria and an accessible human review route. For legal drafting identify the applicable agreement and jurisdiction before asserting an obligation.
+- For an individual health trend, report the observed change, missing observations and limits. Do not infer a diagnosis or change treatment from correlation. Keep general wellness material independent of personal records.
+- In operational planning, verify hard safety, capacity and eligibility limits against the actual site or contract. Optimise preferences only within those limits. Leave an impossible job unassigned, explain the conflict and involve the responsible operator. A cheaper schedule cannot authorise a safety exception.
+
 ## Decide whether a use can proceed
 
 - Start with the intended benefit and affected people. Separate essential delivery from optional purposes such as marketing, profiling or model improvement. Consider no collection, less detail, shorter retention or synthetic examples first.

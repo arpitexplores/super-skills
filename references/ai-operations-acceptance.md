@@ -2,6 +2,12 @@
 
 Read this after the complete 4.8 workflow for a production model monitoring, rollout, promotion or rollback decision. Apply the checks relevant to the existing model and environment. Use the project's approved quality criteria, access and change controls.
 
+## Matched comparison
+
+Consider two builds that both pass 90 of 100 cases. On a required language the first passes 10 of 10, the second 5 of 10. The other 90 improve from 80 to 85. If the agreed minimum for that language is eight, hold the second build. The aggregate hides the regression. Without an agreed threshold report the risk, uncertainty and decision needed. A small sample alone cannot establish population performance.
+
+Check changed cases against the source and rubric. Blind the labels and reverse answer order on disputed comparisons. If the winner changes, record instability and obtain independent adjudication for a consequential decision. Keep failures as regression cases. Once examples inform tuning, use fresh held-out cases to confirm the fix. Recheck both the protected group and the earlier gains.
+
 ## Identify the deployed system
 
 - Record the active and candidate release IDs and the components that could change predictions. For trained models this can include the training run and data snapshot, feature definitions, preprocessing, decision thresholds and serving build. For hosted models or retrieval systems, record the observable provider revision, prompt, configuration, evaluators, schema, tools and index versions where relevant. Record mutable aliases and components whose exact revisions cannot be observed.

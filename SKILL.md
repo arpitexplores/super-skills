@@ -1,6 +1,6 @@
 ---
 name: super-skills
-description: "Use for project work, even short requests. Covers client scopes, quotes, proposals, financial models, cash flow forecasts, product plans, architecture, UI/UX, design systems, code review, debugging, refactoring, API performance, backend, databases, AI agents, security, privacy, data rights, QA test plans, responsive and device testing, documentation, email, content, SEO/AEO, AI search visibility, website and app analytics, conversion tracking, social post drafts, marketing, launch readiness, deployment, handover, technology stack selection, live service pricing, cloud costs, incident response, recovery, maintenance, resource optimisation, graphics, past designs, templates, video, transcripts, sound design, audio, podcasts and automation. Read the full workflow before optional specialists. Also use to check, update or roll back Super Skills. Respect explicit alternatives. Skip unrelated tasks and simple spelling corrections."
+description: "Use for project work, even short requests. Covers client scopes, quotes, proposals, financial models, cash flow forecasts, product plans, architecture, UI/UX, design systems, code review, debugging, refactoring, API performance, backend, databases, AI agents, security, privacy, data rights, QA test plans, responsive and device testing, documentation, spreadsheets, slide decks, email, content, SEO/AEO, AI search visibility, website and app analytics, conversion tracking, social post drafts, marketing, launch readiness, deployment, handover, technology stack selection, live service pricing, cloud costs, incident response, recovery, maintenance, resource optimisation, graphics, past designs, templates, video, transcripts, sound design, audio, podcasts and automation. Read the full workflow before optional specialists. Also use to check, update or roll back Super Skills. Respect explicit alternatives. Skip unrelated tasks and simple spelling corrections."
 license: MIT
 metadata:
   version: "3.6.0"
@@ -67,6 +67,12 @@ For a vague request to resume or take over, inspect enough authorised project co
 6. If a specialist would fill a concrete gap, read `references/specialist-policy.md` and verify availability. **Never install, connect or invoke an external specialist automatically**.
 7. Check every applicable requirement against the exact result. State what passed, failed, was blocked or does not apply and why. Distinguish drafting, attempting an action, provider acceptance, completion and independent verification. A build or mock alone cannot prove rendered, live or end-to-end behaviour.
 
+### Files and connected data
+
+For a document, spreadsheet or slide deck, keep the workflow that owns its substance. Use 6.1 for general file production or handover standards when no more specific outcome applies. Read `references/file-handover.md` before creating or checking the actual files. Skip it for text-only drafts and simple corrections.
+
+For a provider integration with delivery, replay or quota risks, use `references/integration-recovery.md` with 4.3 or 12.1. For conflicting event records use the reconciliation checks in `references/journey-measurement.md` with 4.7 or 2.3.
+
 ### Writing and editorial review
 
 Check all audience-facing content, including in-chat drafts, against the brief, verified facts, applicable owner preferences and intended reader outcome. Preserve terms, exceptions and certainty. Correct weak or misleading wording and recheck the final text. Keep small edits direct. For substantial website strategy or multi-page writing read `references/website-content-strategy.md` after the workflow. For a substantial new site or major rewrite, present the direction and any needed voice samples for owner approval before full copy unless already agreed. Use `references/content-quality-acceptance.md` for substantive website copy, editorial governance, consequential rewrites and editorial QA. Do not require extra setup or a printed checklist for routine work.
@@ -86,6 +92,8 @@ If a material question still needs analysis owned by another **internal** workfl
 After the primary workflow, read `references/value-proposition-canvas.md` for customer value, feature ideation, positioning or choosing the substance of audience-facing content. This also applies to discovery, proposals, UX, lifecycle messages, search intent, marketing, creative briefs and measurement when the customer outcome matters to the decision. Skip it for mechanical edits, purely technical work and execution of a settled brief.
 
 ## Safety and boundaries
+
+For decisions affecting health, employment, legal rights or operational safety, check the decision boundaries in `references/privacy-and-data-governance.md`. Preserve hard constraints and identify when accountable human review is needed. An ordinary wording edit does not trigger a professional assessment.
 
 Start with read-only assessment where authority is unclear. Permission to answer or change one scoped file does **not** authorise project-wide edits, external account connections, dependency installation, paid inference, publication, customer contact, production deployment, data deletion or recurring execution. Seek specific approval for consequential actions.
 
