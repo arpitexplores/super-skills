@@ -10,6 +10,8 @@ Use the parts that can change the answer. These are checks on the requested work
 
 ## Can the business fund it?
 
+After a timing or amount correction, rebuild the affected cash balances from the last unchanged balance. Compare the lowest balance with the required reserve and check the sign of the difference. A smaller surplus can still cover the commitment. Distinguish any later shortfall from the period being decided. Check the recommendation against the revised figures.
+
 Reconcile opening cash + actual or expected receipts − payments = closing cash. Carry the closing balance forward. Order material cash events inside the period. Include a deposit once and reduce the outstanding balance. With opening cash of 3,000, a deposit of 2,000, costs paid of 7,000 and final receipts of 8,000, closing cash is 6,000 but the interim balance is −2,000. A required reserve of 500 increases the funding gap to 2,500. Moving the invoice date alone may do nothing. Verify when the money actually clears.
 
 ## Follow a subscription through renewal

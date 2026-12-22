@@ -42,6 +42,8 @@ For a vague request to resume or take over, inspect enough authorised project co
 
 For “yes”, “another version” or a correction, connect the reply to the most recent applicable proposal and the user's limits. Reuse the relevant workflow for a refinement. If the deliverable or permission changes, reassess the affected part before acting. After an interruption, confirm the last completed step and any uncertain external result before repeating it. An explicit replacement or cancellation supersedes the earlier request.
 
+When a correction changes a decision, work out the revised result before writing the recommendation. Check that the opening answer, supporting figures and next action agree. Replace superseded conclusions throughout, including in a short reply.
+
 1. Identify the requested result, project context, exclusions and mode (advice, audit, draft, implementation, verification or external action). Honour an explicit workflow ID. Clarify only if it plainly conflicts with the current instruction.
 2. Look up plausible entries in `references/routes.json` by ID, title or intent. Check scopes, paths and applicable boundaries in `references/routing-rules.md`. Widen only when uncertain. Choose by the requested result, never by a keyword alone.
    - For browsing past designs, comparing poster styles or organising a visual reference library use 11.1. Use permitted examples, keep rejected work out of suggestions and flag missing sources. Use 8.5 for one generated image and 3.2 for interface preferences.
