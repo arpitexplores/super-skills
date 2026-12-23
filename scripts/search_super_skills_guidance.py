@@ -67,7 +67,7 @@ PHRASES = (
     (r'(?:avatar video|voice over vlog|mix personal clips)', 'mix personal clips, voice-over and avatars'),
     (r'(?:(?:animated|reel|video|bilingual) captions|(?:moving|reel|video) overlays)', 'short-form overlays and animated captions'),
     (r'(?:editable (?:reels?|videos?|timelines?|video projects?)|video handover)', 'editable video handover'),
-    (r'(?:reference video breakdown|(?:analyse|analyze|break down) (?:a )?(?:reference )?(?:video|reel)|shot breakdown)', 'reference video breakdown'),
+    (r'(?:reference video breakdown|(?:analyse|analyze|break down) (?:(?:a|this) )?(?:reference )?(?:video|reel)|shot breakdown)', 'reference video breakdown'),
     (r'(?:creative style discovery|(?:video|reel|graphic) styles?|visual style library)', 'creative style discovery'),
     (r'(?:openverse|media sourcing|stock (?:images?|audio|music)|media credits)', 'media sourcing and credits'),
     (r'(?:product demo video|website (?:demo|walkthrough)|film direction|software (?:demo|walkthrough))', 'film direction and product demonstrations'),

@@ -100,7 +100,7 @@
     "references/update-policy.md": "3351637a339ce604eef3430ff83871cddc4c4d59",
     "references/value-proposition-canvas.md": "18542e03da96d9bbebd609cb33f85bfebb577c1a",
     "references/website-content-strategy.md": "b285c5b8acd93454ca7a0c28a6ff01974c8d7f47",
-    "scripts/search_super_skills_guidance.py": "8d639ade1f5b3dbef29ea3bfc68ded751fc75f56",
+    "scripts/search_super_skills_guidance.py": "f735accb4cd4b72cadb8fce94e83b8115f231df5",
     "scripts/test_update_super_skills.py": "88b13ba37324553c16f815528166ee1560ccc836",
     "scripts/update_super_skills.py": "5f66d4e891e5eb595ca5a6da876992a214d57529",
     "scripts/validate_super_skills.py": "9fcd3329e6e5c1c621569e1d6426b74c43b2b05a"
