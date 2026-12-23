@@ -76,6 +76,32 @@ Across a cutaway, compare the last reliable state with the return. A courier exi
 
 For any external generation follow [video service approvals and recovery](specialist-policy.md#video-service-approvals-and-recovery). For mixed formats, changed timing or flawed takes use [mixed footage and generated takes](sound-and-picture.md#mixed-footage-and-generated-takes).
 
+## Social safe areas and feed previews
+
+Start with the intended experience. Reuse the brief, approved references and the details the user likes. “Show how the foreground frames the portrait” calls for a short pointer. “Let me feel the shoot” may need only the people and light. Suggest a direction and its trade-off if the choice matters. A simple post needs no questionnaire or extra generation.
+
+Distinguish three things. What file can the publishing route accept? How will the feed, profile, thumbnail and full view crop it? What will cover it during use? Check the requested placement, ordinary or promoted use, language and route. If unsettled, protect the required content in a flexible master, state the assumed view and ask only if the choice would change the work. A later boost, new translation or different scheduler can require another check.
+
+### Compose before making the image
+
+For a generated image specify where the main subject sits, which contact or detail must remain visible and where to leave usable space for lettering. For example, keep the bowl and pouring hand together, extend the table to the edges and leave a calm area beside the bowl for the offer. Inspect the actual result with the final headline, price, terms and logo. Let backgrounds bleed. Move or reflow copy, extend a background where appropriate or give the cover a separate layout before shrinking text or regenerating. Keep the approved original.
+
+### Check the actual placement
+
+- Preview a clean view, the likely crop, then a removable guide when useful. A simple crop check can suffice. For a busy design offer a toggle or side-by-side view with plausible header, action icons, post description, page counter, sticker, reply or purchase controls. Try longer copy and the intended reading direction. Mark approximate controls as simulated. Never bake guides into the export.
+- Check the smallest intended view, each [carousel card](#seamless-carousels-and-connected-strips), the selected cover and first moving frame separately. A centred square taken from 1080 × 1920 drops 420 pixels from each end. A high title can disappear while the subject survives. Reposition it on the cover instead of changing a successful opening.
+- Keep meaningful words, faces, hands, product details and disclosures clear. A graphic can extend under the controls when its meaning survives. For speech, check [captions in motion](sound-and-picture.md#short-form-overlays-and-animated-captions). Provide useful image descriptions where supported. Inspect the clean export again. Record any unchecked live view. Never post, upload or connect just to test.
+
+### Placement examples to verify at use
+
+These December 2026 examples illustrate different routes. Use the current guide for the requested destination and an authorised preview when available. Record the source, date and assumptions when reusing a layout. A scheduler thumbnail or mock-up cannot certify the live result.
+
+- **Instagram photos and carousels.** A 3:4 portrait may fit the app while the [publishing interface](https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-user/media) specifies 4:5 through 1.91:1. Confirm the route, first-card crop and order before slicing. Check every card and its thumbnail.
+- **Instagram and Facebook.** Some [Reels ads](https://business-auth.facebook.com/business/ads-guide/update/video/instagram-reels/outcome-engagement/post) reserve about 14% at the top, 35% below and 6% either side. A [Stories carousel ad](https://business-auth.facebook.com/business/ads-guide/update/carousel/facebook-story/traffic) gives a different lower margin. Do not impose either on organic posts. Check Story replies and stickers separately.
+- **TikTok.** Match the [ad template](https://ads.tiktok.com/help/article/tiktok-auction-in-feed-ads?lang=en) to dimensions, description length, region and added features. Review organic photos and videos in their own views.
+- **YouTube Shorts.** Check [editor guides](https://support.google.com/youtube/answer/16215842?hl=en) for edge warnings, actions and description space. Choose a readable thumbnail frame. Verify paid placements separately.
+- **Pinterest.** Compare the [Pin specifications](https://help.pinterest.com/en/article/review-pin-specs) with the intended view. A vertical feed graphic and full-screen video can need different arrangements. Confirm the reference canvas before applying pixel margins.
+
 ## Short-form stories and personal vlogs
 
 Use what helps this creator. A Reel or Short can be a candid observation, a quiet routine, a tutorial, a reaction, a behind-the-scenes diary, a conversation, an advert or an animated explanation. Start with the reason to watch and the material the creator wants to share. Respect a settled look. If direction is open, suggest a concrete sequence and the trade-off that matters, such as showing the speaker versus keeping a location private. Agree material choices before costly preparation. Skip the planning discussion for a simple edit.
@@ -85,6 +111,8 @@ Use what helps this creator. A Reel or Short can be a candid observation, a quie
 For a solo shoot, choose a safe place for the phone. Check the actual framing, microphone, light, focus and available space. Record a short test. Secure one continuous view of a moment that cannot be repeated. Where useful add the setting, a close detail, the real response and a little clean location sound. Leave time either side for cuts. Inspect reflections, faces, tickets, screens, badges, home clues, route patterns and location metadata. Reframe, delay sharing or leave out sensitive details.
 
 If the outing already happened, find the story in the recordings. Mark usable ranges, exact speech, action, sound, privacy limits and gaps. Try the strongest moment with just enough context to explain it. Finish on an observation, choice, change or unanswered question that the footage supports. For instance, start with the empty platform, hear the laugh, then show the walk home. Omit the reason for missing the train if unknown. Do not pass off a later reconstruction as a spontaneous reaction.
+
+For an unscripted diary, start with what the creator actually noticed. A missed view and a laugh can be the whole story. Keep the uncertainty, real pause or change of mind and let a cutaway explain it. If the window shows only reflections, avoid substituting an unrelated landscape as their view. Offer a brief pickup only when a missing detail prevents understanding. Respect a preference to remain off camera.
 
 ### Mix personal clips, voice-over and avatars
 
@@ -99,6 +127,8 @@ An existing recording permits no automatic cloning, training or new performance.
 A quiet visit can end on a cup settling onto a saucer. A sponsored creator edit needs the permitted relationship clear from the start, honest supporting footage and the agreed action and terms. A motion-led promo could follow the swirl into the title. Do not invent a customer quote or imply a venue supplied unrelated stock. Recheck rights when use changes.
 
 For recurring episodes, preserve the creator's voice and chosen motifs, such as a handwritten place name or a closing sound. Allow new openings and styles. For a comparison change one thing, such as caption emphasis, keeping the cut and mix fixed. Ask what people understood or missed before asking what they liked. Record technical checks, creator preference and actual audience results separately. A comparison of three different concepts cannot isolate the effect of one technique.
+
+For a close decision compare only the disputed moment. To judge an arrow, leave the same title, footage, timing, music and captions in both cuts. Ask what the viewer noticed before explaining the arrow. Use a fresh first view for a surprise and vary order when feasible. Keep the cue if it directs attention without hiding the action. Switching a whole graphics layer tests the treatment as a group. Save the decision, not two full renders by default.
 
 ## Seamless carousels and connected strips
 

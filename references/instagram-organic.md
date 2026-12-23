@@ -17,6 +17,8 @@ Use the owner’s language, timing, frequency, mix, visual style, formats, music
 
 The native app, account type, region, sign-in method, scheduler and API can differ. Check capabilities at the point of use, including permitted music, attached-audio preview, alternative text, collaboration, interactive elements and analytics. A song being available does not settle commercial rights. If a required feature cannot be previewed or published as approved, offer a manual step in the app or a separately approved alternative. Never silently omit an accessibility feature, change a track or test by publishing. Use 8.21 for authorised distribution. Reconcile an uncertain queue or upload against the actual account before retrying. A prepared upload does not confirm a live post.
 
+For social images, covers, Stories and moving text, check [social safe areas and feed previews](creative-references.md#social-safe-areas-and-feed-previews) for the route in use. Revisit placement if an organic post later becomes an ad.
+
 ## Read results in context
 
 Verify the reporting surface, field definition, time window, eligibility and date before interpreting. The following are examples to recheck, not fixed platform promises. Consult the [media reference](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-media/insights/), [platform changes](https://developers.facebook.com/docs/instagram-platform/changelog/) or [audio availability](https://developers.facebook.com/docs/instagram-platform/content-publishing/audio-api) as relevant. With supplied-only data, label any assumption and avoid claiming current verification.

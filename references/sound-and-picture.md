@@ -23,6 +23,8 @@ For a pointer, track the visible part, shorten or hide the line when a hand cros
 
 Separate three layers. Timed captions carry the actual words, speakers and meaningful sounds. An annotation explains a detail or adds emphasis. Post copy can give context outside the film. Never leave a critical condition only in the post. Start with readable phrases, then try a selected highlight, animated backing or progressive reveal if helpful. Preserve enough steady reading time. Avoid flashing or rebuilding a line on every syllable. Offer a steady alternative. Highlight “not included” together, never “included” by itself. Verify the final language switches, script shaping, prices, names, units and negation by ear and on screen. See [the bilingual example](#one-line-in-two-languages).
 
+Use the [destination preview](creative-references.md#social-safe-areas-and-feed-previews) with the longest cue, speaker name, a moving hand, the busiest transition and the last line. Try a stable caption region for a group of phrases. If a demonstration enters it, move a competing annotation first or change caption position at a natural break. Avoid chasing the subject with every line. Check mouths and essential text between the sample frames as well. Repeat after a crop or language change.
+
 ### Sound-led cuts and destination checks
 
 Let a sound introduce a scene or continue briefly under the next picture when truthful. In a quiet routine a spoon tap and a pause may carry the change better than music. Keep speech clear and check the edit muted. Review the cover crop separately from the first moving frame, the closing hold and any loop. For each destination test the smallest intended view, controls, caption position and contrast through motion. Try native captions on and off, checking for doubled words. Prefer a clean master with editable timed text when useful. A local overlay mock-up cannot verify the actual app. Check music permissions, sponsorship and synthetic disclosures for the intended placement. Hold publication for its own approval.
@@ -35,9 +37,19 @@ Protect the continuous view of an unrepeatable moment. For repeatable action, ge
 
 Choose a reason for each join. Follow where the eye lands at the end of one shot and starts in the next. Continue a movement through the cut, let a passing object briefly fill the frame, or interrupt the rhythm to reveal a change. Compare adjacent frames at normal speed and by stepping through. A coffee rim matching a pottery wheel connects shapes across places. Cutting within a single pressing action needs the same direction and contact with no repeated impact. Shorten travel if useful, preserving decisive contact, credible hands and any elapsed-time claim.
 
+### Footage continuity and motion tracking
+
+Before assembly, name what each join implies. A tomato, a plate of pasta and a different finished dish can illustrate three ways to photograph dinner. To teach one recipe, match the plate and ingredients or identify a separate variation. When a shot is missing, keep a wider take, mark a time change or omit the claim. Spend effort on details that change the story.
+
+Keep reading aids still. For a moving pointer follow a persistent feature. For changes of scale or rotation use supporting landmarks. For perspective use a surface with visible corners. To pass type behind a person, separate the foreground instead. Exclude a crossing hand from a surface track, find the feature again on return and check it at normal speed after the final crop. A brightness mask that works against sky may fail under trees.
+
 For full-screen footage try one depth cue in a clear region. Mask a title behind a passing subject, pin a note to a surface or reveal a route in stages. Follow a second landmark to catch drift. Inspect entry, blur, hair, reflections, occlusion and re-entry against the clean picture. If the mask slips, hide it through the crossing, move to stable type or show a wider inset. Keep essential captions readable independently and clear of controls.
 
 Decide when the voice, action, lettering or room leads. If appropriate, let incoming sound arrive early (J cut) or the previous voice continue over a detail (L cut). Carry authentic room tone through a join and adjust perspective with distance. Leave room for a real reaction before bringing music back. Compare source sound, any designed mix and mute. Check the last moment into the first and keep a definite ending if a loop would imply a false repeat. Music use and synthetic performance require separate authority.
+
+### Natural sound and location audio
+
+Listen to the original before adding music. Separate speech, the sound of the place, a decisive action and any designed accents. If recording, capture a quiet stretch of that space and an isolated action where feasible. Keep a real pause or tap audible at low volume. A stylised rhythm can suit a silent montage. Never present an added cheer, click or other effect as evidence that something happened. For a silent source say when the sound is designed. If muting loses a clue, restore it with a meaningful sound caption or visible action.
 
 ## Voice, capture and repair
 

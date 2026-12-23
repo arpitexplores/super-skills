@@ -77,6 +77,9 @@ class PackageTest(unittest.TestCase):
             ("Make a Short", "creative-references.md"), ("Avatar video", "creative-references.md"),
             ("Carousel text", "creative-references.md"),
             ("Make a seamless carousel", "creative-references.md"), ("Continuous collage", "creative-references.md"),
+            ("Feed overlay", "creative-references.md"), ("Social media safe areas", "creative-references.md"),
+            ("Reel cover crop", "creative-references.md"), ("Motion tracking", "sound-and-picture.md"),
+            ("Location audio", "sound-and-picture.md"), ("Footage continuity", "sound-and-picture.md"),
             ("Match cut", "sound-and-picture.md"), ("Text behind a moving subject", "sound-and-picture.md"),
             ("Animated captions", "sound-and-picture.md"), ("Video overlays", "sound-and-picture.md"),
         ]:
@@ -89,6 +92,7 @@ class PackageTest(unittest.TestCase):
     def test_search_preserves_scope_and_qualifiers(self):
         for query in ("install my app", "update my website", "reusable contract templates",
                       "video editing for creator ads", "show my design system files",
+                      "image safe area in my app", "feed overlay for a website", "motion tracking budget",
                       "website carousel", "seamless carousel ad budget", "match cut in my app",
                       "vlog sponsorship contract", "reel post caption", "animated captions for an app",
                       "storyboard for a creator ad", "AI video budget for a website"):

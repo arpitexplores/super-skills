@@ -2,6 +2,8 @@
 
 ## 3.9.0
 
+- Check social image and video layouts against crops, captions and removable feed guides for the intended publishing route.
+- Select truthful sequences from personal footage, preserve location sound and compare individual graphics through movement.
 - Compare speech-led and action-led cuts, check movement through transitions and keep titles clear around moving subjects.
 - Design connected carousels on one editable strip, keep text whole unless a split is requested, check each swipe and offer independent cards when order can change.
 - Shape Shorts, Reels and personal vlogs around the creator's recordings. Mix speech, cutaways, quiet moments and authorised presenter clips.

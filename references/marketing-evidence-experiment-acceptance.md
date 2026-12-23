@@ -11,6 +11,8 @@ Use the requested outcome to choose the measure. For awareness distinguish relev
 
 Example: one post reached 5,000 accounts and brought 10 qualified trials. Another reached 2,000 and brought 8. The first brought more trials, the second yielded 4 per thousand reached versus 2. If the second opens with a logo before the demonstration, try opening on the action. Keep the offer and audience comparable. Check both totals and rates after equal qualification time. An observational result cannot establish what caused the difference.
 
+For a [short creative comparison](creative-references.md#one-shoot-different-purposes), isolate the disputed feature where feasible. Keep editorial judgement, owner preference and measured outcomes separate.
+
 ### Check the interpretation before changing the creative
 
 For example, a tutorial has a replay spike at the knot and repeated questions about which strand goes under. Keep the familiar opening. Try a longer close-up of that step, holding the audience, task and comparison window as steady as possible. Check whether learners can tie the knot and what remains unclear. Replays could fall as understanding improves. If viewers already succeed and return for practice, keep the original step.

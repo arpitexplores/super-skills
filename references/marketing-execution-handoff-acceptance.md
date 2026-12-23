@@ -11,6 +11,8 @@ Use the smallest workable sequence. For each essential step connect the audience
 - **During delivery.** Name the monitoring and pause owner and agree when to check failed delivery, cost, quality and fulfilment. Define what happens if full, late, broken or over budget, including pending reminders. Act only with authority or alert the owner. Never assume permission to enrol, send, boost or schedule monitoring.
 - **Afterwards.** Reconcile distinct accepted outcomes across channels when mature. Separate attribution from additional effect. Give the next brief one change, its evidence, an owner and review condition.
 
+For social assets pass on the approved clean file, destination and cover, any separate timed captions, and which [placement views](creative-references.md#social-safe-areas-and-feed-previews) were simulated or verified. Keep preview guides out of upload files. Recheck if the publishing route, language or promotion changes.
+
 ## Versioned creative review
 
 For recurring designs, link the chosen example and applicable feedback to the brief. Use `references/creative-references.md` for template choices, variety and cross-format adaptations. Pass on what must survive the edit and what can change. Confirm the current content and clearance before reuse. An earlier approval covers only its stated scope.
