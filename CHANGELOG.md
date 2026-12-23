@@ -2,6 +2,9 @@
 
 ## 3.9.0
 
+- Shape Shorts, Reels and personal vlogs around the creator's recordings. Mix speech, cutaways, quiet moments and authorised presenter clips.
+- Check overlays, bilingual captions and sound through each crop. Adapt a series for personal, sponsored and motion-led edits.
+
 - Plan a film around available photographs, recordings and graphics. Agree how much preparation is useful and what each shot needs to show.
 - Keep people, products and settings consistent across scenes. Check the full action and preserve usable footage before commissioning another take.
 - Separate planning, upload and generation decisions. Check costs, recover interrupted jobs and offer a way to continue without connecting a service.

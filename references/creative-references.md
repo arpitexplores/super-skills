@@ -76,6 +76,30 @@ Across a cutaway, compare the last reliable state with the return. A courier exi
 
 For any external generation follow [video service approvals and recovery](specialist-policy.md#video-service-approvals-and-recovery). For mixed formats, changed timing or flawed takes use [mixed footage and generated takes](sound-and-picture.md#mixed-footage-and-generated-takes).
 
+## Short-form stories and personal vlogs
+
+Use what helps this creator. A Reel or Short can be a candid observation, a quiet routine, a tutorial, a reaction, a behind-the-scenes diary, a conversation, an advert or an animated explanation. Start with the reason to watch and the material the creator wants to share. Respect a settled look. If direction is open, suggest a concrete sequence and the trade-off that matters, such as showing the speaker versus keeping a location private. Agree material choices before costly preparation. Skip the planning discussion for a simple edit.
+
+### Solo filming and found footage
+
+For a solo shoot, choose a safe place for the phone. Check the actual framing, microphone, light, focus and available space. Record a short test. Secure one continuous view of a moment that cannot be repeated. Where useful add the setting, a close detail, the real response and a little clean location sound. Leave time either side for cuts. Inspect reflections, faces, tickets, screens, badges, home clues, route patterns and location metadata. Reframe, delay sharing or leave out sensitive details.
+
+If the outing already happened, find the story in the recordings. Mark usable ranges, exact speech, action, sound, privacy limits and gaps. Try the strongest moment with just enough context to explain it. Finish on an observation, choice, change or unanswered question that the footage supports. For instance, start with the empty platform, hear the laugh, then show the walk home. Omit the reason for missing the train if unknown. Do not pass off a later reconstruction as a spontaneous reaction.
+
+### Mix personal clips, voice-over and avatars
+
+Decide scene by scene what we see, whose voice we hear and what the viewer can conclude. Show the person when expression matters. Carry their recorded voice over a close-up when the detail matters. A faceless version can follow a supplied narration, stills, screen capture and activity sounds. Let silence work. Remove distracting starts selectively, preserve breaths, pauses, laughter, language switches and room tone. Check both sides of each join for meaning, gesture, lip sync and false reactions.
+
+For example, a maker opens on camera with “I almost threw this away”. Carry the explanation over a crack in the bowl. Leave the repair sound clear. End on the actual result. For a faceless edit start on the crack with the cleared line. A supplied avatar may introduce the process if approved. Check identity, script, voice, mouth timing, permitted use and disclosure. Keep the real repair visible. Never imply that a presenter personally experienced or endorsed something without evidence.
+
+An existing recording permits no automatic cloning, training or new performance. Keep recorded and synthetic elements identifiable in working notes. For a missing capability try an existing editor or simpler cut first. If useful, recommend a compatible tool or skill, explain the benefit, data transfer, cost, installation location and removal, then follow [specialist approval and recovery](specialist-policy.md#video-service-approvals-and-recovery). After authorised setup, verify a small example and record where it lives. Continue with an approved recording or marked gap while other work is on hold.
+
+### One shoot, different purposes
+
+A quiet visit can end on a cup settling onto a saucer. A sponsored creator edit needs the permitted relationship clear from the start, honest supporting footage and the agreed action and terms. A motion-led promo could follow the swirl into the title. Do not invent a customer quote or imply a venue supplied unrelated stock. Recheck rights when use changes.
+
+For recurring episodes, preserve the creator's voice and chosen motifs, such as a handwritten place name or a closing sound. Allow new openings and styles. For a comparison change one thing, such as caption emphasis, keeping the cut and mix fixed. Ask what people understood or missed before asking what they liked. Record technical checks, creator preference and actual audience results separately. A comparison of three different concepts cannot isolate the effect of one technique.
+
 ## Optional production checks
 
 Use available, authorised tools only when they reduce work. Inspect selected local media against the brief, make labelled previews or compare versions. Preserve originals, write derivatives separately and check that previews match the current sources. Keep paths, links and embedded text within the agreed scope. Avoid remote processing without approval. If a tool or source is unavailable, use the accessible material and name any unchecked result. Silence, held frames and repeated layouts can be intentional. Separate measured properties, creative review and owner approval.

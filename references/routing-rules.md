@@ -58,8 +58,8 @@ When one input changes, follow it through the outputs and check any remaining ex
 | Single generated brand image or edit | 8.5 | 11.1 composed graphic |
 | Visual reference library, graphic template, finished editable social carousel, posters, static advertising graphics | 11.1 | 8.20 captions and slide copy; 8.5 standalone image |
 | UGC hooks, concepts, scripts or storyboard, **no finished footage** | 8.3 | 8.4 UGC footage |
-| Actual talking-head or creator-style UGC clips, even if a script is provided | 8.4 | 8.3 concept creation |
-| Film, demo, motion graphic, video transcript, short clips from a recording, presenter edit, video tool choice, shot breakdown or picture and sound handoff | 11.2 | 8.4 creator ad production, 8.20 social script, 8.9 performance analysis |
+| Finished creator-style ad or testimonial-style UGC, even if a script is provided | 8.4 | 8.3 ad concept or script, 11.2 personal video |
+| Personal vlog, short-form film, demo, motion graphic, video transcript, short clips from a recording, presenter edit, video tool choice, shot breakdown or picture and sound handoff | 11.2 | 8.4 creator ad production, 8.20 social script, 8.9 performance analysis |
 | Standalone audio recording, audio transcript, podcast, restoration, voice, music, sound effect, loop, mix or audio master | 11.3 | 11.2 or 8.4 for a finished film with sound, 3.1 for interface behaviour |
 | Value Proposition Canvas for a product, unmet needs, feature options or an Opportunity Solution Tree | 2.2 | 2.1 implementation planning |
 | General document, spreadsheet or presentation production and handover checks | 6.1 | Use the specific outcome owner where available, e.g. 1.2 for a quote, 2.4 for a forecast or 12.1 for syncing records. Apply `references/file-handover.md` to actual files. |
@@ -140,6 +140,8 @@ For **incremental polling** design, review or approved execution, select and rea
 For material forecasts, profitability or choice of investment in a project, use `references/financial-model-checks.md` after the selected workflow. Follow the requested decision. A quote can use margin calculations without becoming a separate modelling exercise. Use 2.4 for a standalone forecast, sensitivity analysis or financial decision. Product pricing and validation stay with 2.2. Reuse existing demand, retention, AI usage and cost evidence.
 
 For a substantive competitive product review, read complete 2.2 and then complete `references/competitive-review-acceptance.md`. Reuse the evidence in later roadmap and go-to-market work without repeating the comparison.
+
+Choose by purpose. A person speaking, an avatar, a product in view or a vertical format alone does not make an advert. For a personal story or a presenter edit use 11.2. A commissioned creator endorsement belongs to 8.4. A motion-led product film can stay with 11.2. Keep an organic social script or post caption with 8.20 and timed video captions with the film. If unclear, settle whether the creator is being asked to promote something before writing an endorsement.
 
 A video or Reel link can be a source for several requests. Use 11.2 to transcribe the recording or describe its technique, 3.1 to adapt an interaction to a working interface and 8.19 to decide whether to promote it. For audio alone use 11.3. The request to design an app sound belongs to 11.3, while implementing the state that triggers it belongs to the interface or feature owner. Consult relevant sections of `references/sound-and-picture.md` for production decisions. Missing media limits what can be verified without changing the task.
 

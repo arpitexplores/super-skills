@@ -15,6 +15,18 @@ Use the relevant section after the primary workflow. Keep a transcription, a rep
 - For a narrated comparison, introduce each label when its subject appears and leave both visible for the decision. Use movement to direct attention once. For example, reveal a route name from behind a passing bus, then keep the destination still. Check edges around windows and wheels, captions and the smallest crop. Move the name onto clear space if the effect hides it. Never show a successful result just because a voice or beat anticipates it.
 - For a series, separate fixed design from changing footage, wording, price, dates, language and sound. Try the longest name, a short label, a missing required value and the busiest frame. Hold the incomplete variant. Match each export to its own approved inputs, including narration, and check for stale values from the previous version.
 
+## Short-form overlays and animated captions
+
+Choose an overlay for a specific reason. Orient with a time stamp, a discreet place name or a route line. Explain with a numbered step, magnified inset, moving pointer or freeze and label. Compare with split screen. Try a handwritten aside, a brief punch-in or a genuine picture-in-picture reaction for humour. A match cut or loop can link moments where it preserves chronology. Keep the plain cut when clearer.
+
+For a pointer, track the visible part, shorten or hide the line when a hand crosses and check its return against a second landmark. Compare with the same moment clean. Watch the busiest frame, the approach and the release. A correct endpoint can still leave a line across someone's fingers, eyes or an essential word.
+
+Separate three layers. Timed captions carry the actual words, speakers and meaningful sounds. An annotation explains a detail or adds emphasis. Post copy can give context outside the film. Never leave a critical condition only in the post. Start with readable phrases, then try a selected highlight, animated backing or progressive reveal if helpful. Preserve enough steady reading time. Avoid flashing or rebuilding a line on every syllable. Offer a steady alternative. Highlight “not included” together, never “included” by itself. Verify the final language switches, script shaping, prices, names, units and negation by ear and on screen. See [the bilingual example](#one-line-in-two-languages).
+
+### Sound-led cuts and destination checks
+
+Let a sound introduce a scene or continue briefly under the next picture when truthful. In a quiet routine a spoon tap and a pause may carry the change better than music. Keep speech clear and check the edit muted. Review the cover crop separately from the first moving frame, the closing hold and any loop. For each destination test the smallest intended view, controls, caption position and contrast through motion. Try native captions on and off, checking for doubled words. Prefer a clean master with editable timed text when useful. A local overlay mock-up cannot verify the actual app. Check music permissions, sponsorship and synthetic disclosures for the intended placement. Hold publication for its own approval.
+
 ## Voice, capture and repair
 
 - Test the chosen distance with a loud phrase, quiet ending and difficult consonants. Check the actual recording for breath blasts, room reflections, wind, clothing noise, clipped peaks and channel problems. Move the mic or speaker and audition before relying on software. Capture clean room tone for joins. For multiple speakers keep isolated recordings and a common reference when feasible.
