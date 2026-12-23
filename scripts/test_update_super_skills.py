@@ -75,6 +75,7 @@ class PackageTest(unittest.TestCase):
             ("Mixed footage", "sound-and-picture.md"),
             ("Edit my vlog", "creative-references.md"), ("Solo filming", "creative-references.md"),
             ("Make a Short", "creative-references.md"), ("Avatar video", "creative-references.md"),
+            ("Carousel text", "creative-references.md"),
             ("Make a seamless carousel", "creative-references.md"), ("Continuous collage", "creative-references.md"),
             ("Match cut", "sound-and-picture.md"), ("Text behind a moving subject", "sound-and-picture.md"),
             ("Animated captions", "sound-and-picture.md"), ("Video overlays", "sound-and-picture.md"),

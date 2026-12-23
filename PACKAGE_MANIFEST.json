@@ -6,7 +6,7 @@
     ".github/ISSUE_TEMPLATE/improvement.md": "3a5a799274624c4843645424b022e97a67b1e91c",
     ".gitignore": "4f846dbcc79aa85292d8ff7a6327bb3d92a77e28",
     "CATALOGUE.md": "61157f07557a1251f208602163cfa6ce20e82497",
-    "CHANGELOG.md": "4bb732fcaa0e6c310ff895cb65015ec1ea13efa8",
+    "CHANGELOG.md": "3d9b8c2ac97903c8948ab3178ef0cee73dfba62f",
     "LICENSE": "a569b020d80e6174698ab6cbf61037744a78faa1",
     "README.md": "882f353d2fc913ff882060adea226bdb5fd977cd",
     "SKILL.md": "037c37090a0fa446df809f2463e8fe01db08aa2b",
@@ -71,7 +71,7 @@
     "references/caching-and-database-strategy.md": "27e894001466d278aca556dfd8f941bc0b27d873",
     "references/competitive-review-acceptance.md": "dcf7425c4028eb3ca8c3dce4db0010681185c4fd",
     "references/content-quality-acceptance.md": "d79b52625547fd43a527269b0043366a839b3dfb",
-    "references/creative-references.md": "050a6a0416aaacbae67de26b63d5d2ffeb54a1d3",
+    "references/creative-references.md": "eeb3e73fb3e30529e22ac3cfd88b1c713e71c72d",
     "references/creative-writing.md": "5877fb6f479eb8bee7a5a58965a7e67b59fb2c22",
     "references/design-quality-acceptance.md": "f02dd06cb43729c1d323760b4157403b91a9a520",
     "references/device-and-responsive-testing.md": "c2bd415b61484eecc0bdf7fb5be426db5763b61c",
@@ -100,8 +100,8 @@
     "references/update-policy.md": "3351637a339ce604eef3430ff83871cddc4c4d59",
     "references/value-proposition-canvas.md": "18542e03da96d9bbebd609cb33f85bfebb577c1a",
     "references/website-content-strategy.md": "b285c5b8acd93454ca7a0c28a6ff01974c8d7f47",
-    "scripts/search_super_skills_guidance.py": "d4091398ccf6ea3f9190bc9bd6a84cbd42e196f7",
-    "scripts/test_update_super_skills.py": "505c588c166f52b159447b8d0b7e3d2a1bc69644",
+    "scripts/search_super_skills_guidance.py": "affba792b1c3c4d769e0f5d7dc457d260d54a514",
+    "scripts/test_update_super_skills.py": "0f5d064302503a8e3fb000a66b9e2ec2e34e4b21",
     "scripts/update_super_skills.py": "5f66d4e891e5eb595ca5a6da876992a214d57529",
     "scripts/validate_super_skills.py": "9fcd3329e6e5c1c621569e1d6426b74c43b2b05a"
   }

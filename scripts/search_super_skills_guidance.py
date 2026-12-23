@@ -58,7 +58,7 @@ PHRASES = (
     (r'(?:missed webhooks?|duplicate webhooks?|webhook retr(?:y|ies)|integration recovery)', 'recovering a provider integration'),
     (r'(?:audio editing|edit(?:ing)? audio|edit (?:an )?interview)', 'audio editor'),
     (r'(?:(?:make |edit |plan )?(?:a )?(?:personal |faceless |travel )?vlogs?|short form (?:video|stories)|(?:edit|make) (?:a )?(?:reel|short))', 'short-form stories and personal vlogs'),
-    (r'(?:(?:make |design |plan )?(?:a )?(?:seamless|connected|panoramic|continuous) carousels?|continuous collage|slice a carousel)', 'seamless carousels and connected strips'),
+    (r'(?:(?:make |design |plan )?(?:a )?(?:seamless|connected|panoramic|continuous) carousels?|continuous collage|slice a carousel|carousel (?:text|lettering|headings))', 'seamless carousels and connected strips'),
     (r'(?:match cuts?|eye trace|[jl] cuts?|creator editing|text behind a moving subject|cut on action)', 'creator editing and visual storytelling'),
     (r'(?:solo filming|phone footage|found footage)', 'solo filming and found footage'),
     (r'(?:avatar video|voice over vlog|mix personal clips)', 'mix personal clips, voice-over and avatars'),
