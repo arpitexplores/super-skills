@@ -100,6 +100,18 @@ A quiet visit can end on a cup settling onto a saucer. A sponsored creator edit 
 
 For recurring episodes, preserve the creator's voice and chosen motifs, such as a handwritten place name or a closing sound. Allow new openings and styles. For a comparison change one thing, such as caption emphasis, keeping the cut and mix fixed. Ask what people understood or missed before asking what they liked. Record technical checks, creator preference and actual audience results separately. A comparison of three different concepts cannot isolate the effect of one technique.
 
+## Seamless carousels and connected strips
+
+Start with the message, available artwork and how people will swipe. One photograph can stand alone or extend across a panorama. A collage can connect different moments. An illustrated path or layered product view can unfold in a set order. If the viewer may reorder items or the subject cannot be split, give every card a complete composition. A profile grid and a website slider need their own layout checks.
+
+Plan each handoff in reading order. Keep a complete focal point on each card. For example, let a tilted train photograph continue into the coffee card, a steam curl into the studio, a shared photograph into a close detail and a drawn line into a quiet ending. Match height, angle, scale, texture, colour and shadow on both sides. Keep faces, key words, marks, price, terms and evidence whole. Only optional decoration may depend on the join. Try entering at card two and finishing without a sales line.
+
+Choose the final card dimensions first. Build one editable composition with shared layers crossing the guides. For five 1080 × 1350 cards use 5400 × 1350, with cuts at 1080, 2160, 3240 and 4320. In general use N × W pixels across by H high. Starting at zero, card i takes W columns from i × W. Resize and colour-correct before slicing. Export without gaps, repeated columns or bleed. For a limited canvas, clip the same linked artwork into adjoining frames at exact offsets and identical scale. Separately generated edges are unreliable.
+
+Review the whole strip, each card alone, partial swipes both ways, a visible divider and thumbnail crops. Rejoin the lossless exports and compare pixels with the master. For compressed delivery check alignment and visible changes. After replacing a middle image recheck both neighbours. After inserting or moving a card revisit every shifted join. Check longer wording, actual reading direction and accessible descriptions per card.
+
+Confirm the destination supports the order, crop, cover, mixed media and description fields. Check automatic ad reordering before relying on continuity. If uncertain, offer independent cards. Keep the editable original and supply numbered files and a swipe preview where helpful. Recompose for a document or Reel when requested. Compare treatments with the same message and assets, separating comprehension, preference and reported performance. Avoid inferring per-card results from totals.
+
 ## Optional production checks
 
 Use available, authorised tools only when they reduce work. Inspect selected local media against the brief, make labelled previews or compare versions. Preserve originals, write derivatives separately and check that previews match the current sources. Keep paths, links and embedded text within the agreed scope. Avoid remote processing without approval. If a tool or source is unavailable, use the accessible material and name any unchecked result. Silence, held frames and repeated layouts can be intentional. Separate measured properties, creative review and owner approval.

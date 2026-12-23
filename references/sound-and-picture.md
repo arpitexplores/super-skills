@@ -27,6 +27,18 @@ Separate three layers. Timed captions carry the actual words, speakers and meani
 
 Let a sound introduce a scene or continue briefly under the next picture when truthful. In a quiet routine a spoon tap and a pause may carry the change better than music. Keep speech clear and check the edit muted. Review the cover crop separately from the first moving frame, the closing hold and any loop. For each destination test the smallest intended view, controls, caption position and contrast through motion. Try native captions on and off, checking for doubled words. Prefer a clean master with editable timed text when useful. A local overlay mock-up cannot verify the actual app. Check music permissions, sponsorship and synthetic disclosures for the intended placement. Hold publication for its own approval.
 
+## Creator editing and visual storytelling
+
+Use these options where the edit benefits. For a personal account, listen to a short assembly of the creator’s own words. Keep the qualification, natural pause and reaction that change the meaning. For an observed event start with the action. Watch silently without titles. What changes, whose experience is it and what can the picture actually prove? Combine the two, removing echoes and restoring essential context. A preview of the result may earn a return to the opening shot. Make a jump back in time clear. Never invent a memory or reverse a cause and effect.
+
+Protect the continuous view of an unrepeatable moment. For repeatable action, get a wider view and an overlapping detail with time on either side. Match the hand, grip, prop state, screen direction, camera height, running speed, light, focus and exposure. Keep a plain cut available. If coverage is missing, use an honest time break or the original view.
+
+Choose a reason for each join. Follow where the eye lands at the end of one shot and starts in the next. Continue a movement through the cut, let a passing object briefly fill the frame, or interrupt the rhythm to reveal a change. Compare adjacent frames at normal speed and by stepping through. A coffee rim matching a pottery wheel connects shapes across places. Cutting within a single pressing action needs the same direction and contact with no repeated impact. Shorten travel if useful, preserving decisive contact, credible hands and any elapsed-time claim.
+
+For full-screen footage try one depth cue in a clear region. Mask a title behind a passing subject, pin a note to a surface or reveal a route in stages. Follow a second landmark to catch drift. Inspect entry, blur, hair, reflections, occlusion and re-entry against the clean picture. If the mask slips, hide it through the crossing, move to stable type or show a wider inset. Keep essential captions readable independently and clear of controls.
+
+Decide when the voice, action, lettering or room leads. If appropriate, let incoming sound arrive early (J cut) or the previous voice continue over a detail (L cut). Carry authentic room tone through a join and adjust perspective with distance. Leave room for a real reaction before bringing music back. Compare source sound, any designed mix and mute. Check the last moment into the first and keep a definite ending if a loop would imply a false repeat. Music use and synthetic performance require separate authority.
+
 ## Voice, capture and repair
 
 - Test the chosen distance with a loud phrase, quiet ending and difficult consonants. Check the actual recording for breath blasts, room reflections, wind, clothing noise, clipped peaks and channel problems. Move the mic or speaker and audition before relying on software. Capture clean room tone for joins. For multiple speakers keep isolated recordings and a common reference when feasible.
