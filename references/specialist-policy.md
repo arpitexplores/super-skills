@@ -59,6 +59,30 @@ The register records source reviews only. A directory, popularity or example ren
 
 Explain the benefit and trade-off in the user's terms. For example, “Your editor can export each language by hand. A template could reuse the layout, but we would need to check the renderer and font licences first. I can prepare the timing sheet now.” If setup is permitted for consideration, follow the installation checks above. Keep unverified options conditional and continue the supported work.
 
+### Creative specialist selection
+
+Recommend one option for the remaining task. Consider the recipient's editing experience, device, available storage, frequency of use, privacy and budget. If an ordinary edit meets the brief, do it. For example, “I can mark the cuts in this clip directly. For a weekly batch we could test local shot detection against one marked example first.” An explicit request for options can warrant a short comparison.
+
+| Job still unresolved | Narrow comparison |
+| --- | --- |
+| Many references to analyse | Compare R013 Rea Video with a manually marked section or existing scene detection. Keep outside vision analysis off unless authorised. Check for transfers of frames, sound or clips. |
+| Opening or demo needs direction | R023 Cinetic Studio can inform a moving proof. R014 Brag Slim can guide a software launch with approved states. Check the variant before considering a full kit. Do not scan a private workspace for public demo content. |
+| Recipient wants to change cuts | First try the editor they know. If it cannot deliver the required layers, [Concat](https://github.com/jub0t/Concat) is a candidate for local timeline editing. Verify the app before considering an agent connection. Check project ownership, save and close behaviour, file access and export. Do not assume simultaneous editing or that restricting writes restricts reads. |
+
+### Choosing AI video tools
+
+First decide whether an existing shot, new recording or illustration suffices. For a missing generated shot, distinguish a desktop interface from where the model runs. A local engine needs compatible hardware, storage, weights and suitable rights. A hosted model, even behind an editor or assistant connection, can send files and incur charges. Check what happens on first use and when local processing fails. Never silently switch to a cloud fallback.
+
+For example, [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) offers different processing paths. Local still-image support does not establish local video generation. Verify the chosen model, engine, hardware, account, transfer, retention and price for the actual shot. Compare the user's preferred service or a manual handoff. Apply the service checks below before any external operation.
+
+### Specialist evaluation and maintenance
+
+Keep evidence in existing project notes where a decision will recur. Record the specific component and revision, what it was compared with, errors, corrections, time, cost and remaining limits. Use independent descriptions where they apply. **Research reference** means inspected. **Recommended option** identifies a specific use. **Approved for evaluation** records permission and its limits. **Practically verified** requires an observed result for the named task. **Available locally** requires a current check in the intended environment. **Deferred** records the reason to wait and what would justify another look. A local tool may be untested. An earlier successful trial may no longer be available.
+
+Check preview, thumbnail generation and export separately before launch. An existing editor may still fetch a browser, model or fonts. Verify the selected local paths, disable automatic downloads and enforce any offline limit for background processes too. If uncertain, use an approved local alternative. If unexpected setup starts, stop it, report what changed and check the scope before cleaning up isolated test files.
+
+Compare the same input with and without the specialist. Include a case that should stay with ordinary tools. Check the actual result, extra steps, unwanted defaults and recovery. Keep the simpler path on a tie. Recheck material changes to dependencies, rights, data use and settings before reuse. An evaluation does not approve a wider rollout.
+
 ## Video service approvals and recovery
 
 Start with the user's preferred editor and existing access. For a missing shot, offer an available recording, a simpler edit or a prompt and settings the user can take away. If generation would help, recommend a suitable route and explain why. A short comparison is useful when cost, control or privacy differs.

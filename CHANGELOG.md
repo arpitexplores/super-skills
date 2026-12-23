@@ -2,6 +2,9 @@
 
 ## 3.9.0
 
+- Plan editable handovers, break down reference films, direct product demonstrations and compare optional graphics against the clean edit.
+- Find new visual treatments and reusable media, check credits and choose specialists by the task, evidence and permissions.
+
 - Check social image and video layouts against crops, captions and removable feed guides for the intended publishing route.
 - Select truthful sequences from personal footage, preserve location sound and compare individual graphics through movement.
 - Compare speech-led and action-led cuts, check movement through transitions and keep titles clear around moving subjects.
