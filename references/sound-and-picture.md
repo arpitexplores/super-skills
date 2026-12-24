@@ -25,6 +25,12 @@ Separate three layers. Timed captions carry the actual words, speakers and meani
 
 Use the [destination preview](creative-references.md#social-safe-areas-and-feed-previews) with the longest cue, speaker name, a moving hand, the busiest transition and the last line. Try a stable caption region for a group of phrases. If a demonstration enters it, move a competing annotation first or change caption position at a natural break. Avoid chasing the subject with every line. Check mouths and essential text between the sample frames as well. Repeat after a crop or language change.
 
+### Checking extracted captions
+
+Compare each exported cue with the recording and any approved caption text at the same moment. Check both lines of a wrapped phrase, overlaps and the final words. The cue count can stay the same after a line disappears. If “Free entry” survives but “for under-fives” vanishes, restore the condition from the source and replay the corrected passage. Keep a nearby location label out of the speaker’s words. Preserve essential visual information separately.
+
+Listen at suspected speech and music boundaries. Verify a detected voice against audible words, especially under music. If the audio is unavailable, identify the visible text as such and leave speech unconfirmed. After corrections, reopen the actual export and check timing, omissions, duplicate captions and speaker labels. Follow [transcript and access](#transcript-and-access) for evidence limits.
+
 ### Sound-led cuts and destination checks
 
 Let a sound introduce a scene or continue briefly under the next picture when truthful. In a quiet routine a spoon tap and a pause may carry the change better than music. Keep speech clear and check the edit muted. Review the cover crop separately from the first moving frame, the closing hold and any loop. For each destination test the smallest intended view, controls, caption position and contrast through motion. Try native captions on and off, checking for doubled words. Prefer a clean master with editable timed text when useful. A local overlay mock-up cannot verify the actual app. Check music permissions, sponsorship and synthetic disclosures for the intended placement. Hold publication for its own approval.

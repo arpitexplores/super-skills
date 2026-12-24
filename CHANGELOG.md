@@ -2,19 +2,11 @@
 
 ## 3.9.0
 
-- Plan editable handovers, break down reference films, direct product demonstrations and compare optional graphics against the clean edit.
-- Find new visual treatments and reusable media, check credits and choose specialists by the task, evidence and permissions.
-
-- Check social image and video layouts against crops, captions and removable feed guides for the intended publishing route.
-- Select truthful sequences from personal footage, preserve location sound and compare individual graphics through movement.
-- Compare speech-led and action-led cuts, check movement through transitions and keep titles clear around moving subjects.
-- Design connected carousels on one editable strip, keep text whole unless a split is requested, check each swipe and offer independent cards when order can change.
-- Shape Shorts, Reels and personal vlogs around the creator's recordings. Mix speech, cutaways, quiet moments and authorised presenter clips.
-- Check overlays, bilingual captions and sound through each crop. Adapt a series for personal, sponsored and motion-led edits.
-
-- Plan a film around available photographs, recordings and graphics. Agree how much preparation is useful and what each shot needs to show.
-- Keep people, products and settings consistent across scenes. Check the full action and preserve usable footage before commissioning another take.
-- Separate planning, upload and generation decisions. Check costs, recover interrupted jobs and offer a way to continue without connecting a service.
+- Plan Reels, Shorts and vlogs from photographs, recordings and graphics. Protect the creator’s voice, timing and original sound through cuts and revisions.
+- Study reference videos, compare shot maps with real footage and adapt the pacing to an original story. Check exported captions against speech and keep editorial labels separate.
+- Plan editable handovers and product demonstrations. Compare creative tools against existing options and check application trust before recommending installation.
+- Check social crops, captions and moving subjects with removable feed previews. Design connected carousels with whole text by default and independent cards where order can change.
+- Agree how much preparation a generated shot needs. Check continuity, rights, costs and recovery before uploading or spending. Keep a way to continue without a connection.
 
 ## 3.8.0
 

@@ -116,7 +116,9 @@ Choose by the result you need. You can [ask directly](README.md#try-a-request) w
 | Generate, adapt or reproduce a brand image | [8.5](#08-marketing-and-growth) |
 | Browse past designs, reuse a poster template or create a finished graphic | 11.1 and [creative references](references/creative-references.md) |
 | Write an organic Reel script or caption | [8.20](#08-marketing-and-growth) |
+| Study the timing of a reference video | 11.2 and [reference video breakdown](references/creative-references.md#reference-video-breakdown) |
 | Produce a finished Reel with sound or transcribe a video | 11.2 |
+| Check subtitle exports against a video | 11.2 and [extracted captions](references/sound-and-picture.md#checking-extracted-captions) |
 | Edit audio, transcribe a recording or deliver separate sound effects for a film | 11.3 |
 | Plan a creator ad or produce the finished ad | [8.3 for the script, 8.4 for production](#08-marketing-and-growth) |
 | Turn visual preferences into a reusable interface design system | [3.2](#03-ui-ux-and-design) |

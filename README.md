@@ -108,6 +108,8 @@ See [project continuity and review](references/project-continuity-and-review.md)
 
 - Design the next poster in a different style. Keep the lettering from our first edition and the date layout from the second. See [working with creative references](references/creative-references.md).
 - Check which product views we can reuse. Keep the approved image for reprints and plan a new colour variation.
+- Break down the pacing of these reference Reels. Show which details you can verify and suggest an original opening using my footage.
+- Plan a connected carousel. Let the illustration flow between cards and keep each line of text readable on one card.
 - Brief a video editor using my footage and the narration I recorded. Show where the picture should change and where to leave space.
 - Help me clean up this interview and check the final podcast mix. Keep the recordings local.
 
@@ -121,7 +123,7 @@ These instructions cover local installations of Super Skills for Codex, Antigrav
 
 Use the [latest stable release](https://github.com/arpitexplores/super-skills/releases/latest). Choose one layout per installation.
 
-- **With shortcuts** you get 21 task shortcuts alongside `super-skills`. These give the agent more chances to recognise a request and add more names to its skills list. All shortcuts use the same 55 workflows. Use this option if your client can read neighbouring folders.
+- **With shortcuts** you get 21 task shortcuts alongside `super-skills`. These give the agent more chances to recognise a request and add more names to its skills list. Each shortcut folder contains one `SKILL.md` file that directs the agent to the matching main folder. All shortcuts share the same 55 workflows. Keep the folders together when updating. Use this option if your client can read neighbouring folders.
 - **Without shortcuts** you get just `super-skills`. Choose this for a shorter skills list, a Git installation or a client that restricts access between folders. Existing installations can stay on this layout.
 
 The table shows the main folder for both layouts.

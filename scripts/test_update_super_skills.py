@@ -81,6 +81,8 @@ class PackageTest(unittest.TestCase):
             ("Reel cover crop", "creative-references.md"), ("Motion tracking", "sound-and-picture.md"),
             ("Location audio", "sound-and-picture.md"), ("Footage continuity", "sound-and-picture.md"),
             ("Match cut", "sound-and-picture.md"), ("Text behind a moving subject", "sound-and-picture.md"),
+            ("Rea Video", "specialist-policy.md"), ("Shot map", "specialist-policy.md"),
+            ("Check exported subtitles", "sound-and-picture.md"), ("Subtitle export", "sound-and-picture.md"),
             ("Animated captions", "sound-and-picture.md"), ("Video overlays", "sound-and-picture.md"),
         ]:
             with self.subTest(query=query):
@@ -95,6 +97,7 @@ class PackageTest(unittest.TestCase):
                       "image safe area in my app", "feed overlay for a website", "motion tracking budget",
                       "website carousel", "seamless carousel ad budget", "match cut in my app",
                       "vlog sponsorship contract", "reel post caption", "animated captions for an app",
+                      "subtitle export pricing", "check post captions", "check captions", "shot map of a website", "Rea Video subscription",
                       "storyboard for a creator ad", "AI video budget for a website"):
             self.assertFalse(guidance.related_phrase(query))
         for query, scope in [("audio editing", "references"), ("show past designs", "prompts")]:
