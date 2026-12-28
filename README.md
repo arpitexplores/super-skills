@@ -112,6 +112,7 @@ See [project continuity and review](references/project-continuity-and-review.md)
 - Show me three [Reel template ideas](references/creative-references.md#reusable-reel-templates) for these clips. Time the reveal to my music and leave the captions editable. Show me the timeline before export.
 - Let a hand [reach beyond the photo border](references/creative-references.md#breaking-the-picture-frame) as it picks up a flower. Keep the original timing and a clean version.
 - [Connect these shots](references/creative-references.md#choosing-transitions-between-shots) so the movement flows. Try my [music](references/sound-and-picture.md#choosing-music-for-a-video) and show me a calmer version too.
+- Keep the [photograph in proportion](references/creative-references.md#keeping-a-picture-in-proportion) while the hand crosses its edge. Preserve the same moment when I [replace the clip](references/creative-references.md#adapting-a-template-to-replacement-footage).
 - Turn one shot into a [moving collage](references/creative-references.md#moving-collages-and-layered-transitions). Let the picture come together on the beat. Keep the opening and change only the top-right tile.
 - Plan a connected carousel. Let the illustration flow between cards and keep each line of text readable on one card.
 - Brief a video editor using my footage and the narration I recorded. Show where the picture should change and where to leave space.

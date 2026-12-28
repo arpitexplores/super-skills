@@ -53,6 +53,14 @@ For full-screen footage try one depth cue in a clear region. Mask a title behind
 
 Decide when the voice, action, lettering or room leads. If appropriate, let incoming sound arrive early (J cut) or the previous voice continue over a detail (L cut). Carry authentic room tone through a join and adjust perspective with distance. Leave room for a real reaction before bringing music back. Compare source sound, any designed mix and mute. Check the last moment into the first and keep a definite ending if a loop would imply a false repeat. Music use and synthetic performance require separate authority.
 
+### Separating a moving subject
+
+Choose the smallest useful selection. A rectangle can reveal a window. A short outline can carry a sleeve across its frame. For a longer crossing, try a corrected moving mask when available. Hair and motion blur may need partial transparency. For a brief gesture, compare the time to select, correct and review it with drawing only the part that crosses the edge.
+
+Start where the subject is easiest to recognise. Select the item in the grip and exclude similar items beside it. Follow the movement towards both ends, checking before and after an obstruction. Keep separate outlines if the hand and object part company. Stop where the selection jumps. Correct that frame and review the affected interval again.
+
+View the result in motion over light, dark and final backgrounds. If a rim persists, check whether the colour has already been multiplied by transparency before softening the edge. Compare details at normal speed for flicker and step through contact for missing gaps. For editable delivery, reopen the transparent clip or the original paired with its timed mask. Change the background to prove it still works.
+
 ### Recovering a lost track
 
 Separate where a subject is from how much of it can be seen. When a hand crosses a sign, follow marks on the sign and exclude the hand and moving reflections. Hide the artwork where the hand covers it. If the marks disappear, stop extending the last movement blindly. Find the same sign on the other side and work back towards the crossing. Check an unused feature before accepting the join. If the target changed shape or cannot be identified, finish the effect early.

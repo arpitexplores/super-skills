@@ -114,6 +114,14 @@ To enter a photograph, try making the print from the first frame of the destinat
 
 For [a difficult crossing](sound-and-picture.md#recovering-a-lost-track), keep the clean take, the short effect range, what the effect follows and the editable layers together. Recheck their alignment after a replacement, crop or speed change. A mask made for one hand rarely fits another.
 
+### Keeping a picture in proportion
+
+For a print, screen or product panel, keep the intended shape through the move. Set its centre and proportions once. Move, turn and scale the picture and border together. Fit or crop the source inside it without stretching the subject. To uncover more of the view, reveal the surrounding shot separately. Moving just the top of the frame changes its proportions. A single quiet background can keep a lifting hand from appearing twice.
+
+Check the exported view at entry, during the hold, at the largest change and on exit. For a flat rectangle, compare opposite edges, square corners, width against height, border thickness and space around the logo. Repeat after turning the whole card back in your view. A level bottom can still hide a changing height. Compare against the intended shape, since two versions may share the same fault.
+
+For a real surface seen at an angle, follow its four corners and check an interior detail. The edges can converge. Apply that same perspective to everything printed on the surface. Keep screen captions independent. Preserve deliberate skew or distortion when it serves the approved treatment.
+
 ### Motion paths and speed
 
 Choose the route first, then the pace along it. Try the same endpoints and duration twice. For a card landing on a table, let it turn on a shallow arc, slow near the target and settle. For a card passing into the next shot, keep speed through the join. Check the distances travelled in the frames either side. An unintended stop often comes from slowing to zero at each key position.
@@ -143,6 +151,17 @@ Tell the user the number of different files needed, which views share a file, an
 For a repeat series, pair a short playable preview with the current editable version, the main action, required framing and spare time, linked copies, permitted changes and any fixed ending. Compare styles on the same material where possible. Identify which parts remain editable in the user's timeline and where the other layers live. Preserve a chosen style within its agreed project. Offer variety on request without making a client's treatment the default elsewhere.
 
 Try the hardest replacement before producing a batch. Test an off-centre subject, one independent change and a short take. If spare frames run out, shorten the reveal or use a clean cut. Verify that unrelated panels, surrounding cuts, captions and sound remain intact. Check whether a transition uses spare frames, overlaps shots or simply covers an existing cut. Two two-second shots with a quarter-second overlap can finish at 3.75 seconds. An overlay can leave them at four. Check the next cue and the ending.
+
+### Adapting a template to replacement footage
+
+Keep the moments that carry the edit, such as a grip closing, a musical accent and a readable ending. Let an ordinary hold absorb a timing change. For a different style, keep only the agreed constants. Try the replacement at its actual size before repeating it across the series.
+
+| Change | What to keep and what to check again |
+| --- | --- |
+| Reframe the same take | Map footage, subject outline and anchor from the same source coordinates. Check the crop, captions and logo in the destination view. |
+| Retime the same take | Pair each picture with its mask by source time. Check contact and the next sound cue, especially when frame rates differ. |
+| Change the take or person | Keep the layout and cue. Rebuild the selection and timing for the new action. If the clip runs short, shorten optional motion or use a clean cut. |
+| Change the copy or brand | Remeasure the longest line and margins. Check every linked appearance for old names, colours and marks. |
 
 ### Grid timing after a layout change
 
@@ -193,6 +212,12 @@ For unrelated material use separate chapters or a montage. A continuous score ca
 Establish what must remain editable. A finished transition, a new background and a moving cutout are different deliverables. A service that accepts an area to edit may return only a finished video. For an editable subject, verify that it can deliver transparency or a separate, time-aligned visibility mask. Check a sample over light and dark backgrounds. A box around an object can position a label but cannot describe the gaps between fingers.
 
 Keep the real foreground when appearance or contact matters. A short generated background or connecting shot can be useful for an imagined change of place. For example, follow an empty doorway into a fictional garden, then add the original product and lettering locally. Compare the result with a simple cut. Check both endpoints and the movement between them. Protect the approved sound and inspect any generated audio separately. Confirm the actual model, interface, inputs, output, permissions and [cost limit](specialist-policy.md#video-service-approvals-and-recovery) before sending media or generating.
+
+### Combining real action with a generated scene
+
+If only the setting changes, try an empty background first. Keep exact products, contact, logos and type under local control. Match the horizon, light direction, focus, texture and contact shadows. A drifting table edge or a second hand in the background can spoil an otherwise clean cutout. Compare with the simplest local version at normal speed.
+
+For an optional bridge, choose compatible opening and closing views. For example, keep the camera at eye level as a door passes across the lens and uncovers a garden. Describe one movement and the order of events. Check the middle for an unwanted dissolve, duplicate objects or a change of viewpoint. Trim to a convincing passage instead of forcing a long generation into a short beat. If it fails, use the planned cut. Confirm support for the specific inputs, result count and retry allowance before using a service.
 
 ### Direct and check a generated shot
 
