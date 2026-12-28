@@ -84,6 +84,26 @@ Assign shots by role and usable range. Mark the best action, spare footage eithe
 
 For a new track, distinguish keeping the picture locked from adapting the edit to the rhythm. If the choice is open and materially changes approved timing, settle that first. See [beat timing](sound-and-picture.md#beat-timing-and-music-synced-edits). Test the longest wording, shortest usable shot and most difficult crop before multiplying versions.
 
+### Choosing transitions between shots
+
+Look at the last clear frame of one shot and the first clear frame of the next. Where is the viewer looking? Try carrying a shape, action, direction or sound across the cut. A cup rim and a bicycle wheel may rhyme if their size and position are close. Watch at normal speed. A visual match can still suggest a false connection. Make a change of person, product or time clear when it matters.
+
+| Intention | When filming | When editing existing footage |
+| --- | --- | --- |
+| Follow an action | Record the full movement from both angles with time either side. | Switch angles during travel. Check for a repeated grip or a missing moment of contact. |
+| Hide a change of place | Pass a foreground object across the lens and start the next take behind similar cover. | Cut under full cover. For partial cover, follow the visible edge only if it stays reliable. Otherwise use an open cut. |
+| Carry momentum | End one view and start the other moving in the same screen direction. Record the approach and settle. | Match apparent speed at the join. A whip pan needs compatible travel on both sides. Use a pause if the second shot reverses direction. |
+| Show a before and after | Lock the camera, framing and exposure. Leave a clean view of both states. | Align a fixed landmark. If the comparison would mislead, present separate examples instead. |
+| Return to the opening | Plan the end and start together. Leave room for the action to continue. | Match position and velocity across the repeat. Keep a clear ending when viewers need to read or act. |
+
+### Motion paths and speed
+
+Choose the route first, then the pace along it. Try the same endpoints and duration twice. For a card landing on a table, let it turn on a shallow arc, slow near the target and settle. For a card passing into the next shot, keep speed through the join. Check the distances travelled in the frames either side. An unintended stop often comes from slowing to zero at each key position.
+
+Let one element lead. A nearby edge can cross quickly while the background barely moves. Delay a trailing sheet slightly, then let it catch up. Give solid objects a firm stop. If using blur, confine it to fast movement. Keep faces, fingers, labels and reading aids clear. Remove a second effect when the footage already supplies the movement.
+
+Vary the sequence as well as the joins. A busy opening can give way to one uninterrupted action. Bring back the opening device once with a different purpose, such as gathering the pictures into the closing frame. Compare a plain cut on the same footage and sound. Offer a calmer option for rapid sweeps or spins. Check small playback and muted viewing for lost context, distracting flashes and time to read.
+
 ### Moving collages and layered transitions
 
 For a reference like a CapCut montage, follow one subject through the change. What appears first, what repeats or opens, what takes over, and when can the viewer see the result clearly? Separate the camera motion, movement inside the shot and animation of its frame. Identify any recurring device that gives the piece continuity. Distinguish what playback confirms from an inferred technique. A finished clip rarely identifies its editor or the original template.
@@ -106,6 +126,12 @@ For a repeat series, pair a short playable preview with the current editable ver
 
 Try the hardest replacement before producing a batch. Test an off-centre subject, one independent change and a short take. If spare frames run out, shorten the reveal or use a clean cut. Verify that unrelated panels, surrounding cuts, captions and sound remain intact. Check whether a transition uses spare frames, overlaps shots or simply covers an existing cut. Two two-second shots with a quarter-second overlap can finish at 3.75 seconds. An overlay can leave them at four. Check the next cue and the ending.
 
+### Grid timing after a layout change
+
+Choose what should arrive first and what must be settled on the accent. In a two-by-two grid all four centres are equally far from the middle. A centre-out delay can move everything together. Start at a corner for a ripple, or specify an order for four separate arrivals.
+
+For example, to finish four equal three-frame moves on frame 12, start on frames 0, 3, 6 and 9. With different travel times, work back from each arrival. When changing the layout, count, frame rate or excerpt, recalculate using the new positions and available time. Round absolute cue positions once. Inspect the last moving frame, the first fully settled frame and the remaining hold. If time is short, move in groups or reduce travel.
+
 ### Timeline review and revisions
 
 Use one editable master for each revision. Identify separate tracks for footage, overlays, titles, captions, original sound, music and effects as needed. Keep the source for anything grouped or rendered together. Agree which cues follow a shot, which follow the soundtrack and which stay fixed. Prefer a restorable save or editor history. Check the current saved version after a human edit and before applying changes. Avoid two writers changing the same file at once.
@@ -118,7 +144,7 @@ Show the changed passage with a little context and identify what stayed fixed. C
 
 Confirm the intended change when it affects production. A playable file, a project the recipient can revise and a template for recurring versions need different work. Use their editor where possible. Identify which titles, trims, images, sound and graphics must remain separate and which effects may be flattened. Agree on a supported format before relying on interchange. A timeline alone may omit source media, fonts, effects or licences.
 
-On a copy, close and reopen in the intended editor. Try the recipient's actual edit, such as replacing a still, changing the longest title or moving a cut. Check both adjacent clips, any gap, captions and sound. A trim can shift every later shot while leaving labels and music behind. Check the first affected cue and the final frame even if the file duration is unchanged. Move a copy and test relinking where portability matters. Save, reopen, export and inspect the result. Give the shortest repeatable instructions and name any step requiring code, a service or missing media. A successful scripted render alone cannot verify independent editing. If only the export is needed, skip the handover exercise.
+On a copy, close and reopen in the intended editor. Try the recipient's actual edit, such as replacing a still, changing the longest title or moving a cut. Check both adjacent clips, any gap, captions and sound. A trim can shift every later shot while leaving labels and music behind. Check the first affected cue and the final frame even if the file duration is unchanged. Move a copy and test relinking where portability matters. Save, reopen, export and inspect the result. Give the shortest repeatable instructions and name any step requiring code, a service or missing media. Compare the visible duration of a transition with its setting. Step through the exported join and check how long the viewer actually sees the change. For music, follow the [track and export checks](sound-and-picture.md#choosing-music-for-a-video). A successful scripted render alone cannot verify independent editing. If only the export is needed, skip the handover exercise.
 
 Check the reopened copy by content and timing. Track order and IDs may change. A duplicate can still rely on shared files. For a portable handover, check a separate copy with its original paths unavailable, without moving the user's originals. Test a representative style, beat marker, fade and text change if used. If an archive drops styling, keep the native master, provide a clearly labelled simpler copy where useful and show the intended look in a checked export. Describe any portability that remains unverified.
 

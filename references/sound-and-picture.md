@@ -70,6 +70,16 @@ Suppose the approved script reads “टिकट पचास रुपये �
 
 Keep language switches and spelling preferences for a transcript. For a dub, rehearse the approved name and amount, pause after the price and stress the exclusion naturally. Check the whole negative phrase, including contractions, against the captions. Keep the condition visible long enough to read without obscuring the action. A pronunciation guide need not appear on screen. Choose the requested script or confirm it if the choice affects the audience.
 
+## Choosing music for a video
+
+Start with the user's choice and intended use. For a supplied file, check what streams it contains, listen to the actual excerpt and preserve the original. A video extension can contain audio alone. If asked to choose, use the agreed sources and budget. Try a suitable cleared recording against the key scene before locking the cut. Where useful, compare another direction such as location sound, an original score or silence. Check mood, words, room for speech, the first important change and the ending.
+
+For an editor's music library, distinguish personal use, a brand post, an advert and reuse elsewhere. Check the exact recording and permitted placement. A search result, a royalty-free filter or possession of the file alone cannot establish permission. Match artist, title, version and length. Prefer the exact entry over the first title match. A suggested excerpt may extend beyond the usable window. Check both ends and the actual starting offset.
+
+Work on a safe copy. Check the playhead and existing tracks before inserting. Preserve wanted speech and location sound. Confirm any required replacement and keep the prior mix recoverable if insertion fails. Listen for doubled music or a hidden old track. Save, reopen and check the exported sound at the entrance, a later cue and the tail. A video frame rounded away on import can shift later cuts. Compare against the original recording before moving all markers.
+
+If music must stay in the app, keep a version without that music and give the entry, source offset and visible cue for alignment. Verify the permitted final mix where possible. Report catalogue access, successful insertion and audible export separately.
+
 ## Beat timing and music-synced edits
 
 Choose what leads. A montage might follow musical phrases, a demonstration the point of contact, a vlog the speaker's thought. Listen first. Mark useful entries, accents, pauses, changes of pace and the release. Use cut points, motion inside a shot, a change of lettering or stillness selectively. Leave room for natural sounds. A grid of beats is a suggestion. The loudest beat need not be the reveal.
@@ -80,7 +90,7 @@ For example, a cue at 12 seconds in the recording lands at 6 seconds if the exce
 
 Verify that markers belong to this audio, are in range and correspond to what you hear at the start, changes and end. A successful analysis can return zero beats or leave a stale file. A plausible tempo can continue through silence, or follow half or twice the pulse. A few hand-selected accents do not establish the tempo. Preserve intentional cues separately. On a weak or changing pulse, mark sections by hand or follow speech and action. Never reuse old markers just because the filename is the same.
 
-For destination-only music, prepare an authorised silent cut or timing plan and identify where the user should align the chosen excerpt in the app. Keep the track out of other destinations and editable bundles unless cleared. Check the actual mix, mute and export independently. For a loop, play through the join twice and inspect the visual movement, sound tail, extra silence and any repeated frame.
+Keep restricted tracks out of other destinations and editable bundles unless cleared. For a loop, play through the join twice and inspect the visual movement, sound tail, extra silence and any repeated frame.
 
 ### Musical interpretation for moving pictures
 

@@ -110,6 +110,7 @@ See [project continuity and review](references/project-continuity-and-review.md)
 - Check which product views we can reuse. Keep the approved image for reprints and plan a new colour variation.
 - Break down the pacing of these reference Reels. Show which details you can verify and suggest an original opening using my footage.
 - Show me three [Reel template ideas](references/creative-references.md#reusable-reel-templates) for these clips. Time the reveal to my music and leave the captions editable. Show me the timeline before export.
+- [Connect these shots](references/creative-references.md#choosing-transitions-between-shots) so the movement flows. Try my [music](references/sound-and-picture.md#choosing-music-for-a-video) and show me a calmer version too.
 - Turn one shot into a [moving collage](references/creative-references.md#moving-collages-and-layered-transitions). Let the picture come together on the beat. Keep the opening and change only the top-right tile.
 - Plan a connected carousel. Let the illustration flow between cards and keep each line of text readable on one card.
 - Brief a video editor using my footage and the narration I recorded. Show where the picture should change and where to leave space.

@@ -2,6 +2,7 @@
 
 ## 3.10.0
 
+- Match transitions to real footage, vary the speed and depth of movement, retime changed grids and verify the selected music through export.
 - Adapt moving collages, card stacks and layered reveals to a reference. Choose which movement lands on the music and replace a single panel or every linked view.
 - Choose a reusable Reel style, plan replaceable shots and preserve important moments when the footage or music changes.
 - Time cuts, actions and captions to music or speech. Check uncertain beats, replacement tracks and loop joins in the exported video.
