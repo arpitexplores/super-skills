@@ -84,6 +84,28 @@ Assign shots by role and usable range. Mark the best action, spare footage eithe
 
 For a new track, distinguish keeping the picture locked from adapting the edit to the rhythm. If the choice is open and materially changes approved timing, settle that first. See [beat timing](sound-and-picture.md#beat-timing-and-music-synced-edits). Test the longest wording, shortest usable shot and most difficult crop before multiplying versions.
 
+### Moving collages and layered transitions
+
+For a reference like a CapCut montage, follow one subject through the change. What appears first, what repeats or opens, what takes over, and when can the viewer see the result clearly? Separate the camera motion, movement inside the shot and animation of its frame. Identify any recurring device that gives the piece continuity. Distinguish what playback confirms from an inferred technique. A finished clip rarely identifies its editor or the original template.
+
+Start with the closest useful treatment. For example, fan out small bordered views of a place, enlarge the front card into the scene, repeat one detail in a grid and open diagonal windows onto an action. Let the viewer see the action uninterrupted. Return to the opening motif at the end if it helps. For a quieter film, try one sharp colour window over a subdued enlargement. For a demonstration, let the windows settle before the decisive step. Leave out effects that compete with the subject.
+
+| Layout | How to build it | What to check |
+| --- | --- | --- |
+| Card stack or picture grid | Repeat a single shot with independent positions. Stagger the entrances and let one copy take over. | Keep the important detail visible in the smallest crop. Play the original sound once. |
+| Diagonal bands, shutters or folding panels | Start from one continuous image. Reveal parts of it through separately moving windows. Align the source time, scale and position at the join. | Check the first clear frame for gaps, doubling or reversed artwork. A flat reveal can replace an unreliable fold. |
+| Detail over a wider view | Change the background's contrast, colour or movement. Keep the foreground readable and preserve context. | Make sure the two pictures can truthfully be shown together. |
+
+Choose a direction and a point to follow. Set the preparation, quickest movement, arrival and clear hold around the [chosen sound or action](sound-and-picture.md#musical-interpretation-for-moving-pictures). Resolve a seam before it cuts through eyes, hands, labels or important words. Check fast changes at normal speed and frame by frame. Avoid distracting flashes and repeated bright resets. Compare a simple cut if attention goes to the effect instead of the result.
+
+### Replacing clips in a video template
+
+Tell the user the number of different files needed, which views share a file, and which can change independently. For example, one shot can fill four tiles and a larger centre view. “Replace the dish everywhere” changes all five linked views. “Only change the top right” gives that tile an independent source. “Move it left” can mean adjusting just the crop. In a continuous split picture, a different source in one window breaks the join. Offer a separate panel or change the whole picture.
+
+For a repeat series, pair a short playable preview with the current editable version, the main action, required framing and spare time, linked copies, permitted changes and any fixed ending. Compare styles on the same material where possible. Identify which parts remain editable in the user's timeline and where the other layers live. Preserve a chosen style within its agreed project. Offer variety on request without making a client's treatment the default elsewhere.
+
+Try the hardest replacement before producing a batch. Test an off-centre subject, one independent change and a short take. If spare frames run out, shorten the reveal or use a clean cut. Verify that unrelated panels, surrounding cuts, captions and sound remain intact. Check whether a transition uses spare frames, overlaps shots or simply covers an existing cut. Two two-second shots with a quarter-second overlap can finish at 3.75 seconds. An overlay can leave them at four. Check the next cue and the ending.
+
 ### Timeline review and revisions
 
 Use one editable master for each revision. Identify separate tracks for footage, overlays, titles, captions, original sound, music and effects as needed. Keep the source for anything grouped or rendered together. Agree which cues follow a shot, which follow the soundtrack and which stay fixed. Prefer a restorable save or editor history. Check the current saved version after a human edit and before applying changes. Avoid two writers changing the same file at once.

@@ -82,6 +82,14 @@ Verify that markers belong to this audio, are in range and correspond to what yo
 
 For destination-only music, prepare an authorised silent cut or timing plan and identify where the user should align the chosen excerpt in the app. Keep the track out of other destinations and editable bundles unless cleared. Check the actual mix, mute and export independently. For a loop, play through the join twice and inspect the visual movement, sound tail, extra silence and any repeated frame.
 
+### Musical interpretation for moving pictures
+
+Follow the larger rise, pause and release first. Pick a few moments that matter. The start of a sound, its peak, the regular pulse and the beginning of a phrase may occur at different times. Decide what the viewer should notice at each chosen moment. A change of direction, a gesture, the final panel settling or a sudden hold can carry an accent without a cut.
+
+For example, compare a grid that starts on the accent with one that finishes there. At 24 frames per second, a cue four seconds in falls on frame 96 counting from zero. Three windows might start on frames 90, 92 and 94 and finish by 96, with the last travelling least. If the hand touches down at 96, finish the reveal earlier and leave that moment to the hand. Keep the same takes and sound for the comparison. Check the actual landing on playback.
+
+On a busier track, try smaller movements between the main arrivals. Leave some pulses alone. During a pause, consider a clear hold, uninterrupted action or natural sound. When adapting to a new excerpt, change the lead-in, spacing or number of moving pieces before shortening a sentence, hiding contact or cutting the closing hold. Check sound once per source even when its picture repeats. If playback and audio clocks disagree, describe the observed rhythm separately and leave precise sync unconfirmed.
+
 ## Music, effects and mixing
 
 - Choose one leading element at a time. Try the busiest passage with and without each competing layer. If a lyric masks speech, try an instrumental section or move the line. Smooth uneven clips before compression. Lower the bed only where needed and listen for abrupt changes, pumping, swallowed syllables and a distracting return after pauses.

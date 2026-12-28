@@ -63,6 +63,8 @@ Explain the benefit and trade-off in the user's terms. For example, “Your edit
 
 ### Creative specialist selection
 
+When comparing an editor with a template or effects library, test the smallest worthwhile change. A two-shot wipe, moving copies of a shot and an editable multi-layer project require different capabilities. Check a real replacement and reopen the exported project where handover matters. If one section needs a separate renderer, keep its editable source and label that section as a single clip in the receiving editor. Verify the current project is safe to leave before switching. Preserve unsaved work.
+
 For an editable Reel, establish what the user wants to control personally. Start with their editor. For example, Instagram Edits on a supported Mac can suit creator footage, subtitles and direct timeline changes. For repeatable motion or variable layouts, consider the local HyperFrames browser editor. Its desktop app has separate account and agent requirements. An ordinary local edit may need neither. Check current cost, available exports and any extra downloads, model calls or credit use before recommending a change.
 
 Distinguish an installed app, an enabled connection, successful authentication and working project tools. Check the available actions again inside an authorised project. If only the home screen is accessible, say what remains unknown. Use an isolated sample before client work. Confirm the editor can read the intended files, save edits and export to an accessible location. Limit any staging to approved copies, record cleanup and avoid broader folder access. Never put credentials in a brief. A music catalogue, beat markers and permission to use a track are separate checks.
