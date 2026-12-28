@@ -96,6 +96,24 @@ Look at the last clear frame of one shot and the first clear frame of the next. 
 | Show a before and after | Lock the camera, framing and exposure. Leave a clean view of both states. | Align a fixed landmark. If the comparison would mislead, present separate examples instead. |
 | Return to the opening | Plan the end and start together. Leave room for the action to continue. | Match position and velocity across the repeat. Keep a clear ending when viewers need to read or act. |
 
+### Transitions driven by the scene
+
+Start with the action that would still be there without graphics. A tap might start the next picture, a door edge might uncover it, or a bag might carry the viewer into a different place. Choose what should stay in view and which moment must remain clear. Keep a plain cut for comparison. If the change competes with the action, simplify it.
+
+If the user can still film, give the single most useful direction. For a doorway, pass the same side at a similar height and speed in both locations. Let the edge clear before stopping. For a fixed view, get a few moments of the empty setting from the same position and light. Shadows and moving backgrounds can change between takes. Keep an uninterrupted view of an unrepeatable action. With existing clips, check the usable coverage first.
+
+- **Full cover.** Cut while the lens is covered. Check for an abrupt change in light, colour or direction on either side.
+- **Passing edge.** With a post sweeping across the entire view, keep the old scene ahead of it and reveal the new one behind its trailing edge. Keep the post visible once.
+- **Partial cover.** A lifting shoe can leave both sides of the street visible. Separate the shoe for the short crossing and decide when the exposed street changes. If both streets show through, make an intentional open cut.
+
+### Breaking the picture frame
+
+For a hand lifting a flower out of a photograph, place the moving picture below the border. Put only the crossing part of the hand and flower above it. Use the same source frame, crop, speed and transform for both copies. Keep the wrist connected to the edge of the view. Check the spaces between fingers and the direction of any shadow. Play source sound once. Keep essential captions separate. If the edge fails, let the border open with the gesture instead.
+
+To enter a photograph, try making the print from the first frame of the destination clip. Match the framing as the print fills the view, then continue the action without repeating the first movement. On a turning sign, attach the picture to the surface and let anything crossing it pass in front. Check the corners and an extra landmark. When nearby and distant details slide differently, a flat enlargement can distort the scene. Keep the picture framed or use a real moving view. Preserve genuine displays in demonstrations.
+
+For [a difficult crossing](sound-and-picture.md#recovering-a-lost-track), keep the clean take, the short effect range, what the effect follows and the editable layers together. Recheck their alignment after a replacement, crop or speed change. A mask made for one hand rarely fits another.
+
 ### Motion paths and speed
 
 Choose the route first, then the pace along it. Try the same endpoints and duration twice. For a card landing on a table, let it turn on a shallow arc, slow near the target and settle. For a card passing into the next shot, keep speed through the join. Check the distances travelled in the frames either side. An unintended stop often comes from slowing to zero at each key position.
@@ -169,6 +187,12 @@ Give each shot a job. Mark the source version and usable interval, whether it sh
 | 9–12 s · The result | Show a verified matching detail and allow reading time. If the repair is unproved, end on the observed step and change the promise. |
 
 For unrelated material use separate chapters or a montage. A continuous score can link places. A sound effect across a cut can falsely suggest the same machine or event. Try a clean cut first. Preserve approved movement, including deliberate stillness.
+
+### Generated transitions and editable cutouts
+
+Establish what must remain editable. A finished transition, a new background and a moving cutout are different deliverables. A service that accepts an area to edit may return only a finished video. For an editable subject, verify that it can deliver transparency or a separate, time-aligned visibility mask. Check a sample over light and dark backgrounds. A box around an object can position a label but cannot describe the gaps between fingers.
+
+Keep the real foreground when appearance or contact matters. A short generated background or connecting shot can be useful for an imagined change of place. For example, follow an empty doorway into a fictional garden, then add the original product and lettering locally. Compare the result with a simple cut. Check both endpoints and the movement between them. Protect the approved sound and inspect any generated audio separately. Confirm the actual model, interface, inputs, output, permissions and [cost limit](specialist-policy.md#video-service-approvals-and-recovery) before sending media or generating.
 
 ### Direct and check a generated shot
 

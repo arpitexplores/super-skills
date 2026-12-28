@@ -53,6 +53,14 @@ For full-screen footage try one depth cue in a clear region. Mask a title behind
 
 Decide when the voice, action, lettering or room leads. If appropriate, let incoming sound arrive early (J cut) or the previous voice continue over a detail (L cut). Carry authentic room tone through a join and adjust perspective with distance. Leave room for a real reaction before bringing music back. Compare source sound, any designed mix and mute. Check the last moment into the first and keep a definite ending if a loop would imply a false repeat. Music use and synthetic performance require separate authority.
 
+### Recovering a lost track
+
+Separate where a subject is from how much of it can be seen. When a hand crosses a sign, follow marks on the sign and exclude the hand and moving reflections. Hide the artwork where the hand covers it. If the marks disappear, stop extending the last movement blindly. Find the same sign on the other side and work back towards the crossing. Check an unused feature before accepting the join. If the target changed shape or cannot be identified, finish the effect early.
+
+Step through entry, fastest travel, contact and return. Look for a second outline, flickering edges, missing fingertips or colour left by the old background. Check soft edges on contrasting backgrounds before changing the blur. Keep smoke, steam and reflections as atmosphere when a stable rim or wall provides a better anchor. Recheck the exported composite at phone size and normal speed.
+
+Start with the true action timing. If a change of angle feels uneven, compare a slightly earlier and later cut. Keep one impact, any essential instruction and the real result. No fixed overlap suits every gesture. A sound from the next room, a change of focus or a shift in light may carry the transition on its own. Check what the join implies with and without sound.
+
 ### Natural sound and location audio
 
 Listen to the original before adding music. Separate speech, the sound of the place, a decisive action and any designed accents. If recording, capture a quiet stretch of that space and an isolated action where feasible. Keep a real pause or tap audible at low volume. A stylised rhythm can suit a silent montage. Never present an added cheer, click or other effect as evidence that something happened. For a silent source say when the sound is designed. If muting loses a clue, restore it with a meaningful sound caption or visible action.
