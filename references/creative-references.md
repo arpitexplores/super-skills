@@ -72,11 +72,33 @@ For a software launch, choose one real task. Show the starting state, the decisi
 
 For an optional graphic, name the detail it helps someone follow. Try a speaker label that clears the subtitles, a diagram triggered by a phrase or a chart whose values and dates share the same source. Compare the clean passage. Check identities and units during crossings, text holds, transparent edges on light and dark footage, and moving hands and faces under the destination preview. Drop the graphic if it competes with the action.
 
+### Reusable Reel templates
+
+Start with what the viewer should see or understand and what the user wants to change next time. For a settled template, use the approved source. For a choice of styles, show a few distinct short previews if available. Compare the same footage and sound where useful. Say whether each option is an editable project, a reusable element, a reference or a proposed treatment. Explain what footage, editor and effort each needs. A still can show layout but cannot prove timing.
+
+For example, three shots of a maker at work could follow the tools to the pulse of the music, hold on the join while the maker speaks, or reveal a finished object through a series of labelled details. Pick the approach with the user when the difference matters. Preserve stated favourites over inferred patterns. Record a preference only for its agreed scope.
+
+For recurring work, keep a small note with the project. Link the preview to the current editable source. Describe the fixed identity, replaceable words and shots, opening, key event, ending, adjustable intervals, music excerpt and known limitations. Check whether the asset licences permit editable redistribution. For a third-party template, review scripts, external fonts, network requests, paid elements and export requirements before use. Offer a local alternative for a missing effect. Skip the library work for a one-off cut.
+
+Assign shots by role and usable range. Mark the best action, spare footage either side, framing, continuity, and what can be shortened. A scene detector can suggest boundaries. Inspect the take itself. Protect speech, physical contact, important entrances and exits, and time to read. Let a background hold, cutaway or optional shot absorb a change. With fewer photos, drop a repeated detail or hold the strongest image. Avoid inventing an angle, speeding through a sentence or shrinking essential copy to fit.
+
+For a new track, distinguish keeping the picture locked from adapting the edit to the rhythm. If the choice is open and materially changes approved timing, settle that first. See [beat timing](sound-and-picture.md#beat-timing-and-music-synced-edits). Test the longest wording, shortest usable shot and most difficult crop before multiplying versions.
+
+### Timeline review and revisions
+
+Use one editable master for each revision. Identify separate tracks for footage, overlays, titles, captions, original sound, music and effects as needed. Keep the source for anything grouped or rendered together. Agree which cues follow a shot, which follow the soundtrack and which stay fixed. Prefer a restorable save or editor history. Check the current saved version after a human edit and before applying changes. Avoid two writers changing the same file at once.
+
+Accept “hold the last dish longer” as well as a timestamp. Locate the intended moment in the reviewed cut. If the timing changed, match the action before applying the old timestamp. Check what the editor moved automatically before shifting related elements. A trim may shorten music, move a second shot and adjust a label. Extending that shot again may leave the label short. Avoid applying an automatic adjustment twice. Check for gaps and overlaps, particularly at the tail.
+
+Show the changed passage with a little context and identify what stayed fixed. Compare the previous and revised versions at the same action as well as the same clock time. Verify the next unaffected event and the ending. Keep playback feedback separate from permission to post.
+
 ### Editable video handover
 
 Confirm the intended change when it affects production. A playable file, a project the recipient can revise and a template for recurring versions need different work. Use their editor where possible. Identify which titles, trims, images, sound and graphics must remain separate and which effects may be flattened. Agree on a supported format before relying on interchange. A timeline alone may omit source media, fonts, effects or licences.
 
 On a copy, close and reopen in the intended editor. Try the recipient's actual edit, such as replacing a still, changing the longest title or moving a cut. Check both adjacent clips, any gap, captions and sound. A trim can shift every later shot while leaving labels and music behind. Check the first affected cue and the final frame even if the file duration is unchanged. Move a copy and test relinking where portability matters. Save, reopen, export and inspect the result. Give the shortest repeatable instructions and name any step requiring code, a service or missing media. A successful scripted render alone cannot verify independent editing. If only the export is needed, skip the handover exercise.
+
+Check the reopened copy by content and timing. Track order and IDs may change. A duplicate can still rely on shared files. For a portable handover, check a separate copy with its original paths unavailable, without moving the user's originals. Test a representative style, beat marker, fade and text change if used. If an archive drops styling, keep the native master, provide a clearly labelled simpler copy where useful and show the intended look in a checked export. Describe any portability that remains unverified.
 
 ## Production planning for mixed media and AI video
 

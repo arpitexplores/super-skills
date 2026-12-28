@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.10.0
+
+- Choose a reusable Reel style, plan replaceable shots and preserve important moments when the footage or music changes.
+- Time cuts, actions and captions to music or speech. Check uncertain beats, replacement tracks and loop joins in the exported video.
+- Review editable timelines with the user, preserve manual changes and check what survives a trim, reopen or archive transfer.
+
 ## 3.9.0
 
 - Plan Reels, Shorts and vlogs from photographs, recordings and graphics. Protect the creator’s voice, timing and original sound through cuts and revisions.

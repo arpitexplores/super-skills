@@ -109,6 +109,7 @@ See [project continuity and review](references/project-continuity-and-review.md)
 - Design the next poster in a different style. Keep the lettering from our first edition and the date layout from the second. See [working with creative references](references/creative-references.md).
 - Check which product views we can reuse. Keep the approved image for reprints and plan a new colour variation.
 - Break down the pacing of these reference Reels. Show which details you can verify and suggest an original opening using my footage.
+- Show me three [Reel template ideas](references/creative-references.md#reusable-reel-templates) for these clips. Time the reveal to my music and leave the captions editable. Show me the timeline before export.
 - Plan a connected carousel. Let the illustration flow between cards and keep each line of text readable on one card.
 - Brief a video editor using my footage and the narration I recorded. Show where the picture should change and where to leave space.
 - Help me clean up this interview and check the final podcast mix. Keep the recordings local.

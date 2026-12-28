@@ -63,6 +63,10 @@ Explain the benefit and trade-off in the user's terms. For example, “Your edit
 
 ### Creative specialist selection
 
+For an editable Reel, establish what the user wants to control personally. Start with their editor. For example, Instagram Edits on a supported Mac can suit creator footage, subtitles and direct timeline changes. For repeatable motion or variable layouts, consider the local HyperFrames browser editor. Its desktop app has separate account and agent requirements. An ordinary local edit may need neither. Check current cost, available exports and any extra downloads, model calls or credit use before recommending a change.
+
+Distinguish an installed app, an enabled connection, successful authentication and working project tools. Check the available actions again inside an authorised project. If only the home screen is accessible, say what remains unknown. Use an isolated sample before client work. Confirm the editor can read the intended files, save edits and export to an accessible location. Limit any staging to approved copies, record cleanup and avoid broader folder access. Never put credentials in a brief. A music catalogue, beat markers and permission to use a track are separate checks.
+
 Recommend one option for the remaining task. Consider the recipient's editing experience, device, available storage, frequency of use, privacy and budget. If an ordinary edit meets the brief, do it. For example, “I can mark the cuts in this clip directly. For a weekly batch we could test local shot detection against one marked example first.” An explicit request for options can warrant a short comparison.
 
 | Job still unresolved | Narrow comparison |

@@ -70,6 +70,18 @@ Suppose the approved script reads “टिकट पचास रुपये �
 
 Keep language switches and spelling preferences for a transcript. For a dub, rehearse the approved name and amount, pause after the price and stress the exclusion naturally. Check the whole negative phrase, including contractions, against the captions. Keep the condition visible long enough to read without obscuring the action. A pronunciation guide need not appear on screen. Choose the requested script or confirm it if the choice affects the audience.
 
+## Beat timing and music-synced edits
+
+Choose what leads. A montage might follow musical phrases, a demonstration the point of contact, a vlog the speaker's thought. Listen first. Mark useful entries, accents, pauses, changes of pace and the release. Use cut points, motion inside a shot, a change of lettering or stillness selectively. Leave room for natural sounds. A grid of beats is a suggestion. The loudest beat need not be the reveal.
+
+With permission to use the recording, identify its version, excerpt, start on the timeline and playback speed. For a constant speed, subtract the excerpt's source start from the source cue, divide by the speed factor, then add the timeline start. For a speed ramp, follow the actual mapping in the editor. Snap once to the final output frame. Check the result by ear and eye, especially after a trim or track swap.
+
+For example, a cue at 12 seconds in the recording lands at 6 seconds if the excerpt starts at 8 seconds and enters the film at 2 seconds at normal speed. Start a real shot 0.4 seconds before the cue if the dish touches down 0.4 seconds into the take. Keep its contact sound attached. Take extra reading time from a cutaway, preserving the contact and closing hold.
+
+Verify that markers belong to this audio, are in range and correspond to what you hear at the start, changes and end. A successful analysis can return zero beats or leave a stale file. A plausible tempo can continue through silence, or follow half or twice the pulse. A few hand-selected accents do not establish the tempo. Preserve intentional cues separately. On a weak or changing pulse, mark sections by hand or follow speech and action. Never reuse old markers just because the filename is the same.
+
+For destination-only music, prepare an authorised silent cut or timing plan and identify where the user should align the chosen excerpt in the app. Keep the track out of other destinations and editable bundles unless cleared. Check the actual mix, mute and export independently. For a loop, play through the join twice and inspect the visual movement, sound tail, extra silence and any repeated frame.
+
 ## Music, effects and mixing
 
 - Choose one leading element at a time. Try the busiest passage with and without each competing layer. If a lyric masks speech, try an instrumental section or move the line. Smooth uneven clips before compression. Lower the bed only where needed and listen for abrupt changes, pumping, swallowed syllables and a distracting return after pauses.
