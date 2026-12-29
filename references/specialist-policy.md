@@ -91,6 +91,14 @@ First decide whether an existing shot, new recording or illustration suffices. F
 
 For example, [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) offers different processing paths. Local still-image support does not establish local video generation. Verify the chosen model, engine, hardware, account, transfer, retention and price for the actual shot. Compare the user's preferred service or a manual handoff. Apply the service checks below before any external operation.
 
+### Comparing video models
+
+Choose by the hardest part of the shot. For an exact timed opening with existing layers, try the editor. For changing outlines, test the [cutout](#choosing-a-video-cutout-tool). For a move that reveals unseen space, compare real coverage with an illustrative generated take. A fixed product behind a passing screen may work beautifully as a wipe and still miss a request for [camera travel](creative-references.md#camera-movement-and-zoom).
+
+Start with an available option that fits the user's quality, control, privacy and cost preferences. Say what an alternative might improve before suggesting another paid take. If a comparison is authorised, match the reference, direction, duration, framing, resolution and output count where possible. Record differences. Check the exact quote after attaching permitted inputs. Apply the [agreed limit](#video-service-approvals-and-recovery) across all attempts.
+
+Compare the full takes first. Then compare the usable passages at the same action. Judge movement, product detail, timing, repair effort and actual cost. Prefer the simpler option on a tie. If the user likes both edits, retain that feedback for this shot without assuming a wider preference. An upgrade may earn its cost on one difficult move and add little on another. Report a single pair as evidence for that shot. Stop at the agreed review point even with credits left.
+
 ### Specialist evaluation and maintenance
 
 Keep evidence in existing project notes where a decision will recur. Record the specific component and revision, what it was compared with, errors, corrections, time, cost and remaining limits. Use independent descriptions where they apply. **Research reference** means inspected. **Recommended option** identifies a specific use. **Approved for evaluation** records permission and its limits. **Practically verified** requires an observed result for the named task. **Available locally** requires a current check in the intended environment. **Deferred** records the reason to wait and what would justify another look. A local tool may be untested. An earlier successful trial may no longer be available.
@@ -118,7 +126,7 @@ For example, “One five-second take using the approved still, up to 12 credits,
 
 **Track attempts.** Record the approved settings, take, request ID and amount reserved in the existing production notes. Count pending charges against the limit. After a lost reply, look up the original request or account history before considering another submission. If its state remains unknown, hold the retry. A cancellation request does not establish cancellation or a refund. Reconcile late results once, even after a restart. Never replace a newer approved edit with a late take.
 
-Retrieve the authorised original before expiry, verify it opens and record actual charges or unresolved amounts. Keep links containing access tokens private. Compare total spend including rejected takes with usable source seconds before retiming, when useful. If none survived, report the spend and reason. Ask before expanding the agreed scope.
+If preview playback fails, check the existing job and its original download before considering a retry. Confirm the download is covered and avoid optional enlargement. Retrieve the authorised original before expiry, verify it opens and record actual charges or unresolved amounts. Keep links containing access tokens private. Compare total spend including rejected takes with usable source seconds before retiming, when useful. If none survived, report the spend and reason. A refund or unused balance grants no extra attempts. Ask before expanding the agreed scope.
 
 ## Approved specialist installation destination
 

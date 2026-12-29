@@ -106,6 +106,18 @@ If the user can still film, give the single most useful direction. For a doorway
 - **Passing edge.** With a post sweeping across the entire view, keep the old scene ahead of it and reveal the new one behind its trailing edge. Keep the post visible once.
 - **Partial cover.** A lifting shoe can leave both sides of the street visible. Separate the shoe for the short crossing and decide when the exposed street changes. If both streets show through, make an intentional open cut.
 
+### Foreground reveals
+
+Choose what the viewer sees first, what blocks the view and what should be clear by the end. Use something that belongs in the scene. A sleeve might uncover a watch, a curtain a stage or a passing carriage a station sign. Keep an early glimpse for recognition or hide the subject completely for a surprise. With partial cover, check both exposed sides throughout the change.
+
+For a simple wipe, hold the view and let the foreground pass. A fixed outline can work for a rigid card. If the outline changes, check the [moving selection](sound-and-picture.md#separating-a-moving-subject) at the crossing. To see around a stationary object, plan the [camera move](#camera-movement-and-zoom). Keep a clear gap between foreground and subject unless they actually touch. Watch for a soft edge turning into a coloured halo or a shadow sticking to the wrong surface.
+
+### Camera movement and zoom
+
+Give separate directions for the camera, foreground and subject. Pick a near edge, a subject detail and a distant landmark. With a fixed view, a moving screen can uncover a stationary subject. A digital zoom enlarges the whole picture together. For sideways travel past a post, the post should sweep across the view faster than the distant scene. With forward travel the nearer objects usually grow faster. Check these cues during the move, including where the edge leaves frame. A moving foreground alone can mimic depth.
+
+For example, track right past a shelf upright towards a clock. The upright clears to the left, the clock comes into view and the wall behind it shifts less. Let focus settle on the hands. If the clock stays pinned and only the upright slides, keep that version for a wipe or use a different take for the travelling shot. A cropped still cannot show what was behind the shelf. Use verified coverage for a factual walkthrough.
+
 ### Breaking the picture frame
 
 For a hand lifting a flower out of a photograph, place the moving picture below the border. Put only the crossing part of the hand and flower above it. Use the same source frame, crop, speed and transform for both copies. Keep the wrist connected to the edge of the view. Check the spaces between fingers and the direction of any shadow. Play source sound once. Keep essential captions separate. If the edge fails, let the border open with the gesture instead.
@@ -213,6 +225,12 @@ Establish what must remain editable. A finished transition, a new background and
 
 Keep the real foreground when appearance or contact matters. A short generated background or connecting shot can be useful for an imagined change of place. For example, follow an empty doorway into a fictional garden, then add the original product and lettering locally. Compare the result with a simple cut. Check both endpoints and the movement between them. Protect the approved sound and inspect any generated audio separately. Confirm the actual model, interface, inputs, output, permissions and [cost limit](specialist-policy.md#video-service-approvals-and-recovery) before sending media or generating.
 
+### Reversing a camera move
+
+When the final view must match an approved still, consider an exact local edit or a supported end frame. If a starting image gives better control and the action is reversible, begin on the approved composition. Hold briefly, then move away behind the foreground. Reverse just the picture locally. Check that the edge now clears in the intended direction, the focus and pace settle naturally and the [final details match](sound-and-picture.md#product-continuity-through-a-reveal). A generated first frame can still differ from its reference. For an exact finish, use the approved asset itself and check the join for a jump.
+
+For example, move from a finished place setting behind a screen. In reverse the screen clears to reveal the table. Keep a pour, rising steam, speech, a bite or a hand releasing an object running forwards. Cut to that action after the reveal or use a separate foreground layer over the original take. Rebuild the sound against the finished timing.
+
 ### Combining real action with a generated scene
 
 If only the setting changes, try an empty background first. Keep exact products, contact, logos and type under local control. Match the horizon, light direction, focus, texture and contact shadows. A drifting table edge or a second hand in the background can spoil an otherwise clean cutout. Compare with the simplest local version at normal speed.
@@ -227,7 +245,7 @@ Describe what starts where, what moves relative to the camera and what must stay
 
 Across a cutaway, compare the last reliable state with the return. A courier exits right carrying a green bag on the left shoulder. At the next doorway check travel direction, shoulder, strap, load, light and expression. A deliberate change needs a visible cause or a clear break in time. Check the surrounding shots again after replacing one.
 
-For any external generation follow [video service approvals and recovery](specialist-policy.md#video-service-approvals-and-recovery). For mixed formats, changed timing or flawed takes use [mixed footage and generated takes](sound-and-picture.md#mixed-footage-and-generated-takes).
+When choosing a model, [compare the intended shot](specialist-policy.md#comparing-video-models). For any external generation follow [video service approvals and recovery](specialist-policy.md#video-service-approvals-and-recovery). For [mixed footage](sound-and-picture.md#mixed-footage-and-generated-takes), changed timing or flawed takes use [the finishing checks](sound-and-picture.md#finishing-a-generated-shot).
 
 ## Social safe areas and feed previews
 

@@ -171,13 +171,27 @@ Compare the clean cut and the single addition with the same timing and sound. Ch
 
 **Replacing a guide score.** A skate lands two seconds in and rolls to a stop near the end. Keep the landing, roll and background separate from guide music when replacement is planned. Include the silence before contact and the full decay. On a copy, mute the guide and check that only the intended material remains. Listen for bleed or duplicated drums in effects and returns. Add the alternative once, then replay the opening, landing and tail in the decoded file at a realistic listening level. Check the sound still fits the action. Restore the approved selection on the intended version. If only a stereo master remains, request the original parts or agree a rebuild before promising a clean swap. Skip extra exports when a final mix is all that is needed.
 
+## Product continuity through a reveal
+
+Choose a few identifying features from the approved view. Check the outline and proportions, a small fixed detail, the number and position of parts and one nearby object. Match viewpoint and scale before judging shape. On a serving tray, follow the rim, a distinctive topping and the single fork. On a camera, follow the lens ring, strap attachment and engraved mark.
+
+Compare the last clear view before cover, the crossing, the first exposed details and the settled view. Scrub both ways for a second utensil, changing contents, bent edges or a reflection moving like a printed mark. Watch again at normal speed for flicker and loss of texture. A matching final position can conceal a substitution halfway through. Record what remained hidden. Keep exact lettering, contact and product evidence from the original where accuracy matters. Use an approved insert or shorten the move if fidelity fails.
+
 ## Mixed footage and generated takes
 
 Check the source against the delivery frame before styling. A portrait photo, a landscape clip and a screen recording may differ in rotation, colour range, cadence and audio start. Choose the output clock deliberately. Preserve real elapsed time when matching frame rates unless a speed change is intended. Inspect highlights, skin, edges and transparent graphics on the actual export. Check the last frame of each source against the promised hold. A preview can freeze where the export goes black.
 
 Review the whole movement at normal speed, then inspect the approach, contact, release, occlusion and tail closely. Check in particular for added fingers, changing labels, sliding support, repeated liquid, displaced shadows and invented sounds. After interpolation check every risky crossing again. Compare the action clean and with text, muted and with the mix.
 
-Preserve the original and mark the usable interval. If a hand doubles only after the action resolves, trim the tail or hold a clean frame. If contact itself fails, use another verified take, show a separate illustration or revise the claim. Never hide missing proof behind a cut. Recheck adjoining frames, music cues and reading time before proposing another paid take.
+### Finishing a generated shot
+
+Keep the original. Mark the first useful glimpse, when the subject reads clearly, the last movement and the actual still interval. Compare the requested stop with the exported frames. A still-looking final image can follow continuous drift. Trim a long opening before speeding up the action. If the move overruns, cut on motion or ease into a clean hold where a pause is credible. Check for frozen people, moving reflections, a sudden focus jump or a stalled background.
+
+For example, a four-second slot could use the last four seconds of an eight-second reveal at natural speed if the approach survives. Playing 120 source frames at 30 instead of 24 frames per second also gives four seconds, with faster movement. Check the new rhythm and motion detail. Changing the export frame rate while preserving elapsed time is a different operation.
+
+If a hand doubles only after the action resolves, trim the tail or hold a clean frame. If contact itself fails, use another verified take, show a separate illustration or revise the claim. Never hide missing proof behind a cut. Recheck adjoining frames, [product continuity](#product-continuity-through-a-reveal), music cues and reading time before proposing another paid take.
+
+Listen to the original even when silent output was requested. Exclude unwanted tracks from the export. After a [reverse move](creative-references.md#reversing-a-camera-move), keep speech and effects forwards and time them afresh. Verify picture order, sound and duration in the delivered file. Show the untouched takes at matching speed for comparison and identify any shortened, reversed or retimed edits separately.
 
 Keep generation, recorded footage and graphic effects identifiable in the handoff. Check relevant disclosure requirements before delivery. Describe which frames, movement, sound and destination previews were actually reviewed. Distinguish a mixed edit, a simulated job and a verified generation.
 
