@@ -54,12 +54,20 @@ Use with 11.2 for video, 8.4 for a creator advert and 11.3 for standalone audio.
 | Batch checks or conversion | [ffprobe](https://ffmpeg.org/ffprobe.html) inspects streams. [FFmpeg](https://ffmpeg.org/ffmpeg.html) can convert files and measure audio. Consider the R040 helper only for repeated operations that need a consistent process. | Use editor properties, meters and playback. Avoid duplicate wrappers. Check the specific operation's stability and preserve the original. |
 | Timed multilingual speech | R039 OpenAI Whisper for local transcription when volume or confidentiality warrants it. | Transcribe audible excerpts manually. Label a caption extract separately. Check speech, language changes, names, amounts, conditions and gaps. |
 | Short browser animation or repeated templates | Prefer R041 HyperFrames when it meets the brief. Consider R042 Remotion for a concrete advantage such as reusing React components in an interactive preview. Both can handle changing offers. | Duplicate an approved timeline or supply an editable plan. Check rendering terms even when another skill calls the renderer. |
-| A particular visual or sound effect | R043 Barty-Bart for timed supporting shots, subject separation or sound. R044 iart.ai for animated type or diagrams. | Try a native overlay or a clean cut. Use a relevant technique without installing a collection. For changing viewpoints consider a true 3D scene and a separate export path. |
+| A particular visual or sound effect | R043 Barty-Bart for timed supporting shots, [subject separation](#choosing-a-video-cutout-tool) or sound. R044 iart.ai for animated type or diagrams. | Try a native overlay or a clean cut. Use a relevant technique without installing a collection. For changing viewpoints consider a true 3D scene and a separate export path. |
 | Frequent presenter edits | R045 Ghost Editor only where the assistant, hardware, language and permitted setup fit. | Select takes and check reframing manually. Exclude publishing links and cloud checks unless separately authorised. |
 
 The register records source reviews only. A directory, popularity or example render cannot establish compatibility or safety. Before proposing setup, check the maintained source, exact release or revision, code and install steps, rights including models, fonts and effects, downloads, hardware, time, current costs and destination. Flag first-run changes such as fetching a browser or model, adding other skills, requesting keys or linking a publishing service. Local rendering can still involve telemetry, remote assets or sending frames for analysis. Check the whole path including sound and transcripts. If private processing cannot be confirmed, keep the material within the approved tools. Never treat editing approval as permission to share or publish.
 
 Explain the benefit and trade-off in the user's terms. For example, “Your editor can export each language by hand. A template could reuse the layout, but we would need to check the renderer and font licences first. I can prepare the timing sheet now.” If setup is permitted for consideration, follow the installation checks above. Keep unverified options conditional and continue the supported work.
+
+### Choosing a video cutout tool
+
+Try the user's editor first. A photo sticker may suffice for a still. For a brief crossing, drawing just the edge that passes in front can be quicker. For a changing silhouette, test whether the available controls can [isolate the right subject](sound-and-picture.md#separating-a-moving-subject) and preserve the layers needed for delivery.
+
+If that fails, consider a local tool such as [SAM 2](https://github.com/facebookresearch/sam2) for a clearly defined moving subject. Check whether it is already available and suitable. Explain the alternative and get approval before any new setup, model download, transfer or charge. Verify where processing happens before using private footage.
+
+Try the hardest short passage first. Compare setup, processing, memory, storage, corrections and review with the simpler method. If memory use climbs sharply, stop the trial. Try a shorter range or an available CPU mode if practical. Keep memory safeguards in place. Extend only a useful result and check joins between sections. Record any approved additions and how to remove them.
 
 ### Creative specialist selection
 

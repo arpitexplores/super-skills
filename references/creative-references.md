@@ -209,7 +209,7 @@ For unrelated material use separate chapters or a montage. A continuous score ca
 
 ### Generated transitions and editable cutouts
 
-Establish what must remain editable. A finished transition, a new background and a moving cutout are different deliverables. A service that accepts an area to edit may return only a finished video. For an editable subject, verify that it can deliver transparency or a separate, time-aligned visibility mask. Check a sample over light and dark backgrounds. A box around an object can position a label but cannot describe the gaps between fingers.
+Establish what must remain editable. A finished transition, a new background and a moving cutout are different deliverables. A service that accepts an area to edit may return only a finished video. For an editable subject, verify that it can deliver transparency or a separate, time-aligned visibility mask. [Test reuse](sound-and-picture.md#reusing-a-moving-cutout) over light and dark backgrounds. A box around an object can position a label but cannot describe the gaps between fingers.
 
 Keep the real foreground when appearance or contact matters. A short generated background or connecting shot can be useful for an imagined change of place. For example, follow an empty doorway into a fictional garden, then add the original product and lettering locally. Compare the result with a simple cut. Check both endpoints and the movement between them. Protect the approved sound and inspect any generated audio separately. Confirm the actual model, interface, inputs, output, permissions and [cost limit](specialist-policy.md#video-service-approvals-and-recovery) before sending media or generating.
 

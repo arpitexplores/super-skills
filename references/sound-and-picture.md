@@ -55,13 +55,27 @@ Decide when the voice, action, lettering or room leads. If appropriate, let inco
 
 ### Separating a moving subject
 
-Choose the smallest useful selection. A rectangle can reveal a window. A short outline can carry a sleeve across its frame. For a longer crossing, try a corrected moving mask when available. Hair and motion blur may need partial transparency. For a brief gesture, compare the time to select, correct and review it with drawing only the part that crosses the edge.
+Decide what must appear in front. A position can guide a pointer. A still cutout can move as a sticker. For lettering behind a dancer, check that the visible outline (the mask) changes with the pose. A moving box or video playing inside a fixed hole can look convincing at first. Change the background and watch the limbs. If the editor falls short, [choose a method for this shot](specialist-policy.md#choosing-a-video-cutout-tool).
 
-Start where the subject is easiest to recognise. Select the item in the grip and exclude similar items beside it. Follow the movement towards both ends, checking before and after an obstruction. Keep separate outlines if the hand and object part company. Stop where the selection jumps. Correct that frame and review the affected interval again.
+Start on the clearest frame, even near the end. Inspect the selection before extending it. If a click selects only a jacket, that may suit a jacket recolour. For the whole dancer, enclose the figure and mark missing parts when supported. Exclude neighbouring people or similar objects. Follow the same subject towards both ends. Check the fastest movement and both sides of any obstruction.
 
-View the result in motion over light, dark and final backgrounds. If a rim persists, check whether the colour has already been multiplied by transparency before softening the edge. Compare details at normal speed for flicker and step through contact for missing gaps. For editable delivery, reopen the transparent clip or the original paired with its timed mask. Change the background to prove it still works.
+#### Hands and held objects
+
+When fingers lift one cup from a tray, keep the hand and cup separately adjustable. Check approach, grip, lift and release against the source. Watch for a switch to the next cup, a line through the grip or a filled handle. If a joint selection improves contact, borrow only the reliable part along the seam during contact. Preserve real gaps and detail. Once the cup is set down, check that the withdrawing fingers reveal its rim. Trace the affected frames by hand or retain a cleaner earlier edit if needed.
+
+#### Soft edges and transparency
+
+Check the moving result over light, dark and intended backgrounds at viewing size. Look for flicker, missing strands, holes and old background colour. A hard selection cannot recover partial transparency in hair, glass or motion blur. Softening the edge can still leave the original scene visible inside a fading subject. For a rim, check whether the colour has already been multiplied by opacity and how the editor reads it. Try a soft transparency layer from the source, repair locally or keep the original background.
+
+#### Reusing a moving cutout
+
+Keep the clean take with its timed mask or a transparent clip the receiving editor can read. For numbered transparent images record the start, order and playback rate. Keep source times for uneven intervals. Save a verified cutout so a background change alone needs no new selection. Apply the same crop, scale and time changes to picture and mask. Rebuild affected masks for a different take.
+
+Reopen in the intended editor, change the background and inspect the export. Compare the first and last frames, duration, frame count and contact timing against the intended edit. A flattened preview proves appearance only. State which layers remain editable and what you could not verify.
 
 ### Recovering a lost track
+
+For a disappearing subject, check the first partly hidden frame, full cover and first visible detail on return. A fully hidden subject should leave no visible silhouette. Let a good track resume without extra corrections. If it follows a lookalike or leaves a ghost, stop at the last reliable frame. Confirm identity on return, correct only the affected interval and replay both joins. If identity is uncertain, drop the effect and use the clean shot.
 
 Separate where a subject is from how much of it can be seen. When a hand crosses a sign, follow marks on the sign and exclude the hand and moving reflections. Hide the artwork where the hand covers it. If the marks disappear, stop extending the last movement blindly. Find the same sign on the other side and work back towards the crossing. Check an unused feature before accepting the join. If the target changed shape or cannot be identified, finish the effect early.
 
