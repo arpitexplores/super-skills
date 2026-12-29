@@ -93,7 +93,7 @@ For example, [Open Generative AI](https://github.com/Anil-matcha/Open-Generative
 
 ### Comparing video models
 
-Choose by the hardest part of the shot. For an exact timed opening with existing layers, try the editor. For changing outlines, test the [cutout](#choosing-a-video-cutout-tool). For a move that reveals unseen space, compare real coverage with an illustrative generated take. A fixed product behind a passing screen may work beautifully as a wipe and still miss a request for [camera travel](creative-references.md#camera-movement-and-zoom).
+Choose by the hardest part of the shot. For an exact timed opening with existing layers, try the editor. For changing outlines, test the [cutout](#choosing-a-video-cutout-tool). For a move that reveals unseen space, compare real coverage with an illustrative generated take. A fixed product behind a passing screen may work beautifully as a wipe and still miss a request for [camera travel](creative-references.md#camera-movement-and-depth).
 
 Start with an available option that fits the user's quality, control, privacy and cost preferences. Say what an alternative might improve before suggesting another paid take. If a comparison is authorised, match the reference, direction, duration, framing, resolution and output count where possible. Record differences. Check the exact quote after attaching permitted inputs. Apply the [agreed limit](#video-service-approvals-and-recovery) across all attempts.
 

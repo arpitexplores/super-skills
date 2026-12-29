@@ -77,7 +77,7 @@ PHRASES = (
     (r'(?:lost (?:object|video|motion) track|fix (?:a )?slipping mask|(?:video|object) tracking drift|recover (?:a )?lost track)', 'recovering a lost track'),
     (r'(?:reverse (?:a )?(?:camera (?:move|movement)|product reveal)|reversing (?:a )?camera move|work backwards from (?:a )?final frame|(?:end|finish) on (?:an )?(?:original|approved) (?:photo|image|still))', 'reversing a camera move'),
     (r'(?:(?:plan (?:a )?)?foreground (?:reveals?|transitions?)|reveal (?:a product )?(?:behind|through) (?:a |an )?(?:leaf|curtain|screen|door)|(?:camera (?:moves?|moving)|move camera) past (?:an? )?(?:object|post|pillar|curtain))', 'foreground reveals'),
-    (r'(?:(?:realistic )?camera movement|(?:camera (?:movement|travel)|dolly) (?:vs|versus|and) zoom|camera parallax|camera (?:or|vs) object movement|moving camera (?:or|vs) moving object)', 'camera movement and zoom'),
+    (r'(?:(?:realistic )?camera movement|(?:camera (?:movement|travel)|dolly) (?:vs|versus|and) zoom|camera parallax|camera (?:or|vs) object movement|moving camera (?:or|vs) moving object)', 'camera movement and depth'),
     (r'(?:(?:check )?product (?:continuity|consistency) in (?:an? )?(?:ai )?video|check product continuity|(?:keep product same|preserve product details) in (?:a )?video|verify (?:a )?product reveal)', 'product continuity through a reveal'),
     (r'(?:(?:choose|compare|pick) (?:an? )?(?:ai )?video models?|(?:ai )?video model (?:comparison|selection)|which (?:ai )?video model should i use)', 'comparing video models'),
     (r'(?:(?:finish|trim|retime) (?:an? )?(?:generated|ai) (?:shots?|footage|videos?)|generated video timing|(?:fix )?final hold in (?:a )?video)', 'finishing a generated shot'),

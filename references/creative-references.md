@@ -110,9 +110,9 @@ If the user can still film, give the single most useful direction. For a doorway
 
 Choose what the viewer sees first, what blocks the view and what should be clear by the end. Use something that belongs in the scene. A sleeve might uncover a watch, a curtain a stage or a passing carriage a station sign. Keep an early glimpse for recognition or hide the subject completely for a surprise. With partial cover, check both exposed sides throughout the change.
 
-For a simple wipe, hold the view and let the foreground pass. A fixed outline can work for a rigid card. If the outline changes, check the [moving selection](sound-and-picture.md#separating-a-moving-subject) at the crossing. To see around a stationary object, plan the [camera move](#camera-movement-and-zoom). Keep a clear gap between foreground and subject unless they actually touch. Watch for a soft edge turning into a coloured halo or a shadow sticking to the wrong surface.
+For a simple wipe, hold the view and let the foreground pass. A fixed outline can work for a rigid card. If the outline changes, check the [moving selection](sound-and-picture.md#separating-a-moving-subject) at the crossing. To see around a stationary object, plan the [camera move](#camera-movement-and-depth). Keep a clear gap between foreground and subject unless they actually touch. Watch for a soft edge turning into a coloured halo or a shadow sticking to the wrong surface.
 
-### Camera movement and zoom
+### Camera movement and depth
 
 Give separate directions for the camera, foreground and subject. Pick a near edge, a subject detail and a distant landmark. With a fixed view, a moving screen can uncover a stationary subject. A digital zoom enlarges the whole picture together. For sideways travel past a post, the post should sweep across the view faster than the distant scene. With forward travel the nearer objects usually grow faster. Check these cues during the move, including where the edge leaves frame. A moving foreground alone can mimic depth.
 
@@ -245,7 +245,9 @@ Describe what starts where, what moves relative to the camera and what must stay
 
 Across a cutaway, compare the last reliable state with the return. A courier exits right carrying a green bag on the left shoulder. At the next doorway check travel direction, shoulder, strap, load, light and expression. A deliberate change needs a visible cause or a clear break in time. Check the surrounding shots again after replacing one.
 
-When choosing a model, [compare the intended shot](specialist-policy.md#comparing-video-models). For any external generation follow [video service approvals and recovery](specialist-policy.md#video-service-approvals-and-recovery). For [mixed footage](sound-and-picture.md#mixed-footage-and-generated-takes), changed timing or flawed takes use [the finishing checks](sound-and-picture.md#finishing-a-generated-shot).
+When choosing a model, [compare the intended shot](specialist-policy.md#comparing-video-models). Check the [usable interval and final hold](sound-and-picture.md#finishing-a-generated-shot) before requesting another take.
+
+For any external generation follow [video service approvals and recovery](specialist-policy.md#video-service-approvals-and-recovery). For mixed formats, changed timing or flawed takes use [mixed footage and generated takes](sound-and-picture.md#mixed-footage-and-generated-takes).
 
 ## Social safe areas and feed previews
 
