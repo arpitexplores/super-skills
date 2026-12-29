@@ -1,6 +1,8 @@
 # User-requested updates and rollback
 
-For a first installation, follow the [installation guide](../README.md#installation). For an existing copy, review the [update and rollback instructions](../README.md#updates-and-rollback). A check or preview leaves the installation unchanged.
+For a first installation, follow the [installation guide](installation.md). For an existing copy, review the [update and rollback instructions](../README.md#updates-and-rollback). A check or preview leaves the installation unchanged.
+
+[With shortcuts](#installation-and-recovery-with-shortcuts) · [One copied folder](#updating-one-copied-folder) · [Older standalone skills](#upgrading-from-standalone-skills) · [Git check](#local-git-check) · [Git recovery](#checkout-failure-and-rollback)
 
 Only the direct official public repository `arpitexplores/super-skills` on GitHub is trusted by this Git updater. The existing installation must be an ordinary clean Git checkout on local `main`, from the approved origin. It must already have the current `super-skills` identity. This is not a migration tool for old standalone skills or another coordinator.
 
@@ -32,7 +34,21 @@ The helper stores one previous inventory and its files beside the skills directo
 - To undo a completed upgrade, confirm the target and obtain separate rollback approval. Run `python3 -B scripts/update_super_skills.py bundle rollback --skills "$SKILLS"` from the verified staging copy, then check and repeat the fresh-session test. This restores one previous complete set, including a prior single folder on migration. A repeated rollback is refused.
 - If any check fails, retain the live files and state for review. Never force a replacement or delete an unknown folder. An abandoned stage, retired backup or partial cleanup requires manual inspection against the verified manifests. Do not assume a failed command means nothing moved. For a restored single-folder copy, review the management record before returning to ordinary single-folder maintenance.
 
+## Updating one copied folder
+
+For a copy without shortcuts, check which clients use it and confirm the requested scope. Follow the [source ZIP checks](installation.md#install-from-zip) for the verified target. A copied installation can go straight to the target release.
+
+For a single folder copied from a ZIP or another verified source, verify a staged replacement first and preserve the prior complete folder outside discovery. If an update fails, stop and preserve both versions. With separate rollback approval, restore the complete prior folder and verify integrity and discovery again. Never merge versions or discard user modifications.
+
+Keep the package directory clean. Git-ignored files are not part of a release. Unexpected local files still cause integrity checks to refuse operation.
+
+## Upgrading from standalone skills
+
+One installation includes all the workflows. You can use it without the older standalone skills. If migrating from an older installation, check any additional tools or integrations you rely on before retiring it. Keep a verified recovery copy and obtain separate approval before removing older or unrelated skills. See the [v2.0.0 release history](https://github.com/arpitexplores/super-skills/releases/tag/v2.0.0) for consolidation details.
+
 ## Local Git check
+
+The optional Git updater needs Git and Python 3.9 or later. It defaults to a local check and never updates automatically. Use `--preview` to review changes without replacing anything. Use `--apply` with the verified tag and commit only for a requested update. Check the [v2.5.0 upgrade path](#crossing-the-53-workflow-limit) first if needed.
 
 `python3 -B scripts/update_super_skills.py`
 
@@ -78,4 +94,4 @@ After an explicit request and explanation of the target, run `python3 -B scripts
 
 Rollback also validates the current package before reset. Unreadable or invalid package data can block rollback even when HEAD is clean and the recovery refs exist. If access can be safely restored, reassess before requesting another rollback. Otherwise preserve the checkout and refs for separately authorised recovery.
 
-Use the Git updater for a Git-backed installation. For a single copied folder use the staged replacement and full-folder restoration procedure in README.md. For a copy with shortcuts follow the bundle procedure above. A client without local execution access must report that it cannot perform an update. Do not claim platform compatibility solely from source or unit tests.
+Use the Git updater for a Git-backed installation. For a single copied folder use the [staged replacement and full-folder restoration procedure](#updating-one-copied-folder). For a copy with shortcuts follow the bundle procedure above. A client without local execution access must report that it cannot perform an update. Do not claim platform compatibility solely from source or unit tests.

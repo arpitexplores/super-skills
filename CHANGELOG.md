@@ -2,6 +2,7 @@
 
 ## 3.10.0
 
+- Browse all 12 categories on the front page, try a sample request and follow separate guides for setup, examples and recovery.
 - Plan a foreground reveal or camera move, work backwards from an approved final view when the action allows it, and check product details throughout. Compare video models for the shot and refine the timing locally.
 - Separate a moving subject, check hands and fine edges through a crossing, and test the cutout on another background before handing it over.
 - Keep frames in proportion, follow the right subject and preserve key actions when changing footage or combining real and generated scenes.
